@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 110,
+  "question_version": 1,
+  "question": "How many 'United Airlines' flights depart from Airport 'AHD'?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :airlines . ?T2 a :flights . ?T1 :airlines\\#ref-uid ?T2 .  ?T1 :airlines\\#airline ?T1_airline . ?T2 :flights\\#sourceairport ?T2_sourceairport . FILTER(?T1_airline = 'United Airlines' && ?T2_sourceairport = 'AHD') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

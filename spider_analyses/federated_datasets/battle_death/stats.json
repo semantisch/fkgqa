@@ -1,0 +1,36 @@
+{
+  "kg": "battle_death",
+  "input_ttl": "dev_set_clean/materialized_triples/battle_death.ttl",
+  "total_triples": 210,
+  "shards_total_triples": 210,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/ship",
+      "triple_count": 12
+    },
+    "2": {
+      "rule": "horiz:http://valuenet/ontop/battle",
+      "triple_count": 12
+    },
+    "3": {
+      "rule": "horiz:http://valuenet/ontop/death",
+      "triple_count": 36
+    },
+    "4": {
+      "rule": "vert:http://valuenet/ontop/death#ref-caused_by_ship_id",
+      "triple_count": 13
+    },
+    "5": {
+      "rule": "sem:http://valuenet/ontop/ship",
+      "triple_count": 81
+    },
+    "6": {
+      "rule": "sem:http://valuenet/ontop/battle",
+      "triple_count": 56
+    }
+  },
+  "base_shard": {
+    "triple_count": 0,
+    "path": "shard_base.ttl"
+  }
+}

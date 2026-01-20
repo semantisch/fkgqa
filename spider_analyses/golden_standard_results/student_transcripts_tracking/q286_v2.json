@@ -1,0 +1,32 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 286,
+  "question_version": 2,
+  "question": "What is the program id and the summary of the degree that has the most students enrolled?",
+  "query": "SELECT ?T1_degree_program_id (count( *) as ?aggregation_all) ?T1_degree_summary_name WHERE { ?T1 a :degree_programs . ?T3 a :student_enrolment . ?T3 :student_enrolment\\#ref-degree_program_id ?T1 .  ?T1 :degree_programs\\#degree_program_id ?T1_degree_program_id . ?T1 :degree_programs\\#degree_summary_name ?T1_degree_summary_name . ?T1 :degree_programs\\#degree_program_id ?T1_degree_program_id .        } GROUP BY ?T1_degree_program_id ?T1_degree_summary_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_degree_program_id",
+      "aggregation_all",
+      "T1_degree_summary_name"
+    ],
+    "rows": [
+      {
+        "T1_degree_program_id": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_degree_summary_name": {
+          "type": "literal",
+          "value": "Bachelor"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Voter and election-related information combining ballot participation with candidate details and regional context based on telephone area codes within the United States.

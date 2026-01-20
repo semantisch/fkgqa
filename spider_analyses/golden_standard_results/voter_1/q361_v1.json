@@ -1,0 +1,136 @@
+{
+  "kg": "voter_1",
+  "query_id": 361,
+  "question_version": 1,
+  "question": "List the contestant numbers and names, ordered by contestant name descending.",
+  "query": "SELECT ?T1_contestant_number ?T1_contestant_name WHERE { ?T1 a :contestants . ?T1 :contestants\\#contestant_number ?T1_contestant_number . ?T1 :contestants\\#contestant_name ?T1_contestant_name . ?T1 :contestants\\#contestant_name ?T1_contestant_name .        }  ORDER BY DESC (?T1_contestant_name)",
+  "results": {
+    "vars": [
+      "T1_contestant_number",
+      "T1_contestant_name"
+    ],
+    "rows": [
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Tabatha Gehling"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Nita Coster"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Loraine NygrenTania Mattioli"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kurt Walser"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kelly Clauss"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Jessie Eichman"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Jessie Alloway"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Ericka Dieter"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Edwina Burnam"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Allie Rogalski"
+        }
+      },
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Alana Bregman"
+        }
+      }
+    ]
+  }
+}

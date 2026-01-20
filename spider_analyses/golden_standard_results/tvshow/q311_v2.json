@@ -1,0 +1,21 @@
+{
+  "kg": "tvshow",
+  "query_id": 311,
+  "question_version": 2,
+  "question": "What is the number of cartoones written by Joseph Kuhr?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :cartoon . ?t1 :cartoon\\#written_by ?t1_written_by . FILTER(?t1_written_by = 'Joseph Kuhr') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

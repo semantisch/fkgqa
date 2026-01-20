@@ -1,0 +1,70 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 157,
+  "question_version": 2,
+  "question": "What are the ids for templates that are not used in any documents?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_template_id as ?col1) where { ?t1 a :templates . ?t1 :templates\\#template_id ?t1_template_id .   }}  MINUS {select (?t2_template_id as ?col1) where { ?t2 a :documents . ?t2 :documents\\#template_id ?t2_template_id .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "16",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "23",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "24",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

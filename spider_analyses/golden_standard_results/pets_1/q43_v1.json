@@ -1,0 +1,25 @@
+{
+  "kg": "pets_1",
+  "query_id": 43,
+  "question_version": 1,
+  "question": "Find the first name and gender of student who have more than one pet.",
+  "query": "select ?t1_fname ?t1_sex where { ?t1 a :student . ?t2 a :has_pet . ?t2 :has_pet\\#ref-stuid ?t1 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#sex ?t1_sex . ?t1 :student\\#stuid ?t1_stuid .        } group by ?t1_fname ?t1_sex   having(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "t1_fname",
+      "t1_sex"
+    ],
+    "rows": [
+      {
+        "t1_fname": {
+          "type": "literal",
+          "value": "Tracy"
+        },
+        "t1_sex": {
+          "type": "literal",
+          "value": "F"
+        }
+      }
+    ]
+  }
+}

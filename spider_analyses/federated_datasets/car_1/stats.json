@@ -1,0 +1,52 @@
+{
+  "kg": "car_1",
+  "input_ttl": "dev_set_clean/materialized_triples/car_1.ttl",
+  "total_triples": 6498,
+  "shards_total_triples": 6498,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/continents",
+      "triple_count": 172
+    },
+    "2": {
+      "rule": "vert:http://valuenet/ontop/continents#continent",
+      "triple_count": 149
+    },
+    "3": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 1096
+    },
+    "4": {
+      "rule": "horiz:http://valuenet/ontop/countries",
+      "triple_count": 181
+    },
+    "5": {
+      "rule": "sem:http://valuenet/ontop/car_makers",
+      "triple_count": 296
+    },
+    "6": {
+      "rule": "sem:http://valuenet/ontop/cars_data",
+      "triple_count": 3794
+    },
+    "7": {
+      "rule": "vert:http://valuenet/ontop/model_list#model",
+      "triple_count": 189
+    },
+    "8": {
+      "rule": "horiz:http://valuenet/ontop/cars_data",
+      "triple_count": 157
+    },
+    "9": {
+      "rule": "horiz:http://valuenet/ontop/car_names",
+      "triple_count": 156
+    },
+    "10": {
+      "rule": "vert:http://valuenet/ontop/airlines#airline",
+      "triple_count": 200
+    }
+  },
+  "base_shard": {
+    "triple_count": 108,
+    "path": "shard_base.ttl"
+  }
+}

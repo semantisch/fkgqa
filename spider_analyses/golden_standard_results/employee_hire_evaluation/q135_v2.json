@@ -1,0 +1,27 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 135,
+  "question_version": 2,
+  "question": "What are the minimum and maximum number of products across all the shops?",
+  "query": "select (min( ?t1_number_products) as ?aggregation_t1_number_products_113 ) (max( ?t1_number_products) as ?aggregation_t1_number_products_116 ) where { ?t1 a :shop . ?t1 :shop\\#number_products ?t1_number_products . ?t1 :shop\\#number_products ?t1_number_products .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_number_products_113",
+      "aggregation_t1_number_products_116"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_number_products_113": {
+          "type": "literal",
+          "value": "1600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_t1_number_products_116": {
+          "type": "literal",
+          "value": "15000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 403,
+  "question_version": 2,
+  "question": "What languages are only used by a single country with a republic government?",
+  "query": "SELECT ?T1_language WHERE { ?T1 a :countrylanguage . ?T2 a :country . ?T1 :countrylanguage\\#ref-countrycode ?T2 .  ?T1 :countrylanguage\\#language ?T1_language . ?T2 :country\\#governmentform ?T2_governmentform . FILTER(?T2_governmentform = 'Republic') .        } GROUP BY ?T1_language   HAVING(count( *)  = 1)",
+  "results": {
+    "vars": [
+      "?T1_language"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r10",
+        "r12",
+        "r14",
+        "r20"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "vert:http://valuenet/ontop/death#ref-caused_by_ship_id",
+        "sem:http://valuenet/ontop/ship",
+        "sem:http://valuenet/ontop/battle"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r10",
+        "r13",
+        "r14",
+        "r20"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/ship",
+        "sem:http://valuenet/ontop/battle"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r7",
+        "r8",
+        "r10",
+        "r12",
+        "r14"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "vert:http://valuenet/ontop/battle#name",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "vert:http://valuenet/ontop/death#ref-caused_by_ship_id",
+        "sem:http://valuenet/ontop/ship"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r10",
+        "r12",
+        "r14",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "vert:http://valuenet/ontop/death#ref-caused_by_ship_id",
+        "sem:http://valuenet/ontop/ship",
+        "vert:http://valuenet/ontop/ship#ref-lost_in_battle"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r7",
+        "r8",
+        "r10",
+        "r13",
+        "r14"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "vert:http://valuenet/ontop/battle#name",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/ship"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r10",
+        "r13",
+        "r14",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/ship",
+        "horiz:http://valuenet/ontop/battle",
+        "horiz:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/death",
+        "sem:http://valuenet/ontop/ship",
+        "vert:http://valuenet/ontop/ship#ref-lost_in_battle"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

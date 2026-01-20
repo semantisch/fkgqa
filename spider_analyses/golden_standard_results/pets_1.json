@@ -1,0 +1,18 @@
+{
+  "kg": "pets_1",
+  "ttl": "dev_set_clean/materialized_triples/pets_1.ttl",
+  "triples": 336,
+  "distinct_subjects": 40,
+  "distinct_objects": 162,
+  "classes": 3,
+  "properties": 17,
+  "class_partitions": 3,
+  "property_partitions": 17,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/has_pet#",
+    "http://valuenet/ontop/pets#",
+    "http://valuenet/ontop/student#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

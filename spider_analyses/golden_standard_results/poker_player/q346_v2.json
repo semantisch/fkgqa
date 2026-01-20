@@ -1,0 +1,44 @@
+{
+  "kg": "poker_player",
+  "query_id": 346,
+  "question_version": 2,
+  "question": "Return the names of all the poker players.",
+  "query": "select ?t1_name where { ?t1 a :people . ?t2 a :poker_player . ?t2 :poker_player\\#ref-people_id ?t1 .  ?t1 :people\\#name ?t1_name . ?t1 :people\\#people_id ?t1_people_id .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Aleksey Ostapenko"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Teodor Salparov"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Yevgeni Sivozhelez"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Maksim Botin"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Semen Poltavskiy"
+        }
+      }
+    ]
+  }
+}

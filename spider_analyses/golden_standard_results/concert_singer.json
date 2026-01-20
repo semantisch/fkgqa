@@ -1,0 +1,19 @@
+{
+  "kg": "concert_singer",
+  "ttl": "dev_set_clean/materialized_triples/concert_singer.ttl",
+  "triples": 212,
+  "distinct_subjects": 31,
+  "distinct_objects": 123,
+  "classes": 4,
+  "properties": 25,
+  "class_partitions": 4,
+  "property_partitions": 25,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/concert#",
+    "http://valuenet/ontop/singer#",
+    "http://valuenet/ontop/singer_in_concert#",
+    "http://valuenet/ontop/stadium#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

@@ -1,0 +1,138 @@
+@prefix ns1: <http://valuenet/ontop/other_property_features#> .
+@prefix ns2: <http://valuenet/ontop/ref_property_types#> .
+@prefix ns3: <http://valuenet/ontop/ref_feature_types#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/ref_feature_types/feature_type_code=Amenity> a <http://valuenet/ontop/ref_feature_types> ;
+    ns3:feature_type_code "Amenity" ;
+    ns3:feature_type_name "Amenity, eg Pool." .
+
+<http://valuenet/ontop/ref_feature_types/feature_type_code=Security> a <http://valuenet/ontop/ref_feature_types> ;
+    ns3:feature_type_code "Security" ;
+    ns3:feature_type_name "Securiyt, eg Burglar Alarm." .
+
+<http://valuenet/ontop/ref_property_types/property_type_code=Apartment> a <http://valuenet/ontop/ref_property_types> ;
+    ns2:property_type_code "Apartment" ;
+    ns2:property_type_description "Apartment, Flat, Condo, etc." .
+
+<http://valuenet/ontop/ref_property_types/property_type_code=Field> a <http://valuenet/ontop/ref_property_types> ;
+    ns2:property_type_code "Field" ;
+    ns2:property_type_description "Field, Meadow." .
+
+<http://valuenet/ontop/ref_property_types/property_type_code=House> a <http://valuenet/ontop/ref_property_types> ;
+    ns2:property_type_code "House" ;
+    ns2:property_type_description "House, Bungalow, etc." .
+
+<http://valuenet/ontop/ref_property_types/property_type_code=Other> a <http://valuenet/ontop/ref_property_types> ;
+    ns2:property_type_code "Other" ;
+    ns2:property_type_description "Other, to be determined." .
+
+<http://valuenet/ontop/ref_property_types/property_type_code=Shop> a <http://valuenet/ontop/ref_property_types> ;
+    ns2:property_type_code "Shop" ;
+    ns2:property_type_description "Shop, Retail Outlet." .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "quo" ;
+    ns1:property_id 9 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=9> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "dolorem" ;
+    ns1:property_id 15 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=15> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 4 ;
+    ns1:property_feature_description "vitae" ;
+    ns1:property_id 11 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=4> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=11> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 2 ;
+    ns1:property_feature_description "autem" ;
+    ns1:property_id 13 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=2> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=13> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 2 ;
+    ns1:property_feature_description "cumque" ;
+    ns1:property_id 3 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=2> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=3> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 4 ;
+    ns1:property_feature_description "modi" ;
+    ns1:property_id 14 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=4> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=14> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 4 ;
+    ns1:property_feature_description "earum" ;
+    ns1:property_id 12 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=4> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=12> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 2 ;
+    ns1:property_feature_description "illo" ;
+    ns1:property_id 6 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=2> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=6> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 4 ;
+    ns1:property_feature_description "quo" ;
+    ns1:property_id 14 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=4> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=14> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "doloribus" ;
+    ns1:property_id 6 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=6> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "odio" ;
+    ns1:property_id 4 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=4> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "corrupti" ;
+    ns1:property_id 6 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=6> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 2 ;
+    ns1:property_feature_description "ad" ;
+    ns1:property_id 1 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=2> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=1> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 2 ;
+    ns1:property_feature_description "hic" ;
+    ns1:property_id 7 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=2> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=7> .
+
+[] a <http://valuenet/ontop/other_property_features> ;
+    ns1:feature_id 3 ;
+    ns1:property_feature_description "et" ;
+    ns1:property_id 6 ;
+    ns1:ref-feature_id <http://valuenet/ontop/other_available_features/feature_id=3> ;
+    ns1:ref-property_id <http://valuenet/ontop/properties/property_id=6> .
+

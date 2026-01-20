@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 84,
+  "question_version": 1,
+  "question": "How many cars has over 6 cylinders?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :cars_data . ?t1 :cars_data\\#cylinders ?t1_cylinders . FILTER(?t1_cylinders > 6) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "108",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

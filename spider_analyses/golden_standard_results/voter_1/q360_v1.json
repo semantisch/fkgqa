@@ -1,0 +1,21 @@
+{
+  "kg": "voter_1",
+  "query_id": 360,
+  "question_version": 1,
+  "question": "How many states are there?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :area_code_state .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "305",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

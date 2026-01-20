@@ -1,0 +1,34 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:network_1:shard_base.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 31 ;
+    void:distinctSubjects 30 ;
+    void:entities 30 ;
+    void:exampleResource <http://valuenet/ontop/friend/student_id=1689;friend_id=1709> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 10 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/likes#ref-student_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 20 ;
+            void:property <http://valuenet/ontop/friend#friend_id> ;
+            void:triples 20 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/likes#liked_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 20 ;
+            void:property <http://valuenet/ontop/friend#ref-student_id> ;
+            void:triples 20 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/likes#ref-liked_id> ;
+            void:triples 10 ] ;
+    void:triples 70 ;
+    void:vocabulary <http://valuenet/ontop/friend#>,
+        <http://valuenet/ontop/likes#> .
+

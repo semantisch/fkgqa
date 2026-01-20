@@ -1,0 +1,26 @@
+{
+  "kg": "poker_player",
+  "query_id": 347,
+  "question_version": 2,
+  "question": "Give the names of poker players who have earnings above 300000.",
+  "query": "select ?t1_name where { ?t1 a :people . ?t2 a :poker_player . ?t2 :poker_player\\#ref-people_id ?t1 .  ?t1 :people\\#name ?t1_name . ?t2 :poker_player\\#earnings ?t2_earnings . FILTER(?t2_earnings > 300000) .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Aleksey Ostapenko"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Maksim Botin"
+        }
+      }
+    ]
+  }
+}

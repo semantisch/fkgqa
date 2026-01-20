@@ -1,0 +1,21 @@
+{
+  "kg": "course_teach",
+  "query_id": 191,
+  "question_version": 1,
+  "question": "How many teachers are there?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :teacher .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:voter_1:shard4.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 92 ;
+    void:distinctSubjects 63 ;
+    void:entities 63 ;
+    void:exampleResource <http://valuenet/ontop/area_code_state/area_code=318> ;
+    void:properties 2 ;
+    void:propertyPartition [ void:distinctObjects 29 ;
+            void:distinctSubjects 63 ;
+            void:property <http://valuenet/ontop/area_code_state#state> ;
+            void:triples 63 ],
+        [ void:distinctObjects 63 ;
+            void:distinctSubjects 63 ;
+            void:property <http://valuenet/ontop/area_code_state#area_code> ;
+            void:triples 63 ] ;
+    void:triples 126 ;
+    void:vocabulary <http://valuenet/ontop/area_code_state#> .
+

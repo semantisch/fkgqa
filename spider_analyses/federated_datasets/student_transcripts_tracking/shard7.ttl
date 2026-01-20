@@ -1,0 +1,49 @@
+@prefix ns1: <http://valuenet/ontop/courses#> .
+@prefix ns2: <http://valuenet/ontop/addresses#> .
+@prefix ns3: <http://valuenet/ontop/degree_programs#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=2> ns2:address_id 2 ;
+    ns2:city "Lake Laishafurt" ;
+    ns2:country "Burundi" ;
+    ns2:line_1 "3999 Aufderhar Ways Suite 593" ;
+    ns2:line_2 "Apt. 388" ;
+    ns2:state_province_county "Kentucky" ;
+    ns2:zip_postcode "943" .
+
+<http://valuenet/ontop/courses/course_id=14> ns1:course_description "p" ;
+    ns1:course_id 14 .
+
+<http://valuenet/ontop/courses/course_id=8> ns1:course_description "q" ;
+    ns1:course_id 8 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=1> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=10> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=11> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=12> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=13> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=14> ns3:degree_summary_name "PHD" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=15> ns3:degree_summary_name "PHD" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=2> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=3> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=4> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=5> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=6> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=7> ns3:degree_summary_name "Bachelor" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=8> ns3:degree_summary_name "Master" .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=9> ns3:degree_summary_name "Bachelor" .
+

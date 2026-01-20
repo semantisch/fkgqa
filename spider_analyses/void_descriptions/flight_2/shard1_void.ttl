@@ -1,0 +1,120 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:flight_2:shard1.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/airports> ;
+            void:distinctObjects 41 ;
+            void:distinctSubjects 100 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/airports#country> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/airports#airportcode> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/airports#city> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/airports#airportname> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 100 ;
+                    void:property rdf:type ;
+                    void:triples 100 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/airports#countryabbrev> ;
+                    void:triples 15 ] ;
+            void:triples 175 ],
+        [ void:class <http://valuenet/ontop/airlines> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 12 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/airlines#country> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/airlines#uid> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 12 ;
+                    void:property rdf:type ;
+                    void:triples 12 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/airlines#airline> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/airlines#abbreviation> ;
+                    void:triples 1 ] ;
+            void:triples 16 ],
+        [ void:class <http://valuenet/ontop/flights> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 1200 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1200 ;
+                    void:property rdf:type ;
+                    void:triples 1200 ] ;
+            void:triples 1200 ] ;
+    void:classes 3 ;
+    void:distinctObjects 47 ;
+    void:distinctSubjects 1312 ;
+    void:entities 1312 ;
+    void:exampleResource <http://valuenet/ontop/flights/airline=5;flightno=964> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/airlines#airline> ;
+            void:triples 1 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/airports#city> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 1312 ;
+            void:property rdf:type ;
+            void:triples 1312 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/airports#country> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/airlines#uid> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/airlines#country> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/airports#countryabbrev> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/airports#airportcode> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/airports#airportname> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/airlines#abbreviation> ;
+            void:triples 1 ] ;
+    void:triples 1391 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/airlines#>,
+        <http://valuenet/ontop/airports#>,
+        rdf: .
+

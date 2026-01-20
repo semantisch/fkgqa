@@ -1,0 +1,37 @@
+{
+  "kg": "pets_1",
+  "query_id": 40,
+  "question_version": 1,
+  "question": "Find the first name and age of students who have a pet.",
+  "query": "select distinct ?t1_fname ?t1_age where { ?t1 a :student . ?t2 a :has_pet . ?t2 :has_pet\\#ref-stuid ?t1 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#age ?t1_age . ?t1 :student\\#stuid ?t1_stuid .        }",
+  "results": {
+    "vars": [
+      "t1_fname",
+      "t1_age"
+    ],
+    "rows": [
+      {
+        "t1_fname": {
+          "type": "literal",
+          "value": "Linda"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_fname": {
+          "type": "literal",
+          "value": "Tracy"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

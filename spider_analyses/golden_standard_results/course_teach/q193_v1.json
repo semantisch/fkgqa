@@ -1,0 +1,92 @@
+{
+  "kg": "course_teach",
+  "query_id": 193,
+  "question_version": 1,
+  "question": "What are the age and hometown of teachers?",
+  "query": "select ?t1_age ?t1_hometown where { ?t1 a :teacher . ?t1 :teacher\\#age ?t1_age . ?t1 :teacher\\#hometown ?t1_hometown .        }",
+  "results": {
+    "vars": [
+      "t1_age",
+      "t1_hometown"
+    ],
+    "rows": [
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "32",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Blackrod Urban District"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Bolton County Borough"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "26",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Farnworth Municipal Borough"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "33",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Horwich Urban District"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "45",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Kearsley Urban District"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "41",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Little Lever Urban District"
+        }
+      },
+      {
+        "t1_age": {
+          "type": "literal",
+          "value": "39",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Turton Urban District"
+        }
+      }
+    ]
+  }
+}

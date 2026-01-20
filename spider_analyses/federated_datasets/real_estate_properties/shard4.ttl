@@ -1,0 +1,64 @@
+@prefix ns1: <http://valuenet/ontop/properties#> .
+@prefix ns2: <http://valuenet/ontop/other_available_features#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/other_available_features/feature_id=2> a <http://valuenet/ontop/other_available_features> ;
+    ns2:feature_description "Air Conditioning." ;
+    ns2:feature_id 2 ;
+    ns2:feature_type_code "Amenity" ;
+    ns2:ref-feature_type_code <http://valuenet/ontop/ref_feature_types/feature_type_code=Amenity> .
+
+<http://valuenet/ontop/other_available_features/feature_id=3> a <http://valuenet/ontop/other_available_features> ;
+    ns2:feature_description "Swimming Pool." ;
+    ns2:feature_id 3 ;
+    ns2:feature_type_code "Amenity" ;
+    ns2:ref-feature_type_code <http://valuenet/ontop/ref_feature_types/feature_type_code=Amenity> .
+
+<http://valuenet/ontop/properties/property_id=4> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 4514.8070 ;
+    ns1:apt_feature_1 "nesciunt" ;
+    ns1:apt_feature_2 "adipisci" ;
+    ns1:buyer_offered_price 15.1700 ;
+    ns1:date_on_market "2017-09-14T15:49:23"^^xsd:dateTime ;
+    ns1:date_sold "2003-02-27T18:17:11"^^xsd:dateTime ;
+    ns1:property_address """49578 Ayden Mountains
+New Russellhaven, UT 46626""" ;
+    ns1:property_id 4 ;
+    ns1:property_name "riverside" ;
+    ns1:property_type_code "Field" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Field> ;
+    ns1:room_count 6 ;
+    ns1:vendor_requested_price 192374065.8000 .
+
+<http://valuenet/ontop/properties/property_id=8> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 0.0000 ;
+    ns1:apt_feature_1 "fuga" ;
+    ns1:apt_feature_2 "odio" ;
+    ns1:buyer_offered_price 0.0000 ;
+    ns1:date_on_market "1976-06-10T20:25:38"^^xsd:dateTime ;
+    ns1:date_sold "2001-11-09T04:37:33"^^xsd:dateTime ;
+    ns1:property_address """24365 Ulices Run
+Homenicktown, MD 88485-6198""" ;
+    ns1:property_id 8 ;
+    ns1:property_name "vogue" ;
+    ns1:property_type_code "Apartment" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Apartment> ;
+    ns1:room_count 9 ;
+    ns1:vendor_requested_price 13.4715 .
+
+<http://valuenet/ontop/properties/property_id=9> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 3344706.5755 ;
+    ns1:apt_feature_1 "enim" ;
+    ns1:apt_feature_2 "sit" ;
+    ns1:buyer_offered_price 3520911.5258 ;
+    ns1:date_on_market "1978-05-15T10:53:37"^^xsd:dateTime ;
+    ns1:date_sold "1971-04-14T03:23:49"^^xsd:dateTime ;
+    ns1:property_address """107 Roob Courts
+Erdmanburgh, IA 42926-0873""" ;
+    ns1:property_id 9 ;
+    ns1:property_name "longacre" ;
+    ns1:property_type_code "Apartment" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Apartment> ;
+    ns1:room_count 5 ;
+    ns1:vendor_requested_price 2219.6778 .
+

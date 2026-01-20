@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 428,
+  "question_version": 2,
+  "question": "Count the number of countries in Asia.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :country . ?t1 :country\\#continent ?t1_continent . FILTER(?t1_continent = 'Asia') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

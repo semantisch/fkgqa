@@ -1,0 +1,28 @@
+{
+  "kg": "network_1",
+  "query_id": 471,
+  "question_version": 2,
+  "question": "What are the ids of high school students who do not have friends?",
+  "query": "SELECT distinct?col1 WHERE { { SELECT (?T1_id as ?col1) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#id ?T1_id .   }}  MINUS {SELECT (?T2_student_id as ?col1) WHERE { ?T2 a :friend . ?T2 :friend\\#student_id ?T2_student_id .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1641",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1025",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

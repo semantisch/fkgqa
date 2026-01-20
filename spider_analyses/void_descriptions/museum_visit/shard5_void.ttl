@@ -1,0 +1,66 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:museum_visit:shard5.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/museum> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 1 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property rdf:type ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#num_of_staff> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#open_year> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#name> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#museum_id> ;
+                    void:triples 1 ] ;
+            void:triples 5 ] ;
+    void:classes 1 ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 7 ;
+    void:entities 7 ;
+    void:exampleResource <http://valuenet/ontop/museum/museum_id=1> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 4 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/visit#ref-museum_id> ;
+            void:triples 6 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#open_year> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#museum_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#num_of_staff> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property rdf:type ;
+            void:triples 1 ] ;
+    void:triples 11 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/museum#>,
+        <http://valuenet/ontop/visit#>,
+        rdf: .
+

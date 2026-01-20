@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 344,
+  "question_version": 1,
+  "question": "What is the money rank of the poker player with the highest earnings?",
+  "query": "select ?t1_money_rank where { ?t1 a :poker_player . ?t1 :poker_player\\#money_rank ?t1_money_rank . ?t1 :poker_player\\#earnings ?t1_earnings .        }   order by desc (?t1_earnings) limit 1",
+  "results": {
+    "vars": [
+      "t1_money_rank"
+    ],
+    "rows": [
+      {
+        "t1_money_rank": {
+          "type": "literal",
+          "value": "58.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kg": "tvshow",
+  "query_id": 321,
+  "question_version": 2,
+  "question": "What is the series name of the TV Channel that shows the cartoon 'The Rise of the Blue Beetle'?",
+  "query": "select ?t1_series_name where { ?t1 a :tv_channel . ?t2 a :cartoon . ?t2 :cartoon\\#ref-channel ?t1 .  ?t1 :tv_channel\\#series_name ?t1_series_name . ?t2 :cartoon\\#title ?t2_title . FILTER(?t2_title = 'The Rise of the Blue Beetle!') .        }",
+  "results": {
+    "vars": [
+      "t1_series_name"
+    ],
+    "rows": [
+      {
+        "t1_series_name": {
+          "type": "literal",
+          "value": "Sky Radio"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kg": "singer",
+  "query_id": 534,
+  "question_version": 2,
+  "question": "what are the different names of the singers that have sales more than 300000?",
+  "query": "select distinct ?t1_name where { ?t1 a :singer . ?t2 a :song . ?t2 :song\\#ref-singer_id ?t1 .  ?t1 :singer\\#name ?t1_name . ?t2 :song\\#sales ?t2_sales . FILTER(?t2_sales > 300000) .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Iris Fontbona"
+        }
+      }
+    ]
+  }
+}

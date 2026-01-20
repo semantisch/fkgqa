@@ -1,0 +1,41 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:cre_Doc_Template_Mgt:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 25 ;
+    void:distinctSubjects 4 ;
+    void:entities 4 ;
+    void:exampleResource <http://valuenet/ontop/templates/template_id=16> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_details> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#version_number> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#date_effective_from> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_id> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_type_code> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#date_effective_to> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#ref-template_type_code> ;
+            void:triples 4 ] ;
+    void:triples 28 ;
+    void:vocabulary <http://valuenet/ontop/templates#> .
+

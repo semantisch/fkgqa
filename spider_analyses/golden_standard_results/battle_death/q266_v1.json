@@ -1,0 +1,21 @@
+{
+  "kg": "battle_death",
+  "query_id": 266,
+  "question_version": 1,
+  "question": "How many battles did not lose any ship with tonnage '225'?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :battle . ?t1 :battle\\#id ?t1_id .     Filter not exists {{select ?t22_lost_in_battle where { ?t22 a :ship . ?t22 :ship\\#lost_in_battle ?t22_lost_in_battle . ?t22 :ship\\#tonnage ?t22_tonnage . FILTER(?t22_tonnage = '225') .        }    } FILTER (?t1_id in (?t22_lost_in_battle))}  }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 151,
+  "question_version": 2,
+  "question": "Return the document id, template id, and description for the document with the name Robbin CV.",
+  "query": "select ?t1_document_id ?t1_template_id ?t1_document_description where { ?t1 a :documents . ?t1 :documents\\#document_id ?t1_document_id . ?t1 :documents\\#template_id ?t1_template_id . ?t1 :documents\\#document_description ?t1_document_description . ?t1 :documents\\#document_name ?t1_document_name . FILTER(?t1_document_name = 'Robbin CV') .        }",
+  "results": {
+    "vars": [
+      "t1_document_id",
+      "t1_template_id",
+      "t1_document_description"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "76",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_id": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "y"
+        }
+      }
+    ]
+  }
+}

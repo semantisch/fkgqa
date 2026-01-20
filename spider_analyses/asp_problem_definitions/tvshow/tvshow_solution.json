@@ -1,0 +1,82 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r14",
+        "r15",
+        "r16",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/cartoon",
+        "horiz:http://valuenet/ontop/tv_channel",
+        "sem:http://valuenet/ontop/cartoon",
+        "sem:http://valuenet/ontop/tv_channel",
+        "vert:http://valuenet/ontop/tv_series#episode",
+        "horiz:http://valuenet/ontop/tv_series"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r14",
+        "r15",
+        "r18",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/cartoon",
+        "horiz:http://valuenet/ontop/tv_channel",
+        "sem:http://valuenet/ontop/cartoon",
+        "sem:http://valuenet/ontop/tv_channel",
+        "horiz:http://valuenet/ontop/tv_series",
+        "vert:http://valuenet/ontop/tv_series#ref-channel"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r14",
+        "r15",
+        "r18",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/cartoon",
+        "horiz:http://valuenet/ontop/tv_channel",
+        "sem:http://valuenet/ontop/cartoon",
+        "sem:http://valuenet/ontop/tv_channel",
+        "horiz:http://valuenet/ontop/tv_series",
+        "sem:http://valuenet/ontop/tv_series"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r10",
+        "r14",
+        "r15",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/cartoon",
+        "horiz:http://valuenet/ontop/tv_channel",
+        "vert:http://valuenet/ontop/tv_channel#series_name",
+        "sem:http://valuenet/ontop/cartoon",
+        "sem:http://valuenet/ontop/tv_channel",
+        "horiz:http://valuenet/ontop/tv_series"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

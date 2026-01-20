@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 190,
+  "question_version": 1,
+  "question": "Show the document id with paragraph text 'Brazil' and 'Ireland'.",
+  "query": "select distinct ?t1_document_id where { ?t1 a :paragraphs . ?t1 :paragraphs\\#document_id ?t1_document_id . ?t1 :paragraphs\\#paragraph_text ?t1_paragraph_text . FILTER(?t1_paragraph_text = 'Brazil') . FILTER (?t1_document_id in (?t2_document_id)) .   ?t2 a :paragraphs . ?t2 :paragraphs\\#document_id ?t2_document_id . ?t2 :paragraphs\\#paragraph_text ?t2_paragraph_text .  FILTER(?t2_paragraph_text = 'Ireland') .             }",
+  "results": {
+    "vars": [
+      "t1_document_id"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

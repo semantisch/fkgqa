@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 41,
+  "question_version": 1,
+  "question": "Find the id of the pet owned by student whose last name is \u201a\u00c4\u00f2Smith\u201a\u00c4\u00f4.",
+  "query": "select ?t1_petid where { ?t1 a :has_pet . ?t2 a :student . ?t1 :has_pet\\#ref-stuid ?t2 .  ?t1 :has_pet\\#petid ?t1_petid . ?t2 :student\\#lname ?t2_lname . FILTER(?t2_lname = 'Smith') .        }",
+  "results": {
+    "vars": [
+      "t1_petid"
+    ],
+    "rows": [
+      {
+        "t1_petid": {
+          "type": "literal",
+          "value": "2001",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

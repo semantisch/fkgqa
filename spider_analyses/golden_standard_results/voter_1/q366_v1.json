@@ -1,0 +1,59 @@
+{
+  "kg": "voter_1",
+  "query_id": 366,
+  "question_version": 1,
+  "question": "What are the distinct states and create time of all votes?",
+  "query": "SELECT DISTINCT ?T1_state ?T1_created WHERE { ?T1 a :votes . ?T1 :votes\\#state ?T1_state . ?T1 :votes\\#created ?T1_created .        }",
+  "results": {
+    "vars": [
+      "T1_state",
+      "T1_created"
+    ],
+    "rows": [
+      {
+        "T1_state": {
+          "type": "literal",
+          "value": "CA"
+        },
+        "T1_created": {
+          "type": "literal",
+          "value": "2018-03-09T19:03:39",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "T1_state": {
+          "type": "literal",
+          "value": "NY"
+        },
+        "T1_created": {
+          "type": "literal",
+          "value": "2018-03-09T19:03:36",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "T1_state": {
+          "type": "literal",
+          "value": "NY"
+        },
+        "T1_created": {
+          "type": "literal",
+          "value": "2018-03-09T19:03:21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "T1_state": {
+          "type": "literal",
+          "value": "NJ"
+        },
+        "T1_created": {
+          "type": "literal",
+          "value": "2018-03-09T19:03:40",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

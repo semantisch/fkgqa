@@ -1,0 +1,25 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 502,
+  "question_version": 1,
+  "question": "Which dogs are owned by someone who lives in Virginia? List the owner's first name and the dog's name.",
+  "query": "select ?t1_first_name ?t2_name where { ?t1 a :owners . ?t2 a :dogs . ?t2 :dogs\\#ref-owner_id ?t1 .  ?t1 :owners\\#first_name ?t1_first_name . ?t2 :dogs\\#name ?t2_name . ?t1 :owners\\#state ?t1_state . FILTER(?t1_state = 'Virginia') .        }",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t2_name"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Melisa"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Bessie"
+        }
+      }
+    ]
+  }
+}

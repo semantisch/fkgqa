@@ -1,0 +1,48 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 520,
+  "question_version": 2,
+  "question": "List each charge type and its amount.",
+  "query": "select ?t1_charge_type ?t1_charge_amount where { ?t1 a :charges . ?t1 :charges\\#charge_type ?t1_charge_type . ?t1 :charges\\#charge_amount ?t1_charge_amount .        }",
+  "results": {
+    "vars": [
+      "t1_charge_type",
+      "t1_charge_amount"
+    ],
+    "rows": [
+      {
+        "t1_charge_type": {
+          "type": "literal",
+          "value": "Daily Accommodation"
+        },
+        "t1_charge_amount": {
+          "type": "literal",
+          "value": "98.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "t1_charge_type": {
+          "type": "literal",
+          "value": "Drugs"
+        },
+        "t1_charge_amount": {
+          "type": "literal",
+          "value": "322.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      },
+      {
+        "t1_charge_type": {
+          "type": "literal",
+          "value": "Health Check"
+        },
+        "t1_charge_amount": {
+          "type": "literal",
+          "value": "640.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

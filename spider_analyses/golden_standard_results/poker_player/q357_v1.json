@@ -1,0 +1,20 @@
+{
+  "kg": "poker_player",
+  "query_id": 357,
+  "question_version": 1,
+  "question": "Show names of people whose nationality is not 'Russia'.",
+  "query": "select ?t1_name where { ?t1 a :people . ?t1 :people\\#name ?t1_name . ?t1 :people\\#nationality ?t1_nationality . FILTER(?t1_nationality != 'Russia') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Teodor Salparov"
+        }
+      }
+    ]
+  }
+}

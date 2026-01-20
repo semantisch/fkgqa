@@ -1,0 +1,20 @@
+{
+  "kg": "flight_2",
+  "query_id": 92,
+  "question_version": 3,
+  "question": "What country is Jetblue Airways affiliated with?",
+  "query": "select ?t1_country where { ?t1 a :airlines . ?t1 :airlines\\#country ?t1_country . ?t1 :airlines\\#airline ?t1_airline . FILTER(?t1_airline = 'JetBlue Airways') .        }",
+  "results": {
+    "vars": [
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "USA"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 489,
+  "question_version": 1,
+  "question": "Which owner owns the most dogs? List the owner id, first name and last name.",
+  "query": "SELECT ?T1_owner_id (count( *) as ?aggregation_all) ?T2_first_name ?T2_last_name WHERE { ?T1 a :dogs . ?T2 a :owners . ?T1 :dogs\\#ref-owner_id ?T2 .  ?T1 :dogs\\#owner_id ?T1_owner_id . ?T2 :owners\\#first_name ?T2_first_name . ?T2 :owners\\#last_name ?T2_last_name .        } GROUP BY ?T1_owner_id ?T2_first_name ?T2_last_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_owner_id",
+      "aggregation_all",
+      "T2_first_name",
+      "T2_last_name"
+    ],
+    "rows": [
+      {
+        "T1_owner_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "T2_last_name": {
+          "type": "literal",
+          "value": "Funk"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 285,
+  "question_version": 1,
+  "question": "Find the kind of program which most number of students are enrolled in?",
+  "query": "SELECT ?T1_degree_summary_name (count( *) as ?aggregation_all) WHERE { ?T1 a :degree_programs . ?T3 a :student_enrolment . ?T3 :student_enrolment\\#ref-degree_program_id ?T1 .  ?T1 :degree_programs\\#degree_summary_name ?T1_degree_summary_name . ?T1 :degree_programs\\#degree_program_id ?T1_degree_program_id .        } GROUP BY ?T1_degree_summary_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_degree_summary_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_degree_summary_name": {
+          "type": "literal",
+          "value": "Bachelor"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

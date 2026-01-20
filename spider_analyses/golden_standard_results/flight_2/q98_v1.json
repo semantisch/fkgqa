@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 98,
+  "question_version": 1,
+  "question": "How many flights do we have?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :flights .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1200",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kg": "battle_death",
+  "query_id": 260,
+  "question_version": 1,
+  "question": "What are the name and results of the battles when the bulgarian commander is not 'Boril'",
+  "query": "select ?t1_name ?t1_result where { ?t1 a :battle . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#result ?t1_result . ?t1 :battle\\#bulgarian_commander ?t1_bulgarian_commander . FILTER(?t1_bulgarian_commander != 'Boril') .        }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_result"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Adrianople"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Serres"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Rusion"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Rodosto"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Messinopolis"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Siege of Constantinople"
+        },
+        "t1_result": {
+          "type": "literal",
+          "value": "Two Year Truce"
+        }
+      }
+    ]
+  }
+}

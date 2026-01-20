@@ -1,0 +1,27 @@
+@prefix ns1: <http://valuenet/ontop/poker_player#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/poker_player/poker_player_id=1> a <http://valuenet/ontop/poker_player> ;
+    ns1:best_finish 1e+00 ;
+    ns1:earnings 4.7609e+05 ;
+    ns1:final_table_made 4.2e+01 ;
+    ns1:money_rank 6.8e+01 ;
+    ns1:people_id 1 ;
+    ns1:poker_player_id 1 ;
+    ns1:ref-people_id <http://valuenet/ontop/people/people_id=1> .
+
+<http://valuenet/ontop/poker_player/poker_player_id=2> ns1:ref-people_id <http://valuenet/ontop/people/people_id=2> .
+
+<http://valuenet/ontop/poker_player/poker_player_id=3> ns1:ref-people_id <http://valuenet/ontop/people/people_id=5> .
+
+<http://valuenet/ontop/poker_player/poker_player_id=4> a <http://valuenet/ontop/poker_player> ;
+    ns1:best_finish 2e+00 ;
+    ns1:earnings 5.96462e+05 ;
+    ns1:final_table_made 1.9e+01 ;
+    ns1:money_rank 5.8e+01 ;
+    ns1:people_id 6 ;
+    ns1:poker_player_id 4 ;
+    ns1:ref-people_id <http://valuenet/ontop/people/people_id=6> .
+
+<http://valuenet/ontop/poker_player/poker_player_id=5> ns1:ref-people_id <http://valuenet/ontop/people/people_id=7> .
+

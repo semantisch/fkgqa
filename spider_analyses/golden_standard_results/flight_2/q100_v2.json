@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 100,
+  "question_version": 2,
+  "question": "Return the number of airlines in the USA.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :airlines . ?t1 :airlines\\#country ?t1_country . FILTER(?t1_country = 'USA') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:concert_singer:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 16 ;
+    void:distinctSubjects 10 ;
+    void:entities 10 ;
+    void:exampleResource <http://valuenet/ontop/singer/singer_id=3> ;
+    void:properties 8 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#singer_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#age> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#country> ;
+            void:triples 1 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#capacity> ;
+            void:triples 9 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#is_male> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#song_release_year> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#song_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/singer#name> ;
+            void:triples 1 ] ;
+    void:triples 16 ;
+    void:vocabulary <http://valuenet/ontop/singer#>,
+        <http://valuenet/ontop/stadium#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#is_male> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard5.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#country> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#is_male> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#country> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:triples 1 .
+

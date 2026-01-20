@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 426,
+  "question_version": 1,
+  "question": "What are names of countries with the top 3 largest population?",
+  "query": "select ?t1_name where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#population ?t1_population .        }   order by desc (?t1_population) limit 1",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

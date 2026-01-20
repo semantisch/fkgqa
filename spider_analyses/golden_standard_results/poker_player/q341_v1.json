@@ -1,0 +1,49 @@
+{
+  "kg": "poker_player",
+  "query_id": 341,
+  "question_version": 1,
+  "question": "List the earnings of poker players in descending order.",
+  "query": "select ?t1_earnings where { ?t1 a :poker_player . ?t1 :poker_player\\#earnings ?t1_earnings . ?t1 :poker_player\\#earnings ?t1_earnings .        }  order by desc (?t1_earnings)",
+  "results": {
+    "vars": [
+      "t1_earnings"
+    ],
+    "rows": [
+      {
+        "t1_earnings": {
+          "type": "literal",
+          "value": "596462.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_earnings": {
+          "type": "literal",
+          "value": "476090.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_earnings": {
+          "type": "literal",
+          "value": "189233.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_earnings": {
+          "type": "literal",
+          "value": "142800.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_earnings": {
+          "type": "literal",
+          "value": "104871.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

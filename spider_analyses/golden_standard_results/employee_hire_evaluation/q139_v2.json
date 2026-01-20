@@ -1,0 +1,20 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 139,
+  "question_version": 2,
+  "question": "Which employee received the biggest bonus? Give me the employee name.",
+  "query": "select ?t1_name where { ?t1 a :employee . ?t2 a :evaluation . ?t2 :evaluation\\#ref-employee_id ?t1 .  ?t1 :employee\\#name ?t1_name . ?t2 :evaluation\\#bonus ?t2_bonus .        }   order by desc (?t2_bonus) limit 1",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Louis Deacon"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 331,
+  "question_version": 1,
+  "question": "Find the production code and channel of the most recently aired cartoon .",
+  "query": "SELECT ?T1_production_code ?T1_channel WHERE { ?T1 a :cartoon . ?T1 :cartoon\\#production_code ?T1_production_code . ?T1 :cartoon\\#channel ?T1_channel . ?T1 :cartoon\\#original_air_date ?T1_original_air_date .        }   ORDER BY DESC (?T1_original_air_date) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_production_code",
+      "T1_channel"
+    ],
+    "rows": [
+      {
+        "T1_production_code": {
+          "type": "literal",
+          "value": "102.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "T1_channel": {
+          "type": "literal",
+          "value": "701"
+        }
+      }
+    ]
+  }
+}

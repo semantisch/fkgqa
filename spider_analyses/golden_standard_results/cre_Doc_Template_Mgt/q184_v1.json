@@ -1,0 +1,176 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 184,
+  "question_version": 1,
+  "question": "Show all document ids, names and the number of paragraphs in each document.",
+  "query": "select ?t1_document_id ?t2_document_name (count( *) as ?aggregation_all) where { ?t1 a :paragraphs . ?t2 a :documents . ?t1 :paragraphs\\#ref-document_id ?t2 .  ?t1 :paragraphs\\#document_id ?t1_document_id . ?t2 :documents\\#document_name ?t2_document_name .        } group by ?t1_document_id ?t2_document_name",
+  "results": {
+    "vars": [
+      "t1_document_id",
+      "t2_document_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Customer reviews"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Summer Show"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "50123",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Learning French"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "651512",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "How to write a CV"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "33930",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "How Google people work"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "385906526",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "About Korea"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "80",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Welcome to NY"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3830",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Do not panic"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "A history of Arts"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3540024",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_document_name": {
+          "type": "literal",
+          "value": "Palm reading"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

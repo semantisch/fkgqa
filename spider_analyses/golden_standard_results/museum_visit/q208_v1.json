@@ -1,0 +1,21 @@
+{
+  "kg": "museum_visit",
+  "query_id": 208,
+  "question_version": 1,
+  "question": "What is the average age of the visitors whose membership level is not higher than 4?",
+  "query": "select (avg(?T1_age) as ?average_age) WHERE { ?T1 a :visitor . ?T1 :visitor\\#age ?T1_age . ?T1 :visitor\\#level_of_membership ?T1_level_of_membership . FILTER(?T1_level_of_membership <= 4) . }",
+  "results": {
+    "vars": [
+      "average_age"
+    ],
+    "rows": [
+      {
+        "average_age": {
+          "type": "literal",
+          "value": "36",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

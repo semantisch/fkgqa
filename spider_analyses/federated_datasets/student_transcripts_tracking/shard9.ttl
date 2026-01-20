@@ -1,0 +1,59 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/semesters#> .
+@prefix ns3: <http://valuenet/ontop/courses#> .
+@prefix ns4: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=1> ns1:address_id 1 ;
+    ns1:city "Port Chelsea" ;
+    ns1:country "Iceland" ;
+    ns1:line_1 "2294 Grant Square Apt. 235" ;
+    ns1:line_2 "Apt. 370" ;
+    ns1:state_province_county "Virginia" ;
+    ns1:zip_postcode "148" .
+
+<http://valuenet/ontop/addresses/address_id=9> ns1:address_id 9 ;
+    ns1:city "Port Elvisfurt" ;
+    ns1:country "Gabon" ;
+    ns1:line_1 "0643 Muller Vista" ;
+    ns1:line_2 "Suite 383" ;
+    ns1:state_province_county "NorthCarolina" ;
+    ns1:zip_postcode "777" .
+
+<http://valuenet/ontop/courses/course_id=10> ns3:course_description "b" ;
+    ns3:course_id 10 .
+
+<http://valuenet/ontop/semesters/semester_id=1> ns2:semester_id 1 .
+
+<http://valuenet/ontop/semesters/semester_id=10> ns2:semester_id 10 .
+
+<http://valuenet/ontop/semesters/semester_id=11> ns2:semester_id 11 .
+
+<http://valuenet/ontop/semesters/semester_id=12> ns2:semester_id 12 .
+
+<http://valuenet/ontop/semesters/semester_id=13> ns2:semester_id 13 .
+
+<http://valuenet/ontop/semesters/semester_id=14> ns2:semester_id 14 .
+
+<http://valuenet/ontop/semesters/semester_id=15> ns2:semester_id 15 .
+
+<http://valuenet/ontop/semesters/semester_id=2> ns2:semester_id 2 .
+
+<http://valuenet/ontop/semesters/semester_id=3> ns2:semester_id 3 .
+
+<http://valuenet/ontop/semesters/semester_id=4> ns2:semester_id 4 .
+
+<http://valuenet/ontop/semesters/semester_id=5> ns2:semester_id 5 .
+
+<http://valuenet/ontop/semesters/semester_id=6> ns2:semester_id 6 .
+
+<http://valuenet/ontop/semesters/semester_id=7> ns2:semester_id 7 .
+
+<http://valuenet/ontop/semesters/semester_id=8> ns2:semester_id 8 .
+
+<http://valuenet/ontop/semesters/semester_id=9> ns2:semester_id 9 .
+
+<http://valuenet/ontop/transcripts/transcript_id=12> ns4:transcript_id 12 .
+
+<http://valuenet/ontop/transcripts/transcript_id=5> ns4:transcript_id 5 .
+

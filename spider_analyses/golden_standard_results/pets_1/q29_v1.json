@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 29,
+  "question_version": 1,
+  "question": "Find the number of dog pets that are raised by female students (with sex F).",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :pets . ?t13 a :has_pet . ?t13 :has_pet\\#ref-petid ?t1 .  ?t2 :student\\#sex ?t2_sex . ?t1 :pets\\#pettype ?t1_pettype . ?t2 a :student . ?t13 :has_pet\\#ref-stuid ?t2 .  ?t2 :student\\#sex ?t2_sex . ?t1 :pets\\#pettype ?t1_pettype . FILTER(?t2_sex = 'F' && ?t1_pettype = 'dog') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

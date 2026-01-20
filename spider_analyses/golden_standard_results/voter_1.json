@@ -1,0 +1,18 @@
+{
+  "kg": "voter_1",
+  "ttl": "dev_set_clean/materialized_triples/voter_1.ttl",
+  "triples": 984,
+  "distinct_subjects": 320,
+  "distinct_objects": 396,
+  "classes": 3,
+  "properties": 13,
+  "class_partitions": 3,
+  "property_partitions": 13,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/area_code_state#",
+    "http://valuenet/ontop/contestants#",
+    "http://valuenet/ontop/votes#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

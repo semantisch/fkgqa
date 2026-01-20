@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 300,
+  "question_version": 2,
+  "question": "How many transcripts are listed?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :transcripts .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

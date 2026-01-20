@@ -1,0 +1,63 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 292,
+  "question_version": 2,
+  "question": "What is the date and id of the transcript with at least 2 courses listed?",
+  "query": "SELECT ?T1_transcript_date ?T2_transcript_id WHERE { ?T1 a :transcripts . ?T2 a :transcript_contents . ?T2 :transcript_contents\\#ref-transcript_id ?T1 .  ?T1 :transcripts\\#transcript_date ?T1_transcript_date . ?T2 :transcript_contents\\#transcript_id ?T2_transcript_id .        } GROUP BY ?T1_transcript_date ?T2_transcript_id   HAVING(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "T1_transcript_date",
+      "T2_transcript_id"
+    ],
+    "rows": [
+      {
+        "T1_transcript_date": {
+          "type": "literal",
+          "value": "2013-06-30T13:01:40",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "T2_transcript_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_transcript_date": {
+          "type": "literal",
+          "value": "2010-12-13T10:55:15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "T2_transcript_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_transcript_date": {
+          "type": "literal",
+          "value": "1975-05-06T12:04:47",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "T2_transcript_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_transcript_date": {
+          "type": "literal",
+          "value": "1998-11-22T12:18:29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "T2_transcript_id": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

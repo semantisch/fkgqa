@@ -1,0 +1,13 @@
+{
+  "kg": "course_teach",
+  "query_id": 195,
+  "question_version": 2,
+  "question": "What are the names of the teachers who are aged either 32 or 33?",
+  "query": "select ?t1_name where { ?t1 a :teacher . ?t1 :teacher\\#name ?t1_name . ?t1 :teacher\\#age ?t1_age . ?t1 :teacher\\#age ?t1_age . FILTER(?t1_age = '32' || ?t1_age = '33') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": []
+  }
+}

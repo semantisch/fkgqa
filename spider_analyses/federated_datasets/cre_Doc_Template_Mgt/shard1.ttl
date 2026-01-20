@@ -1,0 +1,56 @@
+@prefix ns1: <http://valuenet/ontop/templates#> .
+@prefix ns2: <http://valuenet/ontop/paragraphs#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=243399026> ns2:document_id 651512 ;
+    ns2:paragraph_id 243399026 ;
+    ns2:paragraph_text "Indonesia" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=651512> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=510442723> ns2:document_id 2394 ;
+    ns2:paragraph_id 510442723 ;
+    ns2:paragraph_text "Korea" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=2394> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=65> ns2:document_id 50123 ;
+    ns2:paragraph_id 65 ;
+    ns2:paragraph_text "Palestinian Territory" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=50123> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=9946> ns2:document_id 385906526 ;
+    ns2:paragraph_id 9946 ;
+    ns2:paragraph_text "Fiji" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=385906526> .
+
+<http://valuenet/ontop/templates/template_id=11> ns1:date_effective_from "1996-02-04T11:27:24"^^xsd:dateTime ;
+    ns1:date_effective_to "1995-09-19T22:27:48"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns1:template_details "" ;
+    ns1:template_id 11 ;
+    ns1:template_type_code "BK" ;
+    ns1:version_number 6 .
+
+<http://valuenet/ontop/templates/template_id=15> ns1:date_effective_from "1986-12-09T14:51:36"^^xsd:dateTime ;
+    ns1:date_effective_to "1993-03-24T14:30:23"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=CV> ;
+    ns1:template_details "" ;
+    ns1:template_id 15 ;
+    ns1:template_type_code "CV" ;
+    ns1:version_number 9 .
+
+<http://valuenet/ontop/templates/template_id=21> ns1:date_effective_from "2002-08-25T13:26:23"^^xsd:dateTime ;
+    ns1:date_effective_to "2015-09-06T01:08:44"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=AD> ;
+    ns1:template_details "" ;
+    ns1:template_id 21 ;
+    ns1:template_type_code "AD" ;
+    ns1:version_number 9 .
+
+<http://valuenet/ontop/templates/template_id=8> ns1:date_effective_from "1983-07-16T21:16:16"^^xsd:dateTime ;
+    ns1:date_effective_to "1976-10-28T10:08:50"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns1:template_details "" ;
+    ns1:template_id 8 ;
+    ns1:template_type_code "BK" ;
+    ns1:version_number 3 .
+

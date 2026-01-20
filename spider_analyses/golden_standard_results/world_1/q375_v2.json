@@ -1,0 +1,674 @@
+{
+  "kg": "world_1",
+  "query_id": 375,
+  "question_version": 2,
+  "question": "Give the names of the nations that were founded after 1950.",
+  "query": "select ?t1_name where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#indepyear ?t1_indepyear . FILTER(?t1_indepyear > 1950) .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Angola                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "United Arab Emirates                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Armenia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Antigua and Barbuda                                 "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Azerbaijan                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Burundi                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Benin                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Burkina Faso                                        "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bangladesh                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bahrain                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bahamas                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bosnia and Herzegovina                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Belarus                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Belize                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Barbados                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Brunei                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Botswana                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Central African Republic                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "C\u00f4te d\u2019Ivoire                                       "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Cameroon                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Congo, The Democratic Republic of the               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Congo                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Comoros                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Cape Verde                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Cyprus                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Czech Republic                                      "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Germany                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Djibouti                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Dominica                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Algeria                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Eritrea                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Estonia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Fiji Islands                                        "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Micronesia, Federated States of                     "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gabon                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Georgia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Ghana                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Guinea                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gambia                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Guinea-Bissau                                       "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Equatorial Guinea                                   "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Grenada                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Guyana                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Croatia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jamaica                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kazakstan                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kenya                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kyrgyzstan                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Cambodia                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kiribati                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Saint Kitts and Nevis                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kuwait                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Laos                                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Libyan Arab Jamahiriya                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Saint Lucia                                         "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lesotho                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lithuania                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Latvia                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Morocco                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Moldova                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Madagascar                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Maldives                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Marshall Islands                                    "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Macedonia                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mali                                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Malta                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mozambique                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mauritania                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mauritius                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Malawi                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Malaysia                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Namibia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Niger                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Nigeria                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Nauru                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Oman                                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Palau                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Papua New Guinea                                    "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Qatar                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Russian Federation                                  "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Rwanda                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Sudan                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Senegal                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Singapore                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Solomon Islands                                     "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Sierra Leone                                        "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Somalia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Sao Tome and Principe                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Suriname                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Slovakia                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Slovenia                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Swaziland                                           "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Seychelles                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Chad                                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Togo                                                "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tajikistan                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Turkmenistan                                        "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tonga                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Trinidad and Tobago                                 "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tunisia                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tuvalu                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tanzania                                            "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Uganda                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Ukraine                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Uzbekistan                                          "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Saint Vincent and the Grenadines                    "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Vanuatu                                             "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Samoa                                               "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Zambia                                              "
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Zimbabwe                                            "
+        }
+      }
+    ]
+  }
+}

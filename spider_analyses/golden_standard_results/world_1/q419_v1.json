@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 419,
+  "question_version": 1,
+  "question": "What are the name, independence year, and surface area of the country with the smallest population?",
+  "query": "SELECT ?T1_name ?T1_surfacearea ?T1_indepyear WHERE { ?T1 a :country . ?T1 :country\\#name ?T1_name . ?T1 :country\\#surfacearea ?T1_surfacearea . ?T1 :country\\#indepyear ?T1_indepyear . ?T1 :country\\#population ?T1_population .        }   ORDER BY ASC (?T1_population) LIMIT 1",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

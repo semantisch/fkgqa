@@ -1,0 +1,33 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 303,
+  "question_version": 2,
+  "question": "What is the date and id of the transcript with the least number of results?",
+  "query": "SELECT ?T1_transcript_date (count( *) as ?aggregation_all) ?T2_transcript_id WHERE { ?T1 a :transcripts . ?T2 a :transcript_contents . ?T2 :transcript_contents\\#ref-transcript_id ?T1 .  ?T1 :transcripts\\#transcript_date ?T1_transcript_date . ?T2 :transcript_contents\\#transcript_id ?T2_transcript_id .        } GROUP BY ?T2_transcript_id ?T1_transcript_date ORDER BY ASC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_transcript_date",
+      "aggregation_all",
+      "T2_transcript_id"
+    ],
+    "rows": [
+      {
+        "T1_transcript_date": {
+          "type": "literal",
+          "value": "1975-10-28T15:16:51",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_transcript_id": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

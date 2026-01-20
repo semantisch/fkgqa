@@ -1,0 +1,147 @@
+{
+  "kg": "battle_death",
+  "query_id": 259,
+  "question_version": 1,
+  "question": "What are the death and injury situations caused by the ship with tonnage 't'?",
+  "query": "select ?t1_killed ?t1_injured where { ?t1 a :death . ?t2 a :ship . ?t1 :death\\#ref-caused_by_ship_id ?t2 .  ?t1 :death\\#killed ?t1_killed . ?t1 :death\\#injured ?t1_injured . ?t2 :ship\\#tonnage ?t2_tonnage . FILTER(?t2_tonnage = 't') .        }",
+  "results": {
+    "vars": [
+      "t1_killed",
+      "t1_injured"
+    ],
+    "rows": [
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_killed": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_injured": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

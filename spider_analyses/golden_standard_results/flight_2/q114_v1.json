@@ -1,0 +1,26 @@
+{
+  "kg": "flight_2",
+  "query_id": 114,
+  "question_version": 1,
+  "question": "What is the code of airport that has fewest number of flights?",
+  "query": "SELECT ?T1_airportcode (count( *) as ?aggregation_all) WHERE { ?T1 a :airports . ?T3 a :flights . ?T3 :flights\\#ref-destairport ?T1 .  ?T1 :airports\\#airportcode ?T1_airportcode . ?T1 :airports\\#airportcode ?T1_airportcode .        } GROUP BY ?T1_airportcode  ORDER BY ASC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_airportcode",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_airportcode": {
+          "type": "literal",
+          "value": "AID"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

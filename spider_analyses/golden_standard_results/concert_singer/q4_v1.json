@@ -1,0 +1,25 @@
+{
+  "kg": "concert_singer",
+  "query_id": 4,
+  "question_version": 1,
+  "question": "Show the name and the release year of the song by the youngest singer.",
+  "query": "select ?t1_song_name ?t1_song_release_year where { ?t1 a :singer . ?t1 :singer\\#song_name ?t1_song_name . ?t1 :singer\\#song_release_year ?t1_song_release_year . ?t1 :singer\\#age ?t1_age .        }   order by asc (?t1_age) limit 1",
+  "results": {
+    "vars": [
+      "t1_song_name",
+      "t1_song_release_year"
+    ],
+    "rows": [
+      {
+        "t1_song_name": {
+          "type": "literal",
+          "value": "Love"
+        },
+        "t1_song_release_year": {
+          "type": "literal",
+          "value": "2016"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kg": "pets_1",
+  "query_id": 27,
+  "question_version": 2,
+  "question": "List the maximum weight and type for each type of pet.",
+  "query": "select (max( ?t1_weight) as ?aggregation_t1_weight_64 ) ?t1_pettype where { ?t1 a :pets . ?t1 :pets\\#weight ?t1_weight . ?t1 :pets\\#pettype ?t1_pettype .        } group by ?t1_pettype",
+  "results": {
+    "vars": [
+      "aggregation_t1_weight_64",
+      "t1_pettype"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_weight_64": {
+          "type": "literal",
+          "value": "12.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_pettype": {
+          "type": "literal",
+          "value": "cat"
+        }
+      },
+      {
+        "aggregation_t1_weight_64": {
+          "type": "literal",
+          "value": "13.3999996",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_pettype": {
+          "type": "literal",
+          "value": "dog"
+        }
+      }
+    ]
+  }
+}

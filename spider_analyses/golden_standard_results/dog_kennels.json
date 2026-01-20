@@ -1,0 +1,23 @@
+{
+  "kg": "dog_kennels",
+  "ttl": "dev_set_clean/materialized_triples/dog_kennels.ttl",
+  "triples": 789,
+  "distinct_subjects": 72,
+  "distinct_objects": 472,
+  "classes": 8,
+  "properties": 56,
+  "class_partitions": 8,
+  "property_partitions": 56,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/breeds#",
+    "http://valuenet/ontop/charges#",
+    "http://valuenet/ontop/dogs#",
+    "http://valuenet/ontop/owners#",
+    "http://valuenet/ontop/professionals#",
+    "http://valuenet/ontop/sizes#",
+    "http://valuenet/ontop/treatment_types#",
+    "http://valuenet/ontop/treatments#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 351,
+  "question_version": 1,
+  "question": "What is the average earnings of poker players with height higher than 200?",
+  "query": "select (avg( ?t1_earnings) as ?aggregation_t1_earnings_12 ) where { ?t1 a :poker_player . ?t2 a :people . ?t1 :poker_player\\#ref-people_id ?t2 .  ?t1 :poker_player\\#earnings ?t1_earnings . ?t2 :people\\#height ?t2_height . FILTER(?t2_height > 200) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_earnings_12"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_earnings_12": {
+          "type": "literal",
+          "value": "309445.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

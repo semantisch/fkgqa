@@ -1,0 +1,43 @@
+@prefix ns1: <http://valuenet/ontop/concert#> .
+@prefix ns2: <http://valuenet/ontop/stadium#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/concert/concert_id=4> ns1:concert_id 4 ;
+    ns1:concert_name "Week 1" ;
+    ns1:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=10> ;
+    ns1:stadium_id 10 ;
+    ns1:theme "Wide Awake" ;
+    ns1:year "2014" .
+
+<http://valuenet/ontop/concert/concert_id=5> ns1:concert_id 5 ;
+    ns1:concert_name "Week 1" ;
+    ns1:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=9> ;
+    ns1:stadium_id 9 ;
+    ns1:theme "Happy Tonight" ;
+    ns1:year "2015" .
+
+<http://valuenet/ontop/concert/concert_id=6> ns1:concert_id 6 ;
+    ns1:concert_name "Week 2" ;
+    ns1:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=7> ;
+    ns1:stadium_id 7 ;
+    ns1:theme "Party All Night" ;
+    ns1:year "2015" .
+
+<http://valuenet/ontop/stadium/stadium_id=1> ns2:name "Stark's Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=2> ns2:name "Somerset Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=3> ns2:name "Bayview Stadium" .
+
+<http://valuenet/ontop/stadium/stadium_id=4> ns2:name "Hampden Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=5> ns2:name "Forthbank Stadium" .
+
+<http://valuenet/ontop/stadium/stadium_id=6> ns2:name "Gayfield Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=10> ns2:name "Glebe Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=7> ns2:name "Recreation Park" .
+
+<http://valuenet/ontop/stadium/stadium_id=9> ns2:name "Balmoor" .
+

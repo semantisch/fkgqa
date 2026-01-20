@@ -1,0 +1,138 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:real_estate_properties:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/properties> ;
+            void:distinctObjects 14 ;
+            void:distinctSubjects 1 ;
+            void:properties 14 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#apt_feature_1> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#vendor_requested_price> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#room_count> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#buyer_offered_price> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#property_address> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#property_name> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#date_on_market> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property rdf:type ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#property_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#date_sold> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#property_type_code> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#ref-property_type_code> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#agreed_selling_price> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/properties#apt_feature_2> ;
+                    void:triples 1 ] ;
+            void:triples 14 ] ;
+    void:classes 1 ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 4 ;
+    void:entities 4 ;
+    void:exampleResource <http://valuenet/ontop/properties/property_id=15> ;
+    void:properties 15 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#buyer_offered_price> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#property_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#room_count> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#date_on_market> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property rdf:type ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#property_address> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#agreed_selling_price> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#date_sold> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#property_type_code> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#apt_feature_1> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#ref-property_type_code> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#vendor_requested_price> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#property_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/other_available_features#feature_name> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/properties#apt_feature_2> ;
+            void:triples 1 ] ;
+    void:triples 17 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/other_available_features#>,
+        <http://valuenet/ontop/properties#>,
+        rdf: .
+

@@ -1,0 +1,245 @@
+{
+  "kg": "pets_1",
+  "query_id": 34,
+  "question_version": 1,
+  "question": "Find the id of students who do not have a cat pet.",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_stuid as ?col1) where { ?t1 a :student . ?t1 :student\\#stuid ?t1_stuid .   }}  MINUS {select (?t2_stuid as ?col1) where { ?t2 a :student . ?t3 a :has_pet . ?t3 :has_pet\\#ref-stuid ?t2 .  ?t2 :student\\#stuid ?t2_stuid . ?t2 :student\\#stuid ?t2_stuid . ?t4 :pets\\#pettype ?t4_pettype . ?t4 a :pets . ?t3 :has_pet\\#ref-petid ?t4 .  ?t2 :student\\#stuid ?t2_stuid . ?t2 :student\\#stuid ?t2_stuid . ?t4 :pets\\#pettype ?t4_pettype . FILTER(?t4_pettype = 'cat') .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1002",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1003",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1004",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1005",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1006",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1007",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1008",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1009",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1010",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1011",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1012",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1014",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1015",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1016",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1017",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1018",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1019",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1020",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1021",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1022",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1023",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1024",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1025",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1026",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1027",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1028",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1029",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1030",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1031",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1032",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1033",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1034",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1035",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

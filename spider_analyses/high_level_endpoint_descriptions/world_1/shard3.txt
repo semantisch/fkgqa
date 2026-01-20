@@ -1,0 +1,1 @@
+A global reference dataset describing countries and their major cities with core demographic, economic, political, and geographic characteristics.

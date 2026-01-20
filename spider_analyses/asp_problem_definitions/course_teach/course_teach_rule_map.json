@@ -1,0 +1,15 @@
+{
+  "r1": "horiz:http://valuenet/ontop/teacher",
+  "r2": "vert:http://valuenet/ontop/teacher#age",
+  "r3": "vert:http://valuenet/ontop/teacher#name",
+  "r4": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r5": "vert:http://valuenet/ontop/teacher#hometown",
+  "r6": "vert:http://valuenet/ontop/course#course",
+  "r7": "vert:http://valuenet/ontop/course#course_id",
+  "r8": "vert:http://valuenet/ontop/course_arrange#ref-course_id",
+  "r9": "vert:http://valuenet/ontop/course_arrange#ref-teacher_id",
+  "r10": "sem:http://valuenet/ontop/course",
+  "r11": "sem:http://valuenet/ontop/course_arrange",
+  "r12": "sem:http://valuenet/ontop/teacher",
+  "r13": "vert:http://valuenet/ontop/teacher#teacher_id"
+}

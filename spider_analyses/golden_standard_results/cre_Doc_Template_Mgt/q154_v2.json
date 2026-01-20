@@ -1,0 +1,159 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 154,
+  "question_version": 2,
+  "question": "What are all different template ids used for documents, and how many times were each of them used?",
+  "query": "select ?t1_template_id (count( *) as ?aggregation_all) where { ?t1 a :documents . ?t1 :documents\\#template_id ?t1_template_id .        } group by ?t1_template_id",
+  "results": {
+    "vars": [
+      "t1_template_id",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

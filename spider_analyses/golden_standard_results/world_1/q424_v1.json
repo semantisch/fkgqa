@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 424,
+  "question_version": 1,
+  "question": "Find the average life expectancy and total population for each continent where the average life expectancy is shorter than 72?",
+  "query": "SELECT (sum( ?T1_population) as ?aggregation_T1_population_146 ) (avg( ?T1_lifeexpectancy) as ?aggregation_T1_lifeexpectancy_6 ) ?T1_continent WHERE { ?T1 a :country . ?T1 :country\\#population ?T1_population . ?T1 :country\\#lifeexpectancy ?T1_lifeexpectancy . ?T1 :country\\#continent ?T1_continent . ?T1 :country\\#lifeexpectancy ?T1_lifeexpectancy .        } GROUP BY ?T1_continent   HAVING(avg( ?T1_lifeexpectancy)  < 72)",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

@@ -1,0 +1,13 @@
+@prefix ns1: <http://valuenet/ontop/employee#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/employee/employee_id=1> ns1:age 23 ;
+    ns1:city "Bristol" ;
+    ns1:employee_id 1 ;
+    ns1:name "George Chuter" .
+
+<http://valuenet/ontop/employee/employee_id=5> ns1:age 29 ;
+    ns1:city "Wasps" ;
+    ns1:employee_id 5 ;
+    ns1:name "Tim Payne" .
+

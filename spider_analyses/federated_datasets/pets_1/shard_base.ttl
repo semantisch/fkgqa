@@ -1,0 +1,21 @@
+@prefix ns1: <http://valuenet/ontop/has_pet#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a <http://valuenet/ontop/has_pet> ;
+    ns1:petid 2002 ;
+    ns1:ref-petid <http://valuenet/ontop/pets/petid=2002> ;
+    ns1:ref-stuid <http://valuenet/ontop/student/stuid=1002> ;
+    ns1:stuid 1002 .
+
+[] a <http://valuenet/ontop/has_pet> ;
+    ns1:petid 2003 ;
+    ns1:ref-petid <http://valuenet/ontop/pets/petid=2003> ;
+    ns1:ref-stuid <http://valuenet/ontop/student/stuid=1002> ;
+    ns1:stuid 1002 .
+
+[] a <http://valuenet/ontop/has_pet> ;
+    ns1:petid 2001 ;
+    ns1:ref-petid <http://valuenet/ontop/pets/petid=2001> ;
+    ns1:ref-stuid <http://valuenet/ontop/student/stuid=1001> ;
+    ns1:stuid 1001 .
+

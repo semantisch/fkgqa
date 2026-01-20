@@ -1,0 +1,24 @@
+{
+  "kg": "singer",
+  "input_ttl": "dev_set_clean/materialized_triples/singer.ttl",
+  "total_triples": 104,
+  "shards_total_triples": 104,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/singer",
+      "triple_count": 15
+    },
+    "2": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 31
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/song",
+      "triple_count": 58
+    }
+  },
+  "base_shard": {
+    "triple_count": 0,
+    "path": "shard_base.ttl"
+  }
+}

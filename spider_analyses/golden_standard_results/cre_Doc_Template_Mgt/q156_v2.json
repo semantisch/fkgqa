@@ -1,0 +1,35 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 156,
+  "question_version": 2,
+  "question": "What are the template ids of any templates used in more than a single document?",
+  "query": "select ?t1_template_id where { ?t1 a :documents . ?t1 :documents\\#template_id ?t1_template_id .        } group by ?t1_template_id   having(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "t1_template_id"
+    ],
+    "rows": [
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

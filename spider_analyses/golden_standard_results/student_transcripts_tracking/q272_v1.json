@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 272,
+  "question_version": 1,
+  "question": "How is the math course described?",
+  "query": "select ?t1_course_description where { ?t1 a :courses . ?t1 :courses\\#course_description ?t1_course_description . ?t1 :courses\\#course_name ?t1_course_name . FILTER(?t1_course_name = 'math') .        }",
+  "results": {
+    "vars": [
+      "t1_course_description"
+    ],
+    "rows": [
+      {
+        "t1_course_description": {
+          "type": "literal",
+          "value": "q"
+        }
+      }
+    ]
+  }
+}

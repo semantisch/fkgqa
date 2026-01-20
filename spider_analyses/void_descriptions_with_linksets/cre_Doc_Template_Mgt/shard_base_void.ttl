@@ -1,0 +1,37 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:cre_Doc_Template_Mgt:shard_base.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 5 ;
+    void:entities 5 ;
+    void:exampleResource <http://valuenet/ontop/ref_template_types/template_type_code=BK%20%20%20%20%20%20%20%20%20%20%20%20%20> ;
+    void:properties 2 ;
+    void:propertyPartition [ void:distinctObjects 5 ;
+            void:distinctSubjects 5 ;
+            void:property <http://valuenet/ontop/ref_template_types#template_type_code> ;
+            void:triples 5 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 5 ;
+            void:property <http://valuenet/ontop/ref_template_types#template_type_description> ;
+            void:triples 5 ] ;
+    void:triples 10 ;
+    void:vocabulary <http://valuenet/ontop/ref_template_types#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/ref_template_types#template_type_description> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard_base.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/ref_template_types#template_type_description> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard_base.ttl> ;
+    void:triples 1 .
+

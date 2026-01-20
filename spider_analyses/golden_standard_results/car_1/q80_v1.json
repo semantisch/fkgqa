@@ -1,0 +1,20 @@
+{
+  "kg": "car_1",
+  "query_id": 80,
+  "question_version": 1,
+  "question": "What is the horsepower of the car with the largest accelerate?",
+  "query": "select ?t1_horsepower where { ?t1 a :cars_data . ?t1 :cars_data\\#horsepower ?t1_horsepower . ?t1 :cars_data\\#accelerate ?t1_accelerate .        }   order by desc (?t1_accelerate) limit 1",
+  "results": {
+    "vars": [
+      "t1_horsepower"
+    ],
+    "rows": [
+      {
+        "t1_horsepower": {
+          "type": "literal",
+          "value": "71"
+        }
+      }
+    ]
+  }
+}

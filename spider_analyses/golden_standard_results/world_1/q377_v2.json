@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 377,
+  "question_version": 2,
+  "question": "How much surface area do the countires in the Carribean cover together?",
+  "query": "select (sum( ?t1_surfacearea) as ?aggregation_t1_surfacearea_49 ) where { ?t1 a :country . ?t1 :country\\#surfacearea ?t1_surfacearea . ?t1 :country\\#region ?t1_region . FILTER(?t1_region = 'Caribbean') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_surfacearea_49"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_surfacearea_49": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

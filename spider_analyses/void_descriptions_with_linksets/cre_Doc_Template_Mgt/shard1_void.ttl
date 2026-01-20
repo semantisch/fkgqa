@@ -1,0 +1,274 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:cre_Doc_Template_Mgt:shard1.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 38 ;
+    void:distinctSubjects 8 ;
+    void:entities 8 ;
+    void:exampleResource <http://valuenet/ontop/templates/template_id=11> ;
+    void:properties 11 ;
+    void:propertyPartition [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/paragraphs#document_id> ;
+            void:triples 4 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_details> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/paragraphs#paragraph_text> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_id> ;
+            void:triples 4 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#template_type_code> ;
+            void:triples 4 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#ref-template_type_code> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/paragraphs#paragraph_id> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#date_effective_to> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#date_effective_from> ;
+            void:triples 4 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/templates#version_number> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/paragraphs#ref-document_id> ;
+            void:triples 4 ] ;
+    void:triples 44 ;
+    void:vocabulary <http://valuenet/ontop/paragraphs#>,
+        <http://valuenet/ontop/templates#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_details> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard2.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#paragraph_text> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard2.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#ref-document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard3.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard4.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard2.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#version_number> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard2.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/templates#version_number> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_details> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_details> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#ref-document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard3.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/templates#version_number> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard3.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#ref-template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#ref-template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard4.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/templates#ref-template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard5.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/templates#version_number> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_type_code> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard6.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_details> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard3.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard3.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/templates#template_details> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard4.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/paragraphs#ref-document_id> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard2.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/templates#version_number> ;
+    void:objectsTarget <urn:void:cre_Doc_Template_Mgt:shard4.ttl> ;
+    void:subjectsTarget <urn:void:cre_Doc_Template_Mgt:shard1.ttl> ;
+    void:triples 3 .
+

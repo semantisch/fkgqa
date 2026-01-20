@@ -1,0 +1,13 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 146,
+  "question_version": 2,
+  "question": "Find the districts in which there are both shops selling less than 3000 products and shops selling more than 10000 products.",
+  "query": "select distinct ?t1_district where { ?t1 a :shop . ?t1 :shop\\#district ?t1_district . ?t1 :shop\\#number_products ?t1_number_products . FILTER(?t1_number_products < 3000) . FILTER (?t1_district in (?t2_district)) .   ?t2 a :shop . ?t2 :shop\\#district ?t2_district . ?t2 :shop\\#number_products ?t2_number_products .  FILTER(?t2_number_products > 10000) .             }",
+  "results": {
+    "vars": [
+      "t1_district"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kg": "world_1",
+  "query_id": 405,
+  "question_version": 1,
+  "question": "Find the name, population and expected life length of asian country with the largest area?",
+  "query": "select ?t1_name ?t1_population ?t1_lifeexpectancy where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#population ?t1_population . ?t1 :country\\#lifeexpectancy ?t1_lifeexpectancy . ?t1 :country\\#surfacearea ?t1_surfacearea . ?t1 :country\\#continent ?t1_continent . FILTER(?t1_continent = 'Asia') .        }   order by desc (?t1_surfacearea) limit 1",
+  "results": {
+    "vars": [
+      "?t1_name",
+      "?t1_population",
+      "?t1_lifeexpectancy"
+    ],
+    "rows": [
+      {}
+    ]
+  }
+}

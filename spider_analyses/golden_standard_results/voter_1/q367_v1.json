@@ -1,0 +1,26 @@
+{
+  "kg": "voter_1",
+  "query_id": 367,
+  "question_version": 1,
+  "question": "What are the contestant numbers and names of the contestants who had at least two votes?",
+  "query": "SELECT ?T1_contestant_number ?T1_contestant_name WHERE { ?T1 a :contestants . ?T2 a :votes . ?T2 :votes\\#ref-contestant_number ?T1 .  ?T1 :contestants\\#contestant_number ?T1_contestant_number . ?T1 :contestants\\#contestant_name ?T1_contestant_name . ?T1 :contestants\\#contestant_number ?T1_contestant_number .        } GROUP BY ?T1_contestant_number ?T1_contestant_name   HAVING(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "T1_contestant_number",
+      "T1_contestant_name"
+    ],
+    "rows": [
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kelly Clauss"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+@prefix ns1: <http://valuenet/ontop/airports#> .
+@prefix ns2: <http://valuenet/ontop/airlines#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/airlines/uid=12> ns2:abbreviation "Virgin" ;
+    ns2:airline "Virgin America" ;
+    ns2:country "USA" ;
+    ns2:uid 12 .
+
+<http://valuenet/ontop/airlines/uid=7> ns2:abbreviation "Continental" ;
+    ns2:airline "Continental Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 7 .
+
+<http://valuenet/ontop/airports/airportcode=ABY> ns1:airportcode "ABY" ;
+    ns1:airportname "Dougherty County" ;
+    ns1:city "Albany" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ADG> ns1:airportcode "ADG" ;
+    ns1:airportname "Lenawee County" ;
+    ns1:city "Adrian" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AHF> ns1:airportcode "AHF" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Arapahoe" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AHH> ns1:airportcode "AHH" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Amery" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AHN> ns1:airportcode "AHN" ;
+    ns1:airportname "Athens" ;
+    ns1:city "Athens" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AIA> ns1:airportcode "AIA" ;
+    ns1:airportname "Alliance" ;
+    ns1:city "Alliance" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AID> ns1:airportcode "AID" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Anderson" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AKI> ns1:airportcode "AKI" ;
+    ns1:airportname "Akiak" ;
+    ns1:city "Akiak" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AKK> ns1:airportcode "AKK" ;
+    ns1:airportname "Akhiok SPB" ;
+    ns1:city "Akhiok" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AKO> ns1:airportcode "AKO" ;
+    ns1:airportname "Colorado Plains Regional Airport" ;
+    ns1:city "Akron CO" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AKP> ns1:airportcode "AKP" ;
+    ns1:airportname "Anaktuvuk" ;
+    ns1:city "Anaktuvuk" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALE> ns1:airportcode "ALE" ;
+    ns1:airportname "Alpine" ;
+    ns1:city "Alpine" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALM> ns1:airportcode "ALM" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Alamogordo" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALS> ns1:airportcode "ALS" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Alamosa" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALZ> ns1:airportcode "ALZ" ;
+    ns1:airportname "Alitak SPB" ;
+    ns1:city "Alitak" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANB> ns1:airportcode "ANB" ;
+    ns1:airportname "Anniston Metropolitan" ;
+    ns1:city "Anniston AL" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AND> ns1:airportcode "AND" ;
+    ns1:airportname "Anderson" ;
+    ns1:city "Anderson" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=APN> ns1:airportcode "APN" ;
+    ns1:airportname "Alpena County Regional" ;
+    ns1:city "Alpena" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=APV> ns1:airportcode "APV" ;
+    ns1:airportname "Apple Valley" ;
+    ns1:city "Apple Valley" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ATO> ns1:airportcode "ATO" ;
+    ns1:airportname "Ohio University" ;
+    ns1:city "Athens" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ATW> ns1:airportcode "ATW" ;
+    ns1:airportname "Outagamie County" ;
+    ns1:city "Appleton" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AXG> ns1:airportcode "AXG" ;
+    ns1:airportname "Algona" ;
+    ns1:city "Algona" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=CVO> ns1:airportcode "CVO" ;
+    ns1:airportname "Albany" ;
+    ns1:city "Albany" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=MMI> ns1:airportcode "MMI" ;
+    ns1:airportname "McMinn County" ;
+    ns1:city "Athens" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=NAB> ns1:airportcode "NAB" ;
+    ns1:airportname "Albany NAS" ;
+    ns1:city "Albany" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=QAW> ns1:airportcode "QAW" ;
+    ns1:airportname "Ft Mcclellan Bus Trml" ;
+    ns1:city "Anniston" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=VJI> ns1:airportcode "VJI" ;
+    ns1:airportname "Virginia Highlands" ;
+    ns1:city "Abingdon" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+

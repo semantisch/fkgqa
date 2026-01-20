@@ -1,0 +1,26 @@
+{
+  "kg": "voter_1",
+  "query_id": 374,
+  "question_version": 1,
+  "question": "Return the names of the contestants whose names contain the substring 'Al' .",
+  "query": "SELECT ?T1_contestant_name WHERE { ?T1 a :contestants . ?T1 :contestants\\#contestant_name ?T1_contestant_name . ?T1 :contestants\\#contestant_name ?T1_contestant_name . FILTER(contains (?T1_contestant_name, 'al')) .        }",
+  "results": {
+    "vars": [
+      "T1_contestant_name"
+    ],
+    "rows": [
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Allie Rogalski"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kurt Walser"
+        }
+      }
+    ]
+  }
+}

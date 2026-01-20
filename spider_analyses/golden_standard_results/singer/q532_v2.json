@@ -1,0 +1,70 @@
+{
+  "kg": "singer",
+  "query_id": 532,
+  "question_version": 2,
+  "question": "For each citizenship, what is the maximum net worth?",
+  "query": "select ?t1_citizenship (max( ?t1_net_worth_millions) as ?aggregation_t1_net_worth_millions_168 ) where { ?t1 a :singer . ?t1 :singer\\#citizenship ?t1_citizenship . ?t1 :singer\\#net_worth_millions ?t1_net_worth_millions .        } group by ?t1_citizenship",
+  "results": {
+    "vars": [
+      "t1_citizenship",
+      "aggregation_t1_net_worth_millions_168"
+    ],
+    "rows": [
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "France"
+        },
+        "aggregation_t1_net_worth_millions_168": {
+          "type": "literal",
+          "value": "30.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        },
+        "aggregation_t1_net_worth_millions_168": {
+          "type": "literal",
+          "value": "28.7999992",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Chile"
+        },
+        "aggregation_t1_net_worth_millions_168": {
+          "type": "literal",
+          "value": "17.3999996",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Australia"
+        },
+        "aggregation_t1_net_worth_millions_168": {
+          "type": "literal",
+          "value": "17.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Germany"
+        },
+        "aggregation_t1_net_worth_millions_168": {
+          "type": "literal",
+          "value": "14.3000002",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

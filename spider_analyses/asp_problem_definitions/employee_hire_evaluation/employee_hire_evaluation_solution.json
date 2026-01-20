@@ -1,0 +1,552 @@
+{
+  "optimization": "7",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r13",
+        "r16",
+        "r19",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#ref-employee_id",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r12",
+        "r16",
+        "r19",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/employee#employee_id",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r16",
+        "r19",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/employee#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r13",
+        "r19",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#ref-employee_id",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r19",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/employee#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r16",
+        "r17",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "vert:http://valuenet/ontop/hiring#ref-shop_id",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r17",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/hiring#ref-shop_id",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r11",
+        "r14",
+        "r16",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/shop#name",
+        "sem:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r11",
+        "r14",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/shop#name",
+        "sem:http://valuenet/ontop/employee",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r16",
+        "r19",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r19",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r12",
+        "r16",
+        "r20",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/employee#employee_id",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r16",
+        "r20",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/employee#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r20",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/employee#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r13",
+        "r16",
+        "r20",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#ref-employee_id",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r13",
+        "r20",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/evaluation#ref-employee_id",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r20",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r14",
+        "r16",
+        "r20",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/employee",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r17",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "vert:http://valuenet/ontop/hiring#ref-shop_id",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r11",
+        "r15",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/shop#name",
+        "sem:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r19",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r16",
+        "r17",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "vert:http://valuenet/ontop/hiring#ref-shop_id",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r11",
+        "r15",
+        "r16",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "vert:http://valuenet/ontop/shop#name",
+        "sem:http://valuenet/ontop/evaluation",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r16",
+        "r19",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/hiring",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r16",
+        "r20",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "vert:http://valuenet/ontop/evaluation#bonus",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r15",
+        "r20",
+        "r21",
+        "r22"
+      ],
+      "optimization": "7",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/employee",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/shop",
+        "sem:http://valuenet/ontop/evaluation",
+        "sem:http://valuenet/ontop/shop",
+        "horiz:http://valuenet/ontop/evaluation",
+        "horiz:http://valuenet/ontop/hiring"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

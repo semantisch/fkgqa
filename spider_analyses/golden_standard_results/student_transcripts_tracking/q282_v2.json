@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 282,
+  "question_version": 2,
+  "question": "What is the department description for the one whose name has the word computer?",
+  "query": "select ?t1_department_description where { ?t1 a :departments . ?t1 :departments\\#department_description ?t1_department_description . ?t1 :departments\\#department_name ?t1_department_name . FILTER(contains (?t1_department_name, 'computer')) .        }",
+  "results": {
+    "vars": [
+      "t1_department_description"
+    ],
+    "rows": [
+      {
+        "t1_department_description": {
+          "type": "literal",
+          "value": "error"
+        }
+      }
+    ]
+  }
+}

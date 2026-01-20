@@ -1,0 +1,69 @@
+@prefix ns1: <http://valuenet/ontop/people#> .
+@prefix ns2: <http://valuenet/ontop/poker_player#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/people/people_id=1> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "May 26, 1986" ;
+    ns1:height 2.07e+02 ;
+    ns1:name "Aleksey Ostapenko" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 1 .
+
+<http://valuenet/ontop/people/people_id=2> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "August 16, 1982" ;
+    ns1:height 1.82e+02 ;
+    ns1:name "Teodor Salparov" ;
+    ns1:nationality "Bulgaria" ;
+    ns1:people_id 2 .
+
+<http://valuenet/ontop/people/people_id=3> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "April 17, 1987" ;
+    ns1:height 1.87e+02 ;
+    ns1:name "Roman Bragin" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 3 .
+
+<http://valuenet/ontop/people/people_id=4> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "January 22, 1987" ;
+    ns1:height 1.93e+02 ;
+    ns1:name "Sergey Grankin" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 4 .
+
+<http://valuenet/ontop/people/people_id=5> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "August 8, 1986" ;
+    ns1:height 1.96e+02 ;
+    ns1:name "Yevgeni Sivozhelez" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 5 .
+
+<http://valuenet/ontop/people/people_id=6> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "July 14, 1983" ;
+    ns1:height 1.94e+02 ;
+    ns1:name "Maksim Botin" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 6 .
+
+<http://valuenet/ontop/people/people_id=7> a <http://valuenet/ontop/people> ;
+    ns1:birth_date "February 8, 1981" ;
+    ns1:height 2.05e+02 ;
+    ns1:name "Semen Poltavskiy" ;
+    ns1:nationality "Russia" ;
+    ns1:people_id 7 .
+
+<http://valuenet/ontop/poker_player/poker_player_id=2> a <http://valuenet/ontop/poker_player> ;
+    ns2:best_finish 2e+00 ;
+    ns2:earnings 1.89233e+05 ;
+    ns2:final_table_made 1e+01 ;
+    ns2:money_rank 1.41e+02 ;
+    ns2:people_id 2 ;
+    ns2:poker_player_id 2 .
+
+<http://valuenet/ontop/poker_player/poker_player_id=3> a <http://valuenet/ontop/poker_player> ;
+    ns2:best_finish 1e+00 ;
+    ns2:earnings 1.04871e+05 ;
+    ns2:final_table_made 2.1e+01 ;
+    ns2:money_rank 1.66e+02 ;
+    ns2:people_id 5 ;
+    ns2:poker_player_id 3 .
+

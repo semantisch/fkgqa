@@ -1,0 +1,21 @@
+{
+  "kg": "museum_visit",
+  "query_id": 219,
+  "question_version": 1,
+  "question": "What is the total ticket expense of the visitors whose membership level is 1?",
+  "query": "select (sum( ?t1_total_spent) as ?aggregation_t1_total_spent_166 ) where { ?t1 a :visit . ?t2 a :visitor . ?t1 :visit\\#ref-visitor_id ?t2 .  ?t1 :visit\\#total_spent ?t1_total_spent . ?t2 :visitor\\#level_of_membership ?t2_level_of_membership . FILTER(?t2_level_of_membership = 1) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_total_spent_166"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_total_spent_166": {
+          "type": "literal",
+          "value": "570.8399979999999",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

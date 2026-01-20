@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 376,
+  "question_version": 1,
+  "question": "How many countries have a republic as their form of government?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :country . ?t1 :country\\#governmentform ?t1_governmentform . FILTER(?t1_governmentform = 'Republic') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Information about automobile manufacturers and vehicle model names with associated geographic origin details.

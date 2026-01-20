@@ -1,0 +1,62 @@
+{
+  "kg": "singer",
+  "query_id": 525,
+  "question_version": 2,
+  "question": "What are the names of singers ordered by ascending net worth?",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#net_worth_millions ?t1_net_worth_millions .        }  order by asc (?t1_net_worth_millions)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Abigail Johnson"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Susanne Klatten"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gina Rinehart"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Iris Fontbona"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jacqueline Mars"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Alice Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        }
+      }
+    ]
+  }
+}

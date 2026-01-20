@@ -1,0 +1,74 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 130,
+  "question_version": 1,
+  "question": "Sort employee names by their age in ascending order.",
+  "query": "select ?t1_name where { ?t1 a :employee . ?t1 :employee\\#name ?t1_name . ?t1 :employee\\#age ?t1_age .        }  order by asc (?t1_age)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "George Chuter"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Andrew Sheridan"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lee Mears"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tim Payne"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Matt Stevens"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jason Hobson"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Steve Borthwick"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Louis Deacon"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Phil Vickery"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mark Regan"
+        }
+      }
+    ]
+  }
+}

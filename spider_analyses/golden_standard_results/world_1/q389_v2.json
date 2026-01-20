@@ -1,0 +1,27 @@
+{
+  "kg": "world_1",
+  "query_id": 389,
+  "question_version": 2,
+  "question": "Give the mean GNP and total population of nations which are considered US territory.",
+  "query": "select (avg( ?t1_gnp) as ?aggregation_t1_gnp_158 ) (sum( ?t1_population) as ?aggregation_t1_population_168 ) where { ?t1 a :country . ?t1 :country\\#gnp ?t1_gnp . ?t1 :country\\#population ?t1_population . ?t1 :country\\#governmentform ?t1_governmentform . FILTER(?t1_governmentform = 'US Territory') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_gnp_158",
+      "aggregation_t1_population_168"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_gnp_158": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_t1_population_168": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

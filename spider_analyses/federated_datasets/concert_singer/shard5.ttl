@@ -1,0 +1,10 @@
+@prefix ns1: <http://valuenet/ontop/concert#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/concert/concert_id=3> ns1:concert_id 3 ;
+    ns1:concert_name "Home Visits" ;
+    ns1:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=2> ;
+    ns1:stadium_id 2 ;
+    ns1:theme "Bleeding Love" ;
+    ns1:year "2015" .
+

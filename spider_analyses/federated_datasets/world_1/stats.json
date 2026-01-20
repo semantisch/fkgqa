@@ -1,0 +1,36 @@
+{
+  "kg": "world_1",
+  "input_ttl": "dev_set_clean/materialized_triples/world_1.ttl",
+  "total_triples": 38148,
+  "shards_total_triples": 38148,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/country",
+      "triple_count": 3786
+    },
+    "2": {
+      "rule": "vert:http://valuenet/ontop/city#ref-countrycode",
+      "triple_count": 8189
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/country",
+      "triple_count": 7555
+    },
+    "4": {
+      "rule": "sem:http://valuenet/ontop/countrylanguage",
+      "triple_count": 9924
+    },
+    "5": {
+      "rule": "horiz:http://valuenet/ontop/city",
+      "triple_count": 4290
+    },
+    "6": {
+      "rule": "horiz:http://valuenet/ontop/countrylanguage",
+      "triple_count": 4404
+    }
+  },
+  "base_shard": {
+    "triple_count": 0,
+    "path": "shard_base.ttl"
+  }
+}

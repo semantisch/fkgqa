@@ -1,0 +1,20 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 168,
+  "question_version": 2,
+  "question": "Return the template type code of the template that is used by a document named Data base.",
+  "query": "select ?t1_template_type_code where { ?t1 a :templates . ?t2 a :documents . ?t2 :documents\\#ref-template_id ?t1 .  ?t1 :templates\\#template_type_code ?t1_template_type_code . ?t2 :documents\\#document_name ?t2_document_name . FILTER(?t2_document_name = 'Data base') .        }",
+  "results": {
+    "vars": [
+      "t1_template_type_code"
+    ],
+    "rows": [
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      }
+    ]
+  }
+}

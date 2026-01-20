@@ -1,0 +1,72 @@
+@prefix ns1: <http://valuenet/ontop/song#> .
+@prefix ns2: <http://valuenet/ontop/singer#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer/singer_id=3> ns2:birth_year 1.949e+03 ;
+    ns2:citizenship "United States" ;
+    ns2:name "Alice Walton" ;
+    ns2:net_worth_millions 2.63e+01 ;
+    ns2:singer_id 3 .
+
+<http://valuenet/ontop/song/song_id=1> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=1> ;
+    ns1:sales 1.094e+06 ;
+    ns1:singer_id 1 ;
+    ns1:song_id 1 ;
+    ns1:title "Do They Know It's Christmas" .
+
+<http://valuenet/ontop/song/song_id=2> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=1> ;
+    ns1:sales 5.52407e+05 ;
+    ns1:singer_id 1 ;
+    ns1:song_id 2 ;
+    ns1:title "F**k It (I Don't Want You Back)" .
+
+<http://valuenet/ontop/song/song_id=3> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=2> ;
+    ns1:sales 3.51421e+05 ;
+    ns1:singer_id 2 ;
+    ns1:song_id 3 ;
+    ns1:title "Cha Cha Slide" .
+
+<http://valuenet/ontop/song/song_id=4> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=4> ;
+    ns1:sales 3.35e+05 ;
+    ns1:singer_id 4 ;
+    ns1:song_id 4 ;
+    ns1:title "Call on Me" .
+
+<http://valuenet/ontop/song/song_id=5> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=2> ;
+    ns1:sales 3e+05 ;
+    ns1:singer_id 2 ;
+    ns1:song_id 5 ;
+    ns1:title "Yeah" .
+
+<http://valuenet/ontop/song/song_id=6> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=6> ;
+    ns1:sales 2.92e+05 ;
+    ns1:singer_id 6 ;
+    ns1:song_id 6 ;
+    ns1:title "All This Time" .
+
+<http://valuenet/ontop/song/song_id=7> ns1:highest_position 3e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=5> ;
+    ns1:sales 2.75e+05 ;
+    ns1:singer_id 5 ;
+    ns1:song_id 7 ;
+    ns1:title "Left Outside Alone" .
+
+<http://valuenet/ontop/song/song_id=8> ns1:highest_position 1e+00 ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=7> ;
+    ns1:sales 2.61e+05 ;
+    ns1:singer_id 7 ;
+    ns1:song_id 8 ;
+    ns1:title "Mysterious Girl" .
+
+<http://valuenet/ontop/singer/singer_id=7> ns2:birth_year 1.962e+03 ;
+    ns2:citizenship "Germany" ;
+    ns2:name "Susanne Klatten" ;
+    ns2:net_worth_millions 1.43e+01 ;
+    ns2:singer_id 7 .
+

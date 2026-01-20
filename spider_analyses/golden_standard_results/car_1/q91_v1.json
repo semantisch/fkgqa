@@ -1,0 +1,48 @@
+{
+  "kg": "car_1",
+  "query_id": 91,
+  "question_version": 1,
+  "question": "What are the id and names of the countries which have more than 3 car makers or produce the 'fiat' model?",
+  "query": "SELECT distinct ?col1 ?col2 WHERE { { select (?t1_countryid as ?col1) (?t1_countryname as ?col2) where { ?t1 a :countries . ?t2 a :car_makers . ?t2 :car_makers\\#ref-country ?t1 .  ?t1 :countries\\#countryid ?t1_countryid . ?t1 :countries\\#countryname ?t1_countryname . ?t1 :countries\\#countryid ?t1_countryid .   }} UNION {select (?t1_countryid as ?col1) (?t1_countryname as ?col2) where { ?t1 a :countries . ?t2 a :car_makers . ?t2 :car_makers\\#ref-country ?t1 .  ?t1 :countries\\#countryid ?t1_countryid . ?t1 :countries\\#countryname ?t1_countryname . ?t1 :countries\\#countryid ?t1_countryid . ?t3 :model_list\\#model ?t3_model . ?t3 a :model_list . ?t3 :model_list\\#ref-maker ?t2 .  ?t1 :countries\\#countryid ?t1_countryid . ?t1 :countries\\#countryname ?t1_countryname . ?t1 :countries\\#countryid ?t1_countryid . ?t3 :model_list\\#model ?t3_model . FILTER(?t3_model = 'fiat') .        }      } } group by ?col1 ?col2   having(count( *)  > 3)",
+  "results": {
+    "vars": [
+      "col1",
+      "col2"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "usa"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "germany"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "japan"
+        }
+      }
+    ]
+  }
+}

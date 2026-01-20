@@ -1,0 +1,1 @@
+A global gazetteer of urban settlements with basic administrative location context and population figures.

@@ -1,0 +1,26 @@
+{
+  "kg": "singer",
+  "query_id": 535,
+  "question_version": 2,
+  "question": "What are the names of the singers that have more than one songs?",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t2 a :song . ?t2 :song\\#ref-singer_id ?t1 .  ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#singer_id ?t1_singer_id .        } group by ?t1_name   having(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      }
+    ]
+  }
+}

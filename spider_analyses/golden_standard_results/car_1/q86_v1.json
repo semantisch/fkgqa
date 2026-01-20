@@ -1,0 +1,59 @@
+{
+  "kg": "car_1",
+  "query_id": 86,
+  "question_version": 1,
+  "question": "Among the cars with more than lowest horsepower, which ones do not have more than 3 cylinders? List the car makeid and make name.",
+  "query": "select ?t1_makeid ?t1_make where { ?t1 a :car_names . ?t2 a :cars_data . ?t2 :cars_data\\#ref-id ?t1 .  ?t1 :car_names\\#makeid ?t1_makeid . ?t1 :car_names\\#make ?t1_make . ?t2 :cars_data\\#horsepower ?t2_horsepower . ?t2 :cars_data\\#cylinders ?t2_cylinders . FILTER(?t2_horsepower > ?aggregation_t23_horsepower_8 && ?t2_cylinders <= 3) .       {select (min( ?t23_horsepower) as ?aggregation_t23_horsepower_8 ) where { ?t23 a :cars_data . ?t23 :cars_data\\#horsepower ?t23_horsepower .        }    } }",
+  "results": {
+    "vars": [
+      "t1_makeid",
+      "t1_make"
+    ],
+    "rows": [
+      {
+        "t1_makeid": {
+          "type": "literal",
+          "value": "79",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_make": {
+          "type": "literal",
+          "value": "mazda rx2 coupe"
+        }
+      },
+      {
+        "t1_makeid": {
+          "type": "literal",
+          "value": "119",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_make": {
+          "type": "literal",
+          "value": "mazda rx3"
+        }
+      },
+      {
+        "t1_makeid": {
+          "type": "literal",
+          "value": "251",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_make": {
+          "type": "literal",
+          "value": "mazda rx-4"
+        }
+      },
+      {
+        "t1_makeid": {
+          "type": "literal",
+          "value": "342",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_make": {
+          "type": "literal",
+          "value": "mazda rx-7 gs"
+        }
+      }
+    ]
+  }
+}

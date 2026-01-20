@@ -1,0 +1,135 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 183,
+  "question_version": 2,
+  "question": "Return the different document ids along with the number of paragraphs corresponding to each, ordered by id.",
+  "query": "select ?t1_document_id (count( *) as ?aggregation_all) where { ?t1 a :paragraphs . ?t1 :paragraphs\\#document_id ?t1_document_id . ?t1 :paragraphs\\#document_id ?t1_document_id .        } group by ?t1_document_id order by asc (?t1_document_id)",
+  "results": {
+    "vars": [
+      "t1_document_id",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "80",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3830",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "33930",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "50123",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "651512",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3540024",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "385906526",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

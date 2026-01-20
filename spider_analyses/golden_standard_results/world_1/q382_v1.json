@@ -1,0 +1,14 @@
+{
+  "kg": "world_1",
+  "query_id": 382,
+  "question_version": 1,
+  "question": "What are the region and population of Angola?",
+  "query": "select ?t1_population ?t1_region where { ?t1 a :country . ?t1 :country\\#population ?t1_population . ?t1 :country\\#region ?t1_region . ?t1 :country\\#name ?t1_name . FILTER(?t1_name = 'Angola') .        }",
+  "results": {
+    "vars": [
+      "t1_population",
+      "t1_region"
+    ],
+    "rows": []
+  }
+}

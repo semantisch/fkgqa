@@ -1,0 +1,20 @@
+{
+  "kg": "real_estate_properties",
+  "ttl": "dev_set_clean/materialized_triples/real_estate_properties.ttl",
+  "triples": 339,
+  "distinct_subjects": 40,
+  "distinct_objects": 194,
+  "classes": 5,
+  "properties": 28,
+  "class_partitions": 5,
+  "property_partitions": 28,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/other_available_features#",
+    "http://valuenet/ontop/other_property_features#",
+    "http://valuenet/ontop/properties#",
+    "http://valuenet/ontop/ref_feature_types#",
+    "http://valuenet/ontop/ref_property_types#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

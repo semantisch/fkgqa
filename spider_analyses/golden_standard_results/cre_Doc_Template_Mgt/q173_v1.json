@@ -1,0 +1,14 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 173,
+  "question_version": 1,
+  "question": "Show all template type codes and descriptions.",
+  "query": "select ?t1_template_type_code ?t1_template_type_description where { ?t1 a :reference_template_types . ?t1 :reference_template_types\\#template_type_code ?t1_template_type_code . ?t1 :reference_template_types\\#template_type_description ?t1_template_type_description .        }",
+  "results": {
+    "vars": [
+      "t1_template_type_code",
+      "t1_template_type_description"
+    ],
+    "rows": []
+  }
+}

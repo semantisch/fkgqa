@@ -1,0 +1,79 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:employee_hire_evaluation:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 38 ;
+    void:distinctSubjects 9 ;
+    void:entities 9 ;
+    void:exampleResource <http://valuenet/ontop/hiring/employee_id=3> ;
+    void:properties 16 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#ref-shop_id> ;
+            void:triples 7 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#age> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#employee_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#city> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#number_products> ;
+            void:triples 1 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#start_from> ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#employee_id> ;
+            void:triples 7 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#district> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#shop_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#is_full_time> ;
+            void:triples 7 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#shop_id> ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/hiring#ref-employee_id> ;
+            void:triples 7 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#manager_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#location> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#name> ;
+            void:triples 1 ] ;
+    void:triples 52 ;
+    void:vocabulary <http://valuenet/ontop/employee#>,
+        <http://valuenet/ontop/hiring#>,
+        <http://valuenet/ontop/shop#> .
+

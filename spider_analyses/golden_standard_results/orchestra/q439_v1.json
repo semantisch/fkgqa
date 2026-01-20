@@ -1,0 +1,21 @@
+{
+  "kg": "orchestra",
+  "query_id": 439,
+  "question_version": 1,
+  "question": "What is the average attendance of shows?",
+  "query": "select (avg( ?t1_attendance) as ?aggregation_t1_attendance_48 ) where { ?t1 a :show . ?t1 :show\\#attendance ?t1_attendance .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_attendance_48"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_attendance_48": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

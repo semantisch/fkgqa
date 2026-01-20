@@ -1,0 +1,1 @@
+Academic records data describing students’ enrollments in study programs over terms, the courses and sections they take, and the resulting transcript entries.

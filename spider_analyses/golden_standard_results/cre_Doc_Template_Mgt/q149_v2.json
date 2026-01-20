@@ -1,0 +1,241 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 149,
+  "question_version": 2,
+  "question": "What are the ids, names, and descriptions for all documents?",
+  "query": "select ?t1_document_id ?t1_document_name ?t1_document_description where { ?t1 a :documents . ?t1 :documents\\#document_id ?t1_document_id . ?t1 :documents\\#document_name ?t1_document_name . ?t1 :documents\\#document_description ?t1_document_description .        }",
+  "results": {
+    "vars": [
+      "t1_document_id",
+      "t1_document_name",
+      "t1_document_description"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Introduction of OS"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "n"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Understanding DB"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "y"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Summer Show"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "u"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "76",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Robbin CV"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "y"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "80",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Welcome to NY"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "h"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "82",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Data base"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "w"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Customer reviews"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "y"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3830",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Do not panic"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "k"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "33930",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "How Google people work"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "z"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "50123",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Learning French"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "r"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "651512",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "How to write a CV"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "f"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "801801",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "How to read a book"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "w"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3540024",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Palm reading"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "y"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "A history of Arts"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "h"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "385906526",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_document_name": {
+          "type": "literal",
+          "value": "About Korea"
+        },
+        "t1_document_description": {
+          "type": "literal",
+          "value": "b"
+        }
+      }
+    ]
+  }
+}

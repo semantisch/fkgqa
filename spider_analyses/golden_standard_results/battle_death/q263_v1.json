@@ -1,0 +1,32 @@
+{
+  "kg": "battle_death",
+  "query_id": 263,
+  "question_version": 1,
+  "question": "What is the ship id and name that caused most total injuries?",
+  "query": "SELECT ?T1_id (count( *) as ?aggregation_all) ?T1_name WHERE { ?T1 a :ship . ?T2 a :death . ?T2 :death\\#ref-caused_by_ship_id ?T1 .  ?T1 :ship\\#id ?T1_id . ?T1 :ship\\#name ?T1_name . ?T1 :ship\\#id ?T1_id .        } GROUP BY ?T1_id ?T1_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_id",
+      "aggregation_all",
+      "T1_name"
+    ],
+    "rows": [
+      {
+        "T1_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_name": {
+          "type": "literal",
+          "value": "Mary"
+        }
+      }
+    ]
+  }
+}

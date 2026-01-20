@@ -1,0 +1,1 @@
+Academic record tracking data covering course offerings, transcript entries, and associated mailing address details.

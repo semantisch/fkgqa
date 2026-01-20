@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 329,
+  "question_version": 2,
+  "question": "What is the episode for the TV series named 'Sky Radio'?",
+  "query": "select ?t1_episode where { ?t1 a :tv_series . ?t2 a :tv_channel . ?t1 :tv_series\\#ref-channel ?t2 .  ?t1 :tv_series\\#episode ?t1_episode . ?t2 :tv_channel\\#series_name ?t2_series_name . FILTER(?t2_series_name = 'Sky Radio') .        }",
+  "results": {
+    "vars": [
+      "t1_episode"
+    ],
+    "rows": [
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "A Love of a Lifetime"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Keepers"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "tvshow",
+  "query_id": 327,
+  "question_version": 2,
+  "question": "What is the weekly rank for the episode 'A Love of a Lifetime'?",
+  "query": "select ?t1_weekly_rank where { ?t1 a :tv_series . ?t1 :tv_series\\#weekly_rank ?t1_weekly_rank . ?t1 :tv_series\\#episode ?t1_episode . FILTER(?t1_episode = 'A Love of a Lifetime') .        }",
+  "results": {
+    "vars": [
+      "t1_weekly_rank"
+    ],
+    "rows": [
+      {
+        "t1_weekly_rank": {
+          "type": "literal",
+          "value": "43.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

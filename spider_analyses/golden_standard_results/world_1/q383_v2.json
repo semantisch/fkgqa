@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 383,
+  "question_version": 2,
+  "question": "How long is the people\u201a\u00c4\u00f4s average life expectancy in Central Africa?",
+  "query": "select (avg( ?t1_lifeexpectancy) as ?aggregation_t1_lifeexpectancy_163 ) where { ?t1 a :country . ?t1 :country\\#lifeexpectancy ?t1_lifeexpectancy . ?t1 :country\\#region ?t1_region . FILTER(?t1_region = 'Central Africa') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_lifeexpectancy_163"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_lifeexpectancy_163": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

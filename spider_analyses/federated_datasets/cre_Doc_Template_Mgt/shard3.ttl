@@ -1,0 +1,131 @@
+@prefix ns1: <http://valuenet/ontop/documents#> .
+@prefix ns2: <http://valuenet/ontop/paragraphs#> .
+@prefix ns3: <http://valuenet/ontop/templates#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/documents/document_id=0> ns1:document_description "n" ;
+    ns1:document_id 0 ;
+    ns1:document_name "Introduction of OS" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=7> ;
+    ns1:template_id 7 .
+
+<http://valuenet/ontop/documents/document_id=1> ns1:document_description "y" ;
+    ns1:document_id 1 ;
+    ns1:document_name "Understanding DB" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=25> ;
+    ns1:template_id 25 .
+
+<http://valuenet/ontop/documents/document_id=2394> ns1:document_description "y" ;
+    ns1:document_id 2394 ;
+    ns1:document_name "Customer reviews" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=10> ;
+    ns1:template_id 10 .
+
+<http://valuenet/ontop/documents/document_id=3> ns1:document_description "u" ;
+    ns1:document_id 3 ;
+    ns1:document_name "Summer Show" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=6> ;
+    ns1:template_id 6 .
+
+<http://valuenet/ontop/documents/document_id=33930> ns1:document_description "z" ;
+    ns1:document_id 33930 ;
+    ns1:document_name "How Google people work" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=1> ;
+    ns1:template_id 1 .
+
+<http://valuenet/ontop/documents/document_id=3540024> ns1:document_description "y" ;
+    ns1:document_id 3540024 ;
+    ns1:document_name "Palm reading" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=8> ;
+    ns1:template_id 8 .
+
+<http://valuenet/ontop/documents/document_id=3830> ns1:document_description "k" ;
+    ns1:document_id 3830 ;
+    ns1:document_name "Do not panic" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=14> ;
+    ns1:template_id 14 .
+
+<http://valuenet/ontop/documents/document_id=385906526> ns1:document_description "b" ;
+    ns1:document_id 385906526 ;
+    ns1:document_name "About Korea" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=11> ;
+    ns1:template_id 11 .
+
+<http://valuenet/ontop/documents/document_id=50123> ns1:document_description "r" ;
+    ns1:document_id 50123 ;
+    ns1:document_name "Learning French" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=22> ;
+    ns1:template_id 22 .
+
+<http://valuenet/ontop/documents/document_id=76> ns1:document_description "y" ;
+    ns1:document_id 76 ;
+    ns1:document_name "Robbin CV" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=20> ;
+    ns1:template_id 20 .
+
+<http://valuenet/ontop/documents/document_id=801801> ns1:document_description "w" ;
+    ns1:document_id 801801 ;
+    ns1:document_name "How to read a book" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=4> ;
+    ns1:template_id 4 .
+
+<http://valuenet/ontop/documents/document_id=82> ns1:document_description "w" ;
+    ns1:document_id 82 ;
+    ns1:document_name "Data base" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=11> ;
+    ns1:template_id 11 .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=16615> ns2:document_id 80 ;
+    ns2:paragraph_id 16615 ;
+    ns2:paragraph_text "Japan" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=80> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=241> ns2:document_id 651512 ;
+    ns2:paragraph_id 241 ;
+    ns2:paragraph_text "Jersey" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=651512> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=571212310> ns2:document_id 16514113 ;
+    ns2:paragraph_id 571212310 ;
+    ns2:paragraph_text "Brazil" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=16514113> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=608931827> ns2:document_id 80 ;
+    ns2:paragraph_id 608931827 ;
+    ns2:paragraph_text "Micronesia" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=80> .
+
+<http://valuenet/ontop/templates/template_id=18> ns3:date_effective_from "1984-08-07T13:36:26"^^xsd:dateTime ;
+    ns3:date_effective_to "1998-05-12T12:51:29"^^xsd:dateTime ;
+    ns3:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns3:template_details "" ;
+    ns3:template_id 18 ;
+    ns3:template_type_code "PP" ;
+    ns3:version_number 5 .
+
+<http://valuenet/ontop/documents/document_id=16514113> ns1:document_description "h" ;
+    ns1:document_id 16514113 ;
+    ns1:document_name "A history of Arts" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=25> ;
+    ns1:template_id 25 .
+
+<http://valuenet/ontop/documents/document_id=651512> ns1:document_description "f" ;
+    ns1:document_id 651512 ;
+    ns1:document_name "How to write a CV" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=21> ;
+    ns1:template_id 21 .
+
+<http://valuenet/ontop/templates/template_id=22> ns3:date_effective_from "2005-02-20T00:31:34"^^xsd:dateTime ;
+    ns3:date_effective_to "1989-11-24T19:06:06"^^xsd:dateTime ;
+    ns3:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns3:template_details "" ;
+    ns3:template_id 22 ;
+    ns3:template_type_code "PP" ;
+    ns3:version_number 0 .
+
+<http://valuenet/ontop/documents/document_id=80> ns1:document_description "h" ;
+    ns1:document_id 80 ;
+    ns1:document_name "Welcome to NY" ;
+    ns1:ref-template_id <http://valuenet/ontop/templates/template_id=14> ;
+    ns1:template_id 14 .
+

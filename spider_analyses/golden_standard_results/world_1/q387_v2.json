@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 387,
+  "question_version": 2,
+  "question": "Give the total surface area covered by countries in Asia or Europe.",
+  "query": "select (sum( ?t1_surfacearea) as ?aggregation_t1_surfacearea_107 ) where { ?t1 a :country . ?t1 :country\\#surfacearea ?t1_surfacearea . ?t1 :country\\#continent ?t1_continent . ?t1 :country\\#continent ?t1_continent . FILTER(?t1_continent = 'Asia' || ?t1_continent = 'Europe') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_surfacearea_107"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_surfacearea_107": {
+          "type": "literal",
+          "value": "54930138.900000006",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

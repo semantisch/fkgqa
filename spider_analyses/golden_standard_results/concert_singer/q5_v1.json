@@ -1,0 +1,32 @@
+{
+  "kg": "concert_singer",
+  "query_id": 5,
+  "question_version": 1,
+  "question": "What are all distinct countries where singers above age 20 are from?",
+  "query": "select distinct ?t1_country where { ?t1 a :singer . ?t1 :singer\\#country ?t1_country . ?t1 :singer\\#age ?t1_age . FILTER(?t1_age > 20) .        }",
+  "results": {
+    "vars": [
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "Netherlands"
+        }
+      },
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "United States"
+        }
+      },
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        }
+      }
+    ]
+  }
+}

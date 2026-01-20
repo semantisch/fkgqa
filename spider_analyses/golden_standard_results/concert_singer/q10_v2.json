@@ -1,0 +1,26 @@
+{
+  "kg": "concert_singer",
+  "query_id": 10,
+  "question_version": 2,
+  "question": "What is the name and capacity for the stadium with the highest average attendance?",
+  "query": "select ?t1_name ?t1_capacity where { ?t1 a :stadium . ?t1 :stadium\\#name ?t1_name . ?t1 :stadium\\#capacity ?t1_capacity . ?t1 :stadium\\#average ?t1_average .        }   order by desc (?t1_average) limit 1",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_capacity"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Stark's Park"
+        },
+        "t1_capacity": {
+          "type": "literal",
+          "value": "10104",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

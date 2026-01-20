@@ -1,0 +1,77 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:world_1:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/city> ;
+            void:distinctObjects 2715 ;
+            void:distinctSubjects 685 ;
+            void:properties 7 ;
+            void:propertyPartition [ void:distinctObjects 121 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#countrycode> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 683 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#name> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 679 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#population> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 121 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#ref-countrycode> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 425 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#district> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 685 ;
+                    void:property rdf:type ;
+                    void:triples 685 ],
+                [ void:distinctObjects 685 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#id> ;
+                    void:triples 685 ] ;
+            void:triples 4795 ] ;
+    void:classes 1 ;
+    void:distinctObjects 2826 ;
+    void:distinctSubjects 4079 ;
+    void:entities 4079 ;
+    void:exampleResource <http://valuenet/ontop/city/id=217> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 121 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#countrycode> ;
+            void:triples 685 ],
+        [ void:distinctObjects 232 ;
+            void:distinctSubjects 4079 ;
+            void:property <http://valuenet/ontop/city#ref-countrycode> ;
+            void:triples 4079 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 685 ;
+            void:property rdf:type ;
+            void:triples 685 ],
+        [ void:distinctObjects 685 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#id> ;
+            void:triples 685 ],
+        [ void:distinctObjects 683 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#name> ;
+            void:triples 685 ],
+        [ void:distinctObjects 679 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#population> ;
+            void:triples 685 ],
+        [ void:distinctObjects 425 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#district> ;
+            void:triples 685 ] ;
+    void:triples 8189 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/city#>,
+        rdf: .
+

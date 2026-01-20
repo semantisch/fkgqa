@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 398,
+  "question_version": 1,
+  "question": "What are the names of nations where both English and French are official languages?",
+  "query": "select distinct ?t1_name where { ?t1 a :country . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t1 .  ?t1 :country\\#name ?t1_name . ?t2 :countrylanguage\\#language ?t2_language . ?t2 :countrylanguage\\#isofficial ?t2_isofficial . FILTER(?t2_language = 'English' && ?t2_isofficial = 'T') . FILTER (?t1_name in (?t3_name)) .   ?t3 a :country . ?t4 a :countrylanguage . ?t4 :countrylanguage\\#ref-countrycode ?t3 .  ?t3 :country\\#name ?t3_name . ?t4 :countrylanguage\\#language ?t4_language . ?t4 :countrylanguage\\#isofficial ?t4_isofficial .  FILTER(?t4_language = 'French' && ?t4_isofficial = 'T') .             }",
+  "results": {
+    "vars": [
+      "?t1_name"
+    ],
+    "rows": []
+  }
+}

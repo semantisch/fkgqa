@@ -1,0 +1,143 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:battle_death:shard5.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/ship> ;
+            void:distinctObjects 34 ;
+            void:distinctSubjects 7 ;
+            void:properties 9 ;
+            void:propertyPartition [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#id> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#lost_in_battle> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#location> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#ship_type> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#tonnage> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 7 ;
+                    void:property rdf:type ;
+                    void:triples 7 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#ref-lost_in_battle> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#disposition_of_ship> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/ship#name> ;
+                    void:triples 7 ] ;
+            void:triples 63 ],
+        [ void:class <http://valuenet/ontop/death> ;
+            void:distinctObjects 10 ;
+            void:distinctSubjects 3 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/death#id> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/death#note> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property rdf:type ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/death#injured> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/death#killed> ;
+                    void:triples 3 ] ;
+            void:triples 18 ] ;
+    void:classes 2 ;
+    void:distinctObjects 40 ;
+    void:distinctSubjects 10 ;
+    void:entities 10 ;
+    void:exampleResource <http://valuenet/ontop/ship/id=1> ;
+    void:properties 14 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#tonnage> ;
+            void:triples 7 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#disposition_of_ship> ;
+            void:triples 7 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/death#killed> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/death#note> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 10 ;
+            void:property rdf:type ;
+            void:triples 10 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#location> ;
+            void:triples 7 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#ref-lost_in_battle> ;
+            void:triples 7 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/death#injured> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#ship_type> ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#id> ;
+            void:triples 7 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/death#id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#name> ;
+            void:triples 7 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/ship#lost_in_battle> ;
+            void:triples 7 ] ;
+    void:triples 81 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/death#>,
+        <http://valuenet/ontop/ship#>,
+        rdf: .
+

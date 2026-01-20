@@ -1,0 +1,69 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:battle_death:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/death> ;
+            void:distinctObjects 9 ;
+            void:distinctSubjects 2 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/death#note> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/death#id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/death#injured> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/death#killed> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 2 ;
+                    void:property rdf:type ;
+                    void:triples 2 ] ;
+            void:triples 12 ] ;
+    void:classes 1 ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 2 ;
+    void:entities 2 ;
+    void:exampleResource <http://valuenet/ontop/death/id=12> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/death#injured> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/death#note> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/death#id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/death#killed> ;
+            void:triples 2 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property rdf:type ;
+            void:triples 2 ] ;
+    void:triples 12 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/death#>,
+        rdf: .
+

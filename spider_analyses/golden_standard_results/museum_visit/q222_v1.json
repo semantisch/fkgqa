@@ -1,0 +1,21 @@
+{
+  "kg": "museum_visit",
+  "query_id": 222,
+  "question_version": 1,
+  "question": "How many museums were opened after 2013 or before 2008?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :museum . ?t1 :museum\\#open_year ?t1_open_year . ?t1 :museum\\#open_year ?t1_open_year . FILTER(?t1_open_year > '2013' || ?t1_open_year < '2008') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

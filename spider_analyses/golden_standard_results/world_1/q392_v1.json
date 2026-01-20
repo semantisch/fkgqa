@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 392,
+  "question_version": 1,
+  "question": "What is the total number of languages used in Aruba?",
+  "query": "select (count( ?t1_language) as ?aggregation_t1_language_100 ) where { ?t1 a :countrylanguage . ?t2 a :country . ?t1 :countrylanguage\\#ref-countrycode ?t2 .  ?t1 :countrylanguage\\#language ?t1_language . ?t2 :country\\#name ?t2_name . FILTER(?t2_name = 'Aruba') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_language_100"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_language_100": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

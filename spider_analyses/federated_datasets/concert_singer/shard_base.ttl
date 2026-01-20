@@ -1,0 +1,57 @@
+@prefix ns1: <http://valuenet/ontop/stadium#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/stadium/stadium_id=1> ns1:average 2106 ;
+    ns1:highest 4812 ;
+    ns1:location "Raith Rovers" ;
+    ns1:lowest 1294 ;
+    ns1:stadium_id 1 .
+
+<http://valuenet/ontop/stadium/stadium_id=10> ns1:average 552 ;
+    ns1:highest 780 ;
+    ns1:location "Brechin City" ;
+    ns1:lowest 315 ;
+    ns1:stadium_id 10 .
+
+<http://valuenet/ontop/stadium/stadium_id=2> ns1:average 1477 ;
+    ns1:highest 2363 ;
+    ns1:location "Ayr United" ;
+    ns1:lowest 1057 ;
+    ns1:stadium_id 2 .
+
+<http://valuenet/ontop/stadium/stadium_id=3> ns1:average 864 ;
+    ns1:highest 1980 ;
+    ns1:location "East Fife" ;
+    ns1:lowest 533 ;
+    ns1:stadium_id 3 .
+
+<http://valuenet/ontop/stadium/stadium_id=4> ns1:average 730 ;
+    ns1:highest 1763 ;
+    ns1:location "Queen's Park" ;
+    ns1:lowest 466 ;
+    ns1:stadium_id 4 .
+
+<http://valuenet/ontop/stadium/stadium_id=5> ns1:average 642 ;
+    ns1:highest 1125 ;
+    ns1:location "Stirling Albion" ;
+    ns1:lowest 404 ;
+    ns1:stadium_id 5 .
+
+<http://valuenet/ontop/stadium/stadium_id=6> ns1:average 638 ;
+    ns1:highest 921 ;
+    ns1:location "Arbroath" ;
+    ns1:lowest 411 ;
+    ns1:stadium_id 6 .
+
+<http://valuenet/ontop/stadium/stadium_id=7> ns1:average 637 ;
+    ns1:highest 1057 ;
+    ns1:location "Alloa Athletic" ;
+    ns1:lowest 331 ;
+    ns1:stadium_id 7 .
+
+<http://valuenet/ontop/stadium/stadium_id=9> ns1:average 615 ;
+    ns1:highest 837 ;
+    ns1:location "Peterhead" ;
+    ns1:lowest 400 ;
+    ns1:stadium_id 9 .
+

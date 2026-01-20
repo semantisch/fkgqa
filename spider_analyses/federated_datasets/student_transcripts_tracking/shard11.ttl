@@ -1,0 +1,34 @@
+@prefix ns1: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/transcripts/transcript_id=1> ns1:transcript_date "1988-04-30T01:19:47"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=10> ns1:transcript_date "1975-05-20T18:31:21"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=11> ns1:transcript_date "1986-07-12T07:27:29"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=12> ns1:transcript_date "1985-08-21T09:32:39"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=13> ns1:transcript_date "1985-04-29T01:20:20"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=14> ns1:transcript_date "2002-09-24T06:11:49"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=15> ns1:transcript_date "1998-11-22T12:18:29"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=2> ns1:transcript_date "1975-10-28T15:16:51"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=3> ns1:transcript_date "1984-12-19T00:37:21"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=4> ns1:transcript_date "1999-01-06T20:06:46"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=5> ns1:transcript_date "2013-06-30T13:01:40"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=6> ns1:transcript_date "2010-12-13T10:55:15"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=7> ns1:transcript_date "1990-03-05T11:59:41"^^xsd:dateTime .
+
+<http://valuenet/ontop/transcripts/transcript_id=8> ns1:transcript_date "1975-05-06T12:04:47"^^xsd:dateTime ;
+    ns1:transcript_id 8 .
+
+<http://valuenet/ontop/transcripts/transcript_id=9> ns1:transcript_date "1984-01-18T23:07:07"^^xsd:dateTime .
+

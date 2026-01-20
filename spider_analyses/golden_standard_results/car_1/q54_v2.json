@@ -1,0 +1,140 @@
+{
+  "kg": "car_1",
+  "query_id": 54,
+  "question_version": 2,
+  "question": "What are the different models for the cards produced after 1980?",
+  "query": "select distinct ?t1_model where { ?t1 a :model_list . ?t2 a :car_names . ?t2 :car_names\\#ref-model ?t1 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :cars_data\\#year ?t3_year . ?t3 a :cars_data . ?t3 :cars_data\\#ref-id ?t2 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :cars_data\\#year ?t3_year . FILTER(?t3_year > 1980) .        }",
+  "results": {
+    "vars": [
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "amc"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "buick"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chevrolet"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "datsun"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "dodge"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "ford"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "honda"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mazda"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mercury"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "nissan"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "oldsmobile"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "peugeot"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "plymouth"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "pontiac"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "renault"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "saab"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "subaru"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "toyota"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "volkswagen"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "volvo"
+        }
+      }
+    ]
+  }
+}

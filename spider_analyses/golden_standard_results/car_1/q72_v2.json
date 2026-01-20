@@ -1,0 +1,75 @@
+{
+  "kg": "car_1",
+  "query_id": 72,
+  "question_version": 2,
+  "question": "What is the maximum accelerate for all the different cylinders?",
+  "query": "select (max( ?t1_accelerate) as ?aggregation_t1_accelerate_42 ) ?t1_cylinders where { ?t1 a :cars_data . ?t1 :cars_data\\#accelerate ?t1_accelerate . ?t1 :cars_data\\#cylinders ?t1_cylinders .        } group by ?t1_cylinders",
+  "results": {
+    "vars": [
+      "aggregation_t1_accelerate_42",
+      "t1_cylinders"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_accelerate_42": {
+          "type": "literal",
+          "value": "22.2000008",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_t1_accelerate_42": {
+          "type": "literal",
+          "value": "24.7999992",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_t1_accelerate_42": {
+          "type": "literal",
+          "value": "21.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_t1_accelerate_42": {
+          "type": "literal",
+          "value": "13.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_t1_accelerate_42": {
+          "type": "literal",
+          "value": "20.1000004",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

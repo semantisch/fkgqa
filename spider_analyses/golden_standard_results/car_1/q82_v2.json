@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 82,
+  "question_version": 2,
+  "question": "What is the number of cars with a greater accelerate than the one with the most horsepower?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :cars_data . ?t1 :cars_data\\#accelerate ?t1_accelerate . FILTER(?t1_accelerate > ?t22_accelerate) .       {select ?t22_accelerate where { ?t22 a :cars_data . ?t22 :cars_data\\#accelerate ?t22_accelerate . ?t22 :cars_data\\#horsepower ?t22_horsepower .        }   order by desc (?t22_horsepower) limit 1 } }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "249",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

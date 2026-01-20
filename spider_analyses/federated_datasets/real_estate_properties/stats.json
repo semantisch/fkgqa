@@ -1,0 +1,28 @@
+{
+  "kg": "real_estate_properties",
+  "input_ttl": "dev_set_clean/materialized_triples/real_estate_properties.ttl",
+  "total_triples": 339,
+  "shards_total_triples": 339,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/other_available_features",
+      "triple_count": 89
+    },
+    "2": {
+      "rule": "vert:http://valuenet/ontop/other_available_features#feature_name",
+      "triple_count": 17
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/reference_feature_types",
+      "triple_count": 70
+    },
+    "4": {
+      "rule": "horiz:http://valuenet/ontop/properties",
+      "triple_count": 52
+    }
+  },
+  "base_shard": {
+    "triple_count": 111,
+    "path": "shard_base.ttl"
+  }
+}

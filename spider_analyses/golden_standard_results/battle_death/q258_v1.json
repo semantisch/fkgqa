@@ -1,0 +1,21 @@
+{
+  "kg": "battle_death",
+  "query_id": 258,
+  "question_version": 1,
+  "question": "What is the average number of injuries caused each time?",
+  "query": "select (avg( ?t1_injured) as ?aggregation_t1_injured_63 ) where { ?t1 a :death . ?t1 :death\\#injured ?t1_injured .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_injured_63"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_injured_63": {
+          "type": "literal",
+          "value": "1.076923076923076923076923077",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

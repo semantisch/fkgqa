@@ -1,0 +1,46 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:network_1:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/friend> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 20 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 20 ;
+                    void:property rdf:type ;
+                    void:triples 20 ] ;
+            void:triples 20 ],
+        [ void:class <http://valuenet/ontop/highschooler> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 16 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 16 ;
+                    void:property rdf:type ;
+                    void:triples 16 ] ;
+            void:triples 16 ],
+        [ void:class <http://valuenet/ontop/likes> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 10 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 10 ;
+                    void:property rdf:type ;
+                    void:triples 10 ] ;
+            void:triples 10 ] ;
+    void:classes 3 ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 46 ;
+    void:entities 46 ;
+    void:exampleResource <http://valuenet/ontop/highschooler/id=1782> ;
+    void:properties 1 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 46 ;
+            void:property rdf:type ;
+            void:triples 46 ] ;
+    void:triples 46 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        rdf: .
+

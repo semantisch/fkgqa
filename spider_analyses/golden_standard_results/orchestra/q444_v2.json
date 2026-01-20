@@ -1,0 +1,14 @@
+{
+  "kg": "orchestra",
+  "query_id": 444,
+  "question_version": 2,
+  "question": "What are the names of conductors as well as the corresonding orchestras that they have conducted?",
+  "query": "select ?t1_name ?t2_orchestra where { ?t1 a :conductor . ?t2 a :orchestra . ?t2 :orchestra\\#ref-conductor_id ?t1 .  ?t1 :conductor\\#name ?t1_name . ?t2 :orchestra\\#orchestra ?t2_orchestra .        }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t2_orchestra"
+    ],
+    "rows": []
+  }
+}

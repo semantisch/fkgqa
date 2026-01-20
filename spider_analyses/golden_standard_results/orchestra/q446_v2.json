@@ -1,0 +1,14 @@
+{
+  "kg": "orchestra",
+  "query_id": 446,
+  "question_version": 2,
+  "question": "What is the name of the conductor who has conducted the most orchestras?",
+  "query": "select ?t1_name (count( *) as ?aggregation_all) where { ?t1 a :conductor . ?t2 a :orchestra . ?t2 :orchestra\\#ref-conductor_id ?t1 .  ?t1 :conductor\\#name ?t1_name . ?t1 :conductor\\#conductor_id ?t1_conductor_id .        } group by ?t1_name  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_name",
+      "aggregation_all"
+    ],
+    "rows": []
+  }
+}

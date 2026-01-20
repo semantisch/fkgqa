@@ -1,0 +1,15 @@
+{
+  "kg": "flight_2",
+  "query_id": 116,
+  "question_version": 1,
+  "question": "Find the abbreviation and country of the airline that has fewest number of flights?",
+  "query": "SELECT ?T1_abbreviation (count( *) as ?aggregation_all) ?T1_country WHERE { ?T1 a :airlines . ?T3 a :flights . ?T1 :airlines\\#ref-uid ?T3 .  ?T1 :airlines\\#abbreviation ?T1_abbreviation . ?T1 :airlines\\#country ?T1_country . ?T1 :airlines\\#uid ?T1_uid .        } GROUP BY ?T1_abbreviation ?T1_country  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_abbreviation",
+      "aggregation_all",
+      "T1_country"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,52 @@
+@prefix ns1: <http://valuenet/ontop/visit#> .
+@prefix ns2: <http://valuenet/ontop/museum#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/museum/museum_id=8> a <http://valuenet/ontop/museum> ;
+    ns2:museum_id 8 ;
+    ns2:name "ZirMed Gateway Museum" ;
+    ns2:num_of_staff 12 ;
+    ns2:open_year 2009 .
+
+<http://valuenet/ontop/visit/museum_id=1;visitor_id=5> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 1 ;
+    ns1:num_of_ticket 20 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=5> ;
+    ns1:total_spent 3.2014e+02 ;
+    ns1:visitor_id 5 .
+
+<http://valuenet/ontop/visit/museum_id=2;visitor_id=3> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 2 ;
+    ns1:num_of_ticket 24 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=3> ;
+    ns1:total_spent 2.0998e+02 ;
+    ns1:visitor_id 3 .
+
+<http://valuenet/ontop/visit/museum_id=2;visitor_id=5> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 2 ;
+    ns1:num_of_ticket 4 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=5> ;
+    ns1:total_spent 8.998e+01 ;
+    ns1:visitor_id 5 .
+
+<http://valuenet/ontop/visit/museum_id=4;visitor_id=3> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 4 ;
+    ns1:num_of_ticket 10 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=3> ;
+    ns1:total_spent 3.2044e+02 ;
+    ns1:visitor_id 3 .
+
+<http://valuenet/ontop/visit/museum_id=4;visitor_id=6> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 4 ;
+    ns1:num_of_ticket 3 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=6> ;
+    ns1:total_spent 2.044e+01 ;
+    ns1:visitor_id 6 .
+
+<http://valuenet/ontop/visit/museum_id=8;visitor_id=6> a <http://valuenet/ontop/visit> ;
+    ns1:museum_id 8 ;
+    ns1:num_of_ticket 2 ;
+    ns1:ref-visitor_id <http://valuenet/ontop/visitor/id=6> ;
+    ns1:total_spent 1.998e+01 ;
+    ns1:visitor_id 6 .
+

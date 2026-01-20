@@ -1,0 +1,127 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:student_transcripts_tracking:shard_base.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 165 ;
+    void:distinctSubjects 105 ;
+    void:entities 105 ;
+    void:exampleResource <http://valuenet/ontop/sections/section_id=15> ;
+    void:properties 27 ;
+    void:propertyPartition [ void:distinctObjects 10 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/transcript_contents#ref-transcript_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment_courses#student_course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/transcript_contents#student_course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/degree_programs#ref-department_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/transcript_contents#transcript_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/transcript_contents#ref-student_course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#ref-student_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#student_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#student_enrolment_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment_courses#ref-student_enrolment_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 13 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/departments#department_description> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#ref-semester_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#semester_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment_courses#ref-course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 13 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/sections#section_description> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/departments#department_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment_courses#student_enrolment_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/degree_programs#degree_summary_description> ;
+            void:triples 15 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/semesters#semester_description> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/sections#section_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/sections#ref-course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/semesters#semester_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#ref-degree_program_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment_courses#course_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/student_enrolment#degree_program_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/degree_programs#degree_program_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/sections#course_id> ;
+            void:triples 15 ] ;
+    void:triples 405 ;
+    void:vocabulary <http://valuenet/ontop/degree_programs#>,
+        <http://valuenet/ontop/departments#>,
+        <http://valuenet/ontop/sections#>,
+        <http://valuenet/ontop/semesters#>,
+        <http://valuenet/ontop/student_enrolment#>,
+        <http://valuenet/ontop/student_enrolment_courses#>,
+        <http://valuenet/ontop/transcript_contents#> .
+

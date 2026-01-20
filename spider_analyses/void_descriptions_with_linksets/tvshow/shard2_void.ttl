@@ -1,0 +1,285 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:tvshow:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/tv_series> ;
+            void:distinctObjects 34 ;
+            void:distinctSubjects 4 ;
+            void:properties 10 ;
+            void:propertyPartition [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#air_date> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#rating_share> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#rating> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#weekly_rank> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#viewers_m> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#share> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#channel> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 4 ;
+                    void:property rdf:type ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#id> ;
+                    void:triples 4 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 4 ;
+                    void:property <http://valuenet/ontop/tv_series#ref-channel> ;
+                    void:triples 4 ] ;
+            void:triples 40 ] ;
+    void:classes 1 ;
+    void:distinctObjects 34 ;
+    void:distinctSubjects 4 ;
+    void:entities 4 ;
+    void:exampleResource <http://valuenet/ontop/tv_series/id=4> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 4 ;
+            void:property rdf:type ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#ref-channel> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#channel> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#viewers_m> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#air_date> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#rating> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#weekly_rank> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#rating_share> ;
+            void:triples 4 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#share> ;
+            void:triples 4 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/tv_series#id> ;
+            void:triples 4 ] ;
+    void:triples 40 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/tv_series#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#channel> ;
+    void:objectsTarget <urn:void:tvshow:shard1.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#id> ;
+    void:objectsTarget <urn:void:tvshow:shard6.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#id> ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#channel> ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:tvshow:shard1.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#rating> ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#ref-channel> ;
+    void:objectsTarget <urn:void:tvshow:shard3.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#share> ;
+    void:objectsTarget <urn:void:tvshow:shard6.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#rating> ;
+    void:objectsTarget <urn:void:tvshow:shard5.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#share> ;
+    void:objectsTarget <urn:void:tvshow:shard3.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#ref-channel> ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#share> ;
+    void:objectsTarget <urn:void:tvshow:shard5.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:tvshow:shard6.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#share> ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#rating_share> ;
+    void:objectsTarget <urn:void:tvshow:shard5.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#ref-channel> ;
+    void:objectsTarget <urn:void:tvshow:shard1.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#channel> ;
+    void:objectsTarget <urn:void:tvshow:shard3.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:tvshow:shard5.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#share> ;
+    void:objectsTarget <urn:void:tvshow:shard1.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#id> ;
+    void:objectsTarget <urn:void:tvshow:shard5.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#id> ;
+    void:objectsTarget <urn:void:tvshow:shard1.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:tvshow:shard4.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/tv_series#id> ;
+    void:objectsTarget <urn:void:tvshow:shard3.ttl> ;
+    void:subjectsTarget <urn:void:tvshow:shard2.ttl> ;
+    void:triples 4 .
+

@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 87,
+  "question_version": 1,
+  "question": "What is the maximum miles per gallon of the car with 8 cylinders or produced before 1980 ?",
+  "query": "select ?t1_mpg where { ?t1 a :cars_data . ?t1 :cars_data\\#mpg ?t1_mpg . ?t1 :cars_data\\#mpg ?t1_mpg . ?t1 :cars_data\\#cylinders ?t1_cylinders . ?t1 :cars_data\\#year ?t1_year . FILTER(?t1_cylinders = 8 || ?t1_year < 1980) .        }   order by desc (?t1_mpg) limit 1",
+  "results": {
+    "vars": [
+      "t1_mpg"
+    ],
+    "rows": [
+      {
+        "t1_mpg": {
+          "type": "literal",
+          "value": "43.0999985",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

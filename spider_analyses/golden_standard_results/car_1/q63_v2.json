@@ -1,0 +1,411 @@
+{
+  "kg": "car_1",
+  "query_id": 63,
+  "question_version": 2,
+  "question": "What are the makers and models?",
+  "query": "select ?t1_maker ?t1_model where { ?t1 a :model_list . ?t1 :model_list\\#maker ?t1_maker . ?t1 :model_list\\#model ?t1_model .        }",
+  "results": {
+    "vars": [
+      "t1_maker",
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "amc"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "audi"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "bmw"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "buick"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "cadillac"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "capri"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "chevrolet"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "citroen"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "datsun"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "dodge"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "fiat"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "ford"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "hi"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "honda"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "mazda"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "mercedes"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "mercedes-benz"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "mercury"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "nissan"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "oldsmobile"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "opel"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "peugeot"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "plymouth"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "pontiac"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "16",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "renault"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "17",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "saab"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "subaru"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "toyota"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "triumph"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "volkswagen"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "volvo"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "kia"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "23",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "hyundai"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "jeep"
+        }
+      },
+      {
+        "t1_maker": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_model": {
+          "type": "literal",
+          "value": "scion"
+        }
+      }
+    ]
+  }
+}

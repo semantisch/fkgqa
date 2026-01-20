@@ -1,0 +1,106 @@
+{
+  "kg": "concert_singer",
+  "query_id": 18,
+  "question_version": 1,
+  "question": "Show the name and theme for all concerts and the number of singers in each concert.",
+  "query": "select ?t1_concert_name ?t1_theme (count( *) as ?aggregation_all) where { ?t1 a :concert . ?t13 a :singer_in_concert . ?t13 :singer_in_concert\\#ref-concert_id ?t1 .  ?t1 :concert\\#concert_name ?t1_concert_name . ?t1 :concert\\#theme ?t1_theme .        } group by ?t1_concert_name ?t1_theme",
+  "results": {
+    "vars": [
+      "t1_concert_name",
+      "t1_theme",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Auditions"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Free choice"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Super bootcamp"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Free choice 2"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Home Visits"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Bleeding Love"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Week 1"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Wide Awake"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Week 1"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Happy Tonight"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_concert_name": {
+          "type": "literal",
+          "value": "Week 2"
+        },
+        "t1_theme": {
+          "type": "literal",
+          "value": "Party All Night"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

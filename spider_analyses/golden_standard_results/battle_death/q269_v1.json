@@ -1,0 +1,20 @@
+{
+  "kg": "battle_death",
+  "query_id": 269,
+  "question_version": 1,
+  "question": "What are the notes of the death events which has substring 'East'?",
+  "query": "select ?t1_note where { ?t1 a :death . ?t1 :death\\#note ?t1_note . ?t1 :death\\#note ?t1_note . FILTER(contains (?t1_note, 'East')) .        }",
+  "results": {
+    "vars": [
+      "t1_note"
+    ],
+    "rows": [
+      {
+        "t1_note": {
+          "type": "literal",
+          "value": "East Champaran, Bihar"
+        }
+      }
+    ]
+  }
+}

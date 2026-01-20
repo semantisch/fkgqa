@@ -1,0 +1,231 @@
+{
+  "optimization": "4",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r7",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/other_available_features#feature_name",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/reference_feature_types#feature_type_name",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r7",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/other_available_features#ref-feature_type_code",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r6",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/reference_feature_types#feature_type_name",
+        "sem:http://valuenet/ontop/other_available_features",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r6",
+        "r7",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "sem:http://valuenet/ontop/other_available_features",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r6",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/other_available_features#feature_name",
+        "sem:http://valuenet/ontop/other_available_features",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r6",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/other_available_features#ref-feature_type_code",
+        "sem:http://valuenet/ontop/other_available_features",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r6",
+        "r9"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/properties#property_type_code"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r7",
+        "r9"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "vert:http://valuenet/ontop/properties#property_type_code"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r6",
+        "r10"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/properties#room_count"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r7",
+        "r10"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "vert:http://valuenet/ontop/properties#room_count"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r6",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/other_available_features",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r7",
+        "r11"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "horiz:http://valuenet/ontop/properties"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r6",
+        "r8"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/other_available_features",
+        "vert:http://valuenet/ontop/properties#property_name"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r7",
+        "r8"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/other_available_features",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/reference_feature_types",
+        "vert:http://valuenet/ontop/properties#property_name"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

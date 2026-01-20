@@ -1,0 +1,106 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 490,
+  "question_version": 2,
+  "question": "What are the id, role, and first name of the professionals who have performed two or more treatments?",
+  "query": "select ?t1_professional_id ?t1_role_code ?t1_first_name where { ?t1 a :professionals . ?t2 a :treatments . ?t2 :treatments\\#ref-professional_id ?t1 .  ?t1 :professionals\\#professional_id ?t1_professional_id . ?t1 :professionals\\#role_code ?t1_role_code . ?t1 :professionals\\#first_name ?t1_first_name . ?t1 :professionals\\#professional_id ?t1_professional_id .        } group by ?t1_professional_id ?t1_role_code ?t1_first_name   having(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "t1_professional_id",
+      "t1_role_code",
+      "t1_first_name"
+    ],
+    "rows": [
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Karley"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Domenica"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Sigurd"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Veterenarian"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Vernice"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Veterenarian"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Ruben"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_role_code": {
+          "type": "literal",
+          "value": "Veterenarian"
+        },
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Monte"
+        }
+      }
+    ]
+  }
+}

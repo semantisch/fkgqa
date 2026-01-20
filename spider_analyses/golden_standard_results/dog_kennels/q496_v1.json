@@ -1,0 +1,65 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 496,
+  "question_version": 1,
+  "question": "What are the first name and last name of the professionals who have done treatment with cost below average?",
+  "query": "SELECT DISTINCT ?T1_first_name ?T1_last_name WHERE { ?T1 a :professionals . ?T2 a :treatments . ?T2 :treatments\\#ref-professional_id ?T1 .  ?T1 :professionals\\#first_name ?T1_first_name . ?T1 :professionals\\#last_name ?T1_last_name . ?T2 :treatments\\#cost_of_treatment ?T2_cost_of_treatment . FILTER(?T2_cost_of_treatment < ?aggregation_T23_cost_of_treatment_180) .       {SELECT (avg( ?T23_cost_of_treatment) as ?aggregation_T23_cost_of_treatment_180 ) WHERE { ?T23 a :treatments . ?T23 :treatments\\#cost_of_treatment ?T23_cost_of_treatment .        }    } }",
+  "results": {
+    "vars": [
+      "T1_first_name",
+      "T1_last_name"
+    ],
+    "rows": [
+      {
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Karley"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Hyatt"
+        }
+      },
+      {
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Domenica"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Jacobs"
+        }
+      },
+      {
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Vernice"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Tillman"
+        }
+      },
+      {
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Ruben"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "O'Reilly"
+        }
+      },
+      {
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Monte"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Kshlerin"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "r1": "vert:http://valuenet/ontop/visitor#age",
+  "r2": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r3": "horiz:http://valuenet/ontop/visitor",
+  "r4": "vert:http://valuenet/ontop/visitor#level_of_membership",
+  "r5": "vert:http://valuenet/ontop/visitor#name",
+  "r6": "vert:http://valuenet/ontop/museum#museum_id",
+  "r7": "vert:http://valuenet/ontop/museum#name",
+  "r8": "vert:http://valuenet/ontop/museum#num_of_staff",
+  "r9": "horiz:http://valuenet/ontop/museum",
+  "r10": "vert:http://valuenet/ontop/museum#open_year",
+  "r11": "vert:http://valuenet/ontop/visit#ref-visitor_id",
+  "r12": "vert:http://valuenet/ontop/visitor#id",
+  "r13": "sem:http://valuenet/ontop/visit",
+  "r14": "sem:http://valuenet/ontop/visitor",
+  "r15": "vert:http://valuenet/ontop/visit#museum_id",
+  "r16": "vert:http://valuenet/ontop/visit#ref-museum_id",
+  "r17": "sem:http://valuenet/ontop/museum",
+  "r18": "vert:http://valuenet/ontop/visit#num_of_ticket",
+  "r19": "horiz:http://valuenet/ontop/visit",
+  "r20": "vert:http://valuenet/ontop/visit#total_spent"
+}

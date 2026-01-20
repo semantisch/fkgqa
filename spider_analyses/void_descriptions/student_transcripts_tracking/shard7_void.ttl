@@ -1,0 +1,55 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:student_transcripts_tracking:shard7.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 18 ;
+    void:entities 18 ;
+    void:exampleResource <http://valuenet/ontop/degree_programs/degree_program_id=3> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#zip_postcode> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#line_2> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#city> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/degree_programs#degree_summary_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#line_1> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#address_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/courses#course_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/courses#course_description> ;
+            void:triples 2 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#state_province_county> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/addresses#country> ;
+            void:triples 1 ] ;
+    void:triples 26 ;
+    void:vocabulary <http://valuenet/ontop/addresses#>,
+        <http://valuenet/ontop/courses#>,
+        <http://valuenet/ontop/degree_programs#> .
+

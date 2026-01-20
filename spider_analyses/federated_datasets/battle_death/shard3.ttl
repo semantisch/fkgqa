@@ -1,0 +1,45 @@
+@prefix ns1: <http://valuenet/ontop/death#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/death/id=1> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 1 ;
+    ns1:id 1 ;
+    ns1:injured 0 ;
+    ns1:killed 8 ;
+    ns1:note "Dantewada, Chhattisgarh" .
+
+<http://valuenet/ontop/death/id=13> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 3 ;
+    ns1:id 13 ;
+    ns1:injured 0 ;
+    ns1:killed 25 ;
+    ns1:note "Erraboru, Chhattisgarh" .
+
+<http://valuenet/ontop/death/id=2> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 2 ;
+    ns1:id 2 ;
+    ns1:injured 0 ;
+    ns1:killed 3 ;
+    ns1:note "Dantewada, Chhattisgarh" .
+
+<http://valuenet/ontop/death/id=7> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 5 ;
+    ns1:id 7 ;
+    ns1:injured 5 ;
+    ns1:killed 4 ;
+    ns1:note "Dantewada, Chhattisgarh" .
+
+<http://valuenet/ontop/death/id=8> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 6 ;
+    ns1:id 8 ;
+    ns1:injured 0 ;
+    ns1:killed 0 ;
+    ns1:note "Kanker, Chhattisgarh" .
+
+<http://valuenet/ontop/death/id=9> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 1 ;
+    ns1:id 9 ;
+    ns1:injured 0 ;
+    ns1:killed 29 ;
+    ns1:note "Dantewada, Chhattisgarh" .
+

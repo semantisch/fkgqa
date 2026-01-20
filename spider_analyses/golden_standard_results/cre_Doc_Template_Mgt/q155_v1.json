@@ -1,0 +1,32 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 155,
+  "question_version": 1,
+  "question": "What is the id and type code for the template used by the most documents?",
+  "query": "SELECT ?T1_template_id (count( *) as ?aggregation_all) ?T2_template_type_code WHERE { ?T1 a :documents . ?T2 a :templates . ?T1 :documents\\#ref-template_id ?T2 .  ?T1 :documents\\#template_id ?T1_template_id . ?T2 :templates\\#template_type_code ?T2_template_type_code .        } GROUP BY ?T1_template_id ?T2_template_type_code  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_template_id",
+      "aggregation_all",
+      "T2_template_type_code"
+    ],
+    "rows": [
+      {
+        "T1_template_id": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      }
+    ]
+  }
+}

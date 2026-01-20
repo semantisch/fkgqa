@@ -1,0 +1,56 @@
+{
+  "kg": "car_1",
+  "query_id": 89,
+  "question_version": 1,
+  "question": "What are the name of the countries where there is not a single car maker?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_countryname as ?col1) where { ?t1 a :countries . ?t1 :countries\\#countryname ?t1_countryname .   }}  MINUS {select (?t2_countryname as ?col1) where { ?t2 a :countries . ?t3 a :car_makers . ?t3 :car_makers\\#ref-country ?t2 .  ?t2 :countries\\#countryname ?t2_countryname . ?t2 :countries\\#countryid ?t2_countryid .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "russia"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "nigeria"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "australia"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "new zealand"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "egypt"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "mexico"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "brazil"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+@prefix ns1: <http://valuenet/ontop/airports#> .
+@prefix ns2: <http://valuenet/ontop/airlines#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/airlines/uid=10> ns2:abbreviation "AirTran" ;
+    ns2:airline "AirTran Airways" ;
+    ns2:country "USA" ;
+    ns2:uid 10 .
+
+<http://valuenet/ontop/airlines/uid=2> ns2:abbreviation "USAir" ;
+    ns2:airline "US Airways" ;
+    ns2:country "USA" ;
+    ns2:uid 2 .
+
+<http://valuenet/ontop/airlines/uid=5> ns2:abbreviation "American" ;
+    ns2:airline "American Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 5 .
+
+<http://valuenet/ontop/airlines/uid=6> ns2:abbreviation "Northwest" ;
+    ns2:airline "Northwest Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 6 .
+
+<http://valuenet/ontop/airports/airportcode=AEX> ns1:airportcode "AEX" ;
+    ns1:airportname "Alexandria International" ;
+    ns1:city "Alexandria LA" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AGN> ns1:airportcode "AGN" ;
+    ns1:airportname "Angoon" ;
+    ns1:city "Angoon" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AIV> ns1:airportcode "AIV" ;
+    ns1:airportname "George Downer" ;
+    ns1:city "Aliceville AL" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AKC> ns1:airportcode "AKC" ;
+    ns1:airportname "Fulton International" ;
+    ns1:city "Akron/Canton" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALB> ns1:airportcode "ALB" ;
+    ns1:airportname "Albany International" ;
+    ns1:city "Albany" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALI> ns1:airportcode "ALI" ;
+    ns1:airportname "International" ;
+    ns1:city "Alice" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALX> ns1:airportcode "ALX" ;
+    ns1:airportname "Thomas C Russell Fld" ;
+    ns1:city "Alexander City AL" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANC> ns1:airportcode "ANC" ;
+    ns1:airportname "Ted Stevens Anchorage International Airport" ;
+    ns1:city "Anchorage" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANW> ns1:airportcode "ANW" ;
+    ns1:airportname "Ainsworth" ;
+    ns1:city "Ainsworth" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANY> ns1:airportcode "ANY" ;
+    ns1:airportname "Anthony" ;
+    ns1:city "Anthony" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ASX> ns1:airportcode "ASX" ;
+    ns1:airportname "Ashland" ;
+    ns1:city "Ashland" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AXB> ns1:airportcode "AXB" ;
+    ns1:airportname "Alexandria Bay" ;
+    ns1:city "Alexandria Bay" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=NGZ> ns1:airportcode "NGZ" ;
+    ns1:airportname "NAS" ;
+    ns1:city "Alameda" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=RLI> ns1:airportcode "RLI" ;
+    ns1:airportname "Reilly AHP" ;
+    ns1:city "Anniston" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+

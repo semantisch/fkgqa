@@ -1,0 +1,20 @@
+{
+  "kg": "course_teach",
+  "query_id": 204,
+  "question_version": 1,
+  "question": "Show names of teachers that teach at least two courses.",
+  "query": "select ?t1_name where { ?t1 a :teacher . ?t2 a :course_arrange . ?t2 :course_arrange\\#ref-teacher_id ?t1 .  ?t1 :teacher\\#name ?t1_name . ?t1 :teacher\\#teacher_id ?t1_teacher_id .        } group by ?t1_name   having(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Anne Walker"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 396,
+  "question_version": 1,
+  "question": "How many countries speak both English and Dutch?",
+  "query": "SELECT (count(*) as ?aggregation_all) WHERE {{SELECT ?t1_name WHERE{?t1 a :country . ?t1 :country\\#name ?t1_name . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#language ?t2_language . ?t2 :countrylanguage\\#countrycode ?id .?t1:country\\#code ?id . FILTER(?t2_language ='English')} }{SELECT ?t1_name WHERE{?t1 a :country . ?t1 :country\\#name ?t1_name . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#language ?t2_language . ?t2 :countrylanguage\\#countrycode ?id .?t1:country\\#code ?id . FILTER(?t2_language ='Dutch')}}}",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

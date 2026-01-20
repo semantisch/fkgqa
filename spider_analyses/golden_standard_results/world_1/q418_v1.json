@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 418,
+  "question_version": 1,
+  "question": "Which unique cities are in Asian countries where Chinese is the official language ?",
+  "query": "select distinct ?t1_name where { ?t1 a :city . ?t3 a :country . ?t1 :city\\#ref-countrycode ?t3 .  ?t1 :city\\#name ?t1_name . ?t2 :countrylanguage\\#isofficial ?t2_isofficial . ?t2 :countrylanguage\\#language ?t2_language . ?t3 :country\\#continent ?t3_continent . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t3 .  ?t1 :city\\#name ?t1_name . ?t2 :countrylanguage\\#isofficial ?t2_isofficial . ?t2 :countrylanguage\\#language ?t2_language . ?t3 :country\\#continent ?t3_continent . FILTER(?t2_isofficial = 'T' && ?t2_language = 'Chinese' && ?t3_continent = 'Asia') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

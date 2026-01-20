@@ -1,0 +1,13 @@
+{
+  "kg": "network_1",
+  "query_id": 478,
+  "question_version": 1,
+  "question": "Show the names of students who have at least 2 likes.",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :highschooler . ?T2 a :likes . ?T2 :likes\\#ref-student_id ?T1 .  ?T1 :highschooler\\#name ?T1_name . ?T1 :highschooler\\#id ?T1_id .     ?T2 :likes\\#student_id ?T2_student_id  } GROUP BY ?T2_student_id ?T1_name   HAVING(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "T1_name"
+    ],
+    "rows": []
+  }
+}

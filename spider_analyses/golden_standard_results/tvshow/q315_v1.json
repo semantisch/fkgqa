@@ -1,0 +1,27 @@
+{
+  "kg": "tvshow",
+  "query_id": 315,
+  "question_version": 1,
+  "question": "List the number of different series names and contents in the TV Channel table.",
+  "query": "select distinct (count(distinct ?t1_series_name) as ?aggregation_t1_series_name_136 ) (count(distinct ?t1_content) as ?aggregation_t1_content_102 ) where { ?t1 a :tv_channel . ?t1 :tv_channel\\#series_name ?t1_series_name . ?t1 :tv_channel\\#content ?t1_content .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_series_name_136",
+      "aggregation_t1_content_102"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_series_name_136": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_t1_content_102": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

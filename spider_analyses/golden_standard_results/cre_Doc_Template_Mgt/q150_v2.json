@@ -1,0 +1,37 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 150,
+  "question_version": 2,
+  "question": "Return the names and template ids for documents that contain the letter w in their description.",
+  "query": "select ?t1_document_name ?t1_template_id where { ?t1 a :documents . ?t1 :documents\\#document_name ?t1_document_name . ?t1 :documents\\#template_id ?t1_template_id . ?t1 :documents\\#document_description ?t1_document_description . FILTER(contains (?t1_document_description, 'w')) .        }",
+  "results": {
+    "vars": [
+      "t1_document_name",
+      "t1_template_id"
+    ],
+    "rows": [
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Data base"
+        },
+        "t1_template_id": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "How to read a book"
+        },
+        "t1_template_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

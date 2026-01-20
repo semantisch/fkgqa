@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 104,
+  "question_version": 1,
+  "question": "How many flights depart from 'APG'?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :flights . ?t1 :flights\\#sourceairport ?t1_sourceairport . FILTER(?t1_sourceairport = 'APG') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

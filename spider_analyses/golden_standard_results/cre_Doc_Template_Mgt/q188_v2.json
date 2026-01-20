@@ -1,0 +1,27 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 188,
+  "question_version": 2,
+  "question": "Return the id of the document with the fewest paragraphs.",
+  "query": "SELECT ?T1_document_id (count( *) as ?aggregation_all) WHERE { ?T1 a :paragraphs . ?T1 :paragraphs\\#document_id ?T1_document_id .        } GROUP BY ?T1_document_id  ORDER BY ASC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_document_id",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_document_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

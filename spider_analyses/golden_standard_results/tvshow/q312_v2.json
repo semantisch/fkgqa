@@ -1,0 +1,135 @@
+{
+  "kg": "tvshow",
+  "query_id": 312,
+  "question_version": 2,
+  "question": "What is the name and directors of all the cartoons that are ordered by air date?",
+  "query": "select ?t1_title ?t1_directed_by where { ?t1 a :cartoon . ?t1 :cartoon\\#title ?t1_title . ?t1 :cartoon\\#directed_by ?t1_directed_by . ?t1 :cartoon\\#original_air_date ?t1_original_air_date .        }  order by asc (?t1_original_air_date)",
+  "results": {
+    "vars": [
+      "t1_title",
+      "t1_directed_by"
+    ],
+    "rows": [
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Invasion of the Secret Santas!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Brandon Vietti"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Evil Under the Sea!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Michael Chang"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Return of the Fearsome Fangs!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Brandon Vietti"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Deep Cover for Batman!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Michael Chang"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Eyes of Despero!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Ben Jones"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Dawn of the Dead Man!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Ben Jones"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Day of the Dark Knight!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Ben Jones"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Fall of the Blue Beetle!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Brandon Vietti"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Journey to the Center of the Bat!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Michael Chang"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Enter the Outsiders!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Michael Chang"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Rise of the Blue Beetle!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Ben Jones"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Terror on Dinosaur Island!"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Brandon Vietti"
+        }
+      }
+    ]
+  }
+}

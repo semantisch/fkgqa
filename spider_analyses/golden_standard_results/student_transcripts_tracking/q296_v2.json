@@ -1,0 +1,98 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 296,
+  "question_version": 2,
+  "question": "What is the first name of the student whose permanent address is different from his or her current one?",
+  "query": "select ?t1_first_name where { ?t1 a :students . ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#current_address_id ?t1_current_address_id . ?t1 :students\\#permanent_address_id ?t1_permanent_address_id . FILTER(?t1_current_address_id !=?t1_permanent_address_id) .        }",
+  "results": {
+    "vars": [
+      "t1_first_name"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Timmothy"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Hobart"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Warren"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jarvis"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Stanford"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Frida"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Delaney"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Reva"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Helga"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Gregg"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Orrin"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Deon"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jordy"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jett"
+        }
+      }
+    ]
+  }
+}

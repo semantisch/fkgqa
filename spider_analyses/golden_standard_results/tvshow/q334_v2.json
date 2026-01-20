@@ -1,0 +1,20 @@
+{
+  "kg": "tvshow",
+  "query_id": 334,
+  "question_version": 2,
+  "question": "What are the countries that are not playing cartoons written by Todd Casey?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_country as ?col1) where { ?t1 a :tv_channel . ?t1 :tv_channel\\#country ?t1_country .   }}  MINUS {select (?t2_country as ?col1) where { ?t2 a :tv_channel . ?t3 a :cartoon . ?t3 :cartoon\\#ref-channel ?t2 .  ?t2 :tv_channel\\#country ?t2_country . ?t3 :cartoon\\#written_by ?t3_written_by . FILTER(?t3_written_by = 'Todd Casey') .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Poland"
+        }
+      }
+    ]
+  }
+}

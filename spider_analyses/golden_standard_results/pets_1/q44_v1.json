@@ -1,0 +1,20 @@
+{
+  "kg": "pets_1",
+  "query_id": 44,
+  "question_version": 1,
+  "question": "Find the last name of the student who has a cat that is age 3.",
+  "query": "select ?t1_lname where { ?t1 a :student . ?t2 a :has_pet . ?t2 :has_pet\\#ref-stuid ?t1 .  ?t1 :student\\#lname ?t1_lname . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pet_age ?t3_pet_age . ?t3 :pets\\#pettype ?t3_pettype . ?t3 a :pets . ?t2 :has_pet\\#ref-petid ?t3 .  ?t1 :student\\#lname ?t1_lname . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pet_age ?t3_pet_age . ?t3 :pets\\#pettype ?t3_pettype . FILTER(?t3_pet_age = 3 && ?t3_pettype = 'cat') .        }",
+  "results": {
+    "vars": [
+      "t1_lname"
+    ],
+    "rows": [
+      {
+        "t1_lname": {
+          "type": "literal",
+          "value": "Smith"
+        }
+      }
+    ]
+  }
+}

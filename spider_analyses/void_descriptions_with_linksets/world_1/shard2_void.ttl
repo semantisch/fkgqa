@@ -1,0 +1,301 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:world_1:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/city> ;
+            void:distinctObjects 2715 ;
+            void:distinctSubjects 685 ;
+            void:properties 7 ;
+            void:propertyPartition [ void:distinctObjects 121 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#countrycode> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 683 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#name> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 679 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#population> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 121 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#ref-countrycode> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 425 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#district> ;
+                    void:triples 685 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 685 ;
+                    void:property rdf:type ;
+                    void:triples 685 ],
+                [ void:distinctObjects 685 ;
+                    void:distinctSubjects 685 ;
+                    void:property <http://valuenet/ontop/city#id> ;
+                    void:triples 685 ] ;
+            void:triples 4795 ] ;
+    void:classes 1 ;
+    void:distinctObjects 2826 ;
+    void:distinctSubjects 4079 ;
+    void:entities 4079 ;
+    void:exampleResource <http://valuenet/ontop/city/id=217> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 232 ;
+            void:distinctSubjects 4079 ;
+            void:property <http://valuenet/ontop/city#ref-countrycode> ;
+            void:triples 4079 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 685 ;
+            void:property rdf:type ;
+            void:triples 685 ],
+        [ void:distinctObjects 685 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#id> ;
+            void:triples 685 ],
+        [ void:distinctObjects 683 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#name> ;
+            void:triples 685 ],
+        [ void:distinctObjects 679 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#population> ;
+            void:triples 685 ],
+        [ void:distinctObjects 425 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#district> ;
+            void:triples 685 ],
+        [ void:distinctObjects 121 ;
+            void:distinctSubjects 685 ;
+            void:property <http://valuenet/ontop/city#countrycode> ;
+            void:triples 685 ] ;
+    void:triples 8189 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/city#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 121 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate <http://valuenet/ontop/city#countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 84 ;
+    void:distinctSubjects 637 ;
+    void:linkPredicate <http://valuenet/ontop/city#countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 637 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 9 ;
+    void:linkPredicate <http://valuenet/ontop/city#population> ;
+    void:objectsTarget <urn:void:world_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 9 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/city#name> ;
+    void:objectsTarget <urn:void:world_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 75 ;
+    void:distinctSubjects 625 ;
+    void:linkPredicate <http://valuenet/ontop/city#countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 625 .
+
+[] a void:Linkset ;
+    void:distinctObjects 164 ;
+    void:distinctSubjects 384 ;
+    void:linkPredicate <http://valuenet/ontop/city#district> ;
+    void:objectsTarget <urn:void:world_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 384 .
+
+[] a void:Linkset ;
+    void:distinctObjects 13 ;
+    void:distinctSubjects 13 ;
+    void:linkPredicate <http://valuenet/ontop/city#population> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 13 .
+
+[] a void:Linkset ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 7 ;
+    void:linkPredicate <http://valuenet/ontop/city#name> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 7 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 145 ;
+    void:distinctSubjects 353 ;
+    void:linkPredicate <http://valuenet/ontop/city#district> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 353 .
+
+[] a void:Linkset ;
+    void:distinctObjects 121 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate <http://valuenet/ontop/city#countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 13 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/city#population> ;
+    void:objectsTarget <urn:void:world_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 150 ;
+    void:distinctSubjects 364 ;
+    void:linkPredicate <http://valuenet/ontop/city#district> ;
+    void:objectsTarget <urn:void:world_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 364 .
+
+[] a void:Linkset ;
+    void:distinctObjects 22 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/city#population> ;
+    void:objectsTarget <urn:void:world_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 16 ;
+    void:distinctSubjects 18 ;
+    void:linkPredicate <http://valuenet/ontop/city#population> ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 18 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/city#name> ;
+    void:objectsTarget <urn:void:world_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:world_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 232 ;
+    void:distinctSubjects 4079 ;
+    void:linkPredicate <http://valuenet/ontop/city#ref-countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 4079 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:world_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 7 ;
+    void:linkPredicate <http://valuenet/ontop/city#name> ;
+    void:objectsTarget <urn:void:world_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 7 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:world_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 158 ;
+    void:distinctSubjects 384 ;
+    void:linkPredicate <http://valuenet/ontop/city#district> ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 384 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 685 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 685 .
+
+[] a void:Linkset ;
+    void:distinctObjects 79 ;
+    void:distinctSubjects 628 ;
+    void:linkPredicate <http://valuenet/ontop/city#countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 628 .
+
+[] a void:Linkset ;
+    void:distinctObjects 232 ;
+    void:distinctSubjects 4079 ;
+    void:linkPredicate <http://valuenet/ontop/city#ref-countrycode> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 4079 .
+
+[] a void:Linkset ;
+    void:distinctObjects 152 ;
+    void:distinctSubjects 358 ;
+    void:linkPredicate <http://valuenet/ontop/city#district> ;
+    void:objectsTarget <urn:void:world_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 358 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/city#name> ;
+    void:objectsTarget <urn:void:world_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 54 ;
+    void:distinctSubjects 54 ;
+    void:linkPredicate <http://valuenet/ontop/city#id> ;
+    void:objectsTarget <urn:void:world_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:world_1:shard2.ttl> ;
+    void:triples 54 .
+

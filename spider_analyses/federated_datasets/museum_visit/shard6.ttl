@@ -1,0 +1,9 @@
+@prefix ns1: <http://valuenet/ontop/museum#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/museum/museum_id=6> a <http://valuenet/ontop/museum> ;
+    ns1:museum_id 6 ;
+    ns1:name "Place Tower Museum" ;
+    ns1:num_of_staff 16 ;
+    ns1:open_year 2008 .
+

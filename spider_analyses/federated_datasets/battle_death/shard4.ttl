@@ -1,0 +1,28 @@
+@prefix ns1: <http://valuenet/ontop/death#> .
+
+<http://valuenet/ontop/death/id=1> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=1> .
+
+<http://valuenet/ontop/death/id=10> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=3> .
+
+<http://valuenet/ontop/death/id=11> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=2> .
+
+<http://valuenet/ontop/death/id=12> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=5> .
+
+<http://valuenet/ontop/death/id=13> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=3> .
+
+<http://valuenet/ontop/death/id=2> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=2> .
+
+<http://valuenet/ontop/death/id=3> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=3> .
+
+<http://valuenet/ontop/death/id=4> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=4> .
+
+<http://valuenet/ontop/death/id=5> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=4> .
+
+<http://valuenet/ontop/death/id=6> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=5> .
+
+<http://valuenet/ontop/death/id=7> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=5> .
+
+<http://valuenet/ontop/death/id=8> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=6> .
+
+<http://valuenet/ontop/death/id=9> ns1:ref-caused_by_ship_id <http://valuenet/ontop/ship/id=1> .
+

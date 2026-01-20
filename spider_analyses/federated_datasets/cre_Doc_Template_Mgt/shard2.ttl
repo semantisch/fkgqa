@@ -1,0 +1,143 @@
+@prefix ns1: <http://valuenet/ontop/templates#> .
+@prefix ns2: <http://valuenet/ontop/paragraphs#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/documents/document_id=0> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=1> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=3> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=33930> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=3540024> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=3830> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=385906526> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=50123> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=651512> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=76> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=80> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=801801> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=82> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=1104059> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=16615> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=241> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=243399026> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=280120913> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=3708> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=510442723> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=571212310> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=608931827> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=65> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=7> a <http://valuenet/ontop/paragraphs> ;
+    ns2:document_id 2394 ;
+    ns2:paragraph_id 7 ;
+    ns2:paragraph_text "Korea" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=2394> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=765713812> a <http://valuenet/ontop/paragraphs> ;
+    ns2:document_id 16514113 ;
+    ns2:paragraph_id 765713812 ;
+    ns2:paragraph_text "Ireland" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=16514113> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=9> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=946335436> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=9946> a <http://valuenet/ontop/paragraphs> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=AD%20%20%20%20%20%20%20%20%20%20%20%20%20> a <http://valuenet/ontop/ref_template_types> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=BK%20%20%20%20%20%20%20%20%20%20%20%20%20> a <http://valuenet/ontop/ref_template_types> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=CV%20%20%20%20%20%20%20%20%20%20%20%20%20> a <http://valuenet/ontop/ref_template_types> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=PP%20%20%20%20%20%20%20%20%20%20%20%20%20> a <http://valuenet/ontop/ref_template_types> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=PPT%20%20%20%20%20%20%20%20%20%20%20%20> a <http://valuenet/ontop/ref_template_types> .
+
+<http://valuenet/ontop/templates/template_id=0> a <http://valuenet/ontop/templates> ;
+    ns1:date_effective_from "2005-11-12T07:09:48"^^xsd:dateTime ;
+    ns1:date_effective_to "2008-01-05T14:19:28"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns1:template_details "" ;
+    ns1:template_id 0 ;
+    ns1:template_type_code "PP" ;
+    ns1:version_number 5 .
+
+<http://valuenet/ontop/templates/template_id=1> a <http://valuenet/ontop/templates> ;
+    ns1:date_effective_from "2010-09-24T01:15:11"^^xsd:dateTime ;
+    ns1:date_effective_to "1999-07-08T03:31:04"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns1:template_details "" ;
+    ns1:template_id 1 ;
+    ns1:template_type_code "PP" ;
+    ns1:version_number 9 .
+
+<http://valuenet/ontop/templates/template_id=10> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=11> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=14> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=15> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=16> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=18> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=19> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=20> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=21> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=22> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=23> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=24> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=25> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=4> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=6> a <http://valuenet/ontop/templates> ;
+    ns1:date_effective_from "1975-05-20T22:51:19"^^xsd:dateTime ;
+    ns1:date_effective_to "1992-05-02T20:06:11"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PPT> ;
+    ns1:template_details "" ;
+    ns1:template_id 6 ;
+    ns1:template_type_code "PPT" ;
+    ns1:version_number 2 .
+
+<http://valuenet/ontop/templates/template_id=7> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=8> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/templates/template_id=9> a <http://valuenet/ontop/templates> .
+
+<http://valuenet/ontop/documents/document_id=16514113> a <http://valuenet/ontop/documents> .
+
+<http://valuenet/ontop/documents/document_id=2394> a <http://valuenet/ontop/documents> .
+

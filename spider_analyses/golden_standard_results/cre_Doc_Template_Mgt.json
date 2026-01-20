@@ -1,0 +1,19 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "ttl": "dev_set_clean/materialized_triples/cre_Doc_Template_Mgt.ttl",
+  "triples": 340,
+  "distinct_subjects": 55,
+  "distinct_objects": 173,
+  "classes": 4,
+  "properties": 19,
+  "class_partitions": 4,
+  "property_partitions": 19,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/documents#",
+    "http://valuenet/ontop/paragraphs#",
+    "http://valuenet/ontop/ref_template_types#",
+    "http://valuenet/ontop/templates#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

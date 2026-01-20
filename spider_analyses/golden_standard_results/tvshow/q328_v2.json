@@ -1,0 +1,20 @@
+{
+  "kg": "tvshow",
+  "query_id": 328,
+  "question_version": 2,
+  "question": "What is the name of the series that has the episode 'A Love of a Lifetime'?",
+  "query": "select ?t1_series_name where { ?t1 a :tv_channel . ?t2 a :tv_series . ?t2 :tv_series\\#ref-channel ?t1 .  ?t1 :tv_channel\\#series_name ?t1_series_name . ?t2 :tv_series\\#episode ?t2_episode . FILTER(?t2_episode = 'A Love of a Lifetime') .        }",
+  "results": {
+    "vars": [
+      "t1_series_name"
+    ],
+    "rows": [
+      {
+        "t1_series_name": {
+          "type": "literal",
+          "value": "Sky Radio"
+        }
+      }
+    ]
+  }
+}

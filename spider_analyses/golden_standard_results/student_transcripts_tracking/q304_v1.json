@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 304,
+  "question_version": 1,
+  "question": "Find the semester when both Master students and Bachelor students got enrolled in.",
+  "query": "select distinct ?t1_semester_id where { \n    ?t1 a :student_enrolment . \n    ?t2 a :degree_programs . \n    ?t1 :student_enrolment\\#ref-degree_program_id ?t2 . \n    ?t1 :student_enrolment\\#semester_id ?t1_semester_id . \n    ?t2 :degree_programs\\#degree_summary_name ?t2_degree_summary_name . \n    FILTER(?t2_degree_summary_name = 'Master') . \n    FILTER (?t1_semester_id in (?t3_semester_id)) .  \n     ?t3 a :student_enrolment . ?t4 a :degree_programs . ?t3 :student_enrolment\\#ref-degree_program_id ?t4 .  ?t3 :student_enrolment\\#semester_id ?t3_semester_id . ?t4 :degree_programs\\#degree_summary_name ?t4_degree_summary_name . FILTER(?t4_degree_summary_name = 'Bachelor') .        } ",
+  "results": {
+    "vars": [
+      "t1_semester_id"
+    ],
+    "rows": [
+      {
+        "t1_semester_id": {
+          "type": "literal",
+          "value": "13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

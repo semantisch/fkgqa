@@ -1,0 +1,25 @@
+{
+  "kg": "tvshow",
+  "query_id": 332,
+  "question_version": 1,
+  "question": "Find the package choice and series name of the TV channel that has high definition TV.",
+  "query": "select ?t1_package_option ?t1_series_name where { ?t1 a :tv_channel . ?t1 :tv_channel\\#package_option ?t1_package_option . ?t1 :tv_channel\\#series_name ?t1_series_name . ?t1 :tv_channel\\#high_definition_tv ?t1_high_definition_tv . FILTER(?t1_high_definition_tv = 'yes') .        }",
+  "results": {
+    "vars": [
+      "t1_package_option",
+      "t1_series_name"
+    ],
+    "rows": [
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia + Sky HD"
+        },
+        "t1_series_name": {
+          "type": "literal",
+          "value": "MTV Live HD"
+        }
+      }
+    ]
+  }
+}

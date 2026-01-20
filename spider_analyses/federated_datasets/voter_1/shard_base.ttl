@@ -1,0 +1,39 @@
+@prefix ns1: <http://valuenet/ontop/votes#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:area_code 209 ;
+    ns1:contestant_number 3 ;
+    ns1:created "2018-03-09T19:03:39"^^xsd:dateTime ;
+    ns1:phone_number "6209222712" ;
+    ns1:ref-area_code <http://valuenet/ontop/area_code_state/area_code=209> ;
+    ns1:ref-contestant_number <http://valuenet/ontop/contestants/contestant_number=3> ;
+    ns1:state "CA" ;
+    ns1:vote_id 3 .
+
+[] ns1:area_code 917 ;
+    ns1:contestant_number 3 ;
+    ns1:created "2018-03-09T19:03:36"^^xsd:dateTime ;
+    ns1:phone_number "7148407040" ;
+    ns1:ref-area_code <http://valuenet/ontop/area_code_state/area_code=917> ;
+    ns1:ref-contestant_number <http://valuenet/ontop/contestants/contestant_number=3> ;
+    ns1:state "NY" ;
+    ns1:vote_id 2 .
+
+[] ns1:area_code 914 ;
+    ns1:contestant_number 2 ;
+    ns1:created "2018-03-09T19:03:21"^^xsd:dateTime ;
+    ns1:phone_number "7182887233" ;
+    ns1:ref-area_code <http://valuenet/ontop/area_code_state/area_code=914> ;
+    ns1:ref-contestant_number <http://valuenet/ontop/contestants/contestant_number=2> ;
+    ns1:state "NY" ;
+    ns1:vote_id 1 .
+
+[] ns1:area_code 973 ;
+    ns1:contestant_number 5 ;
+    ns1:created "2018-03-09T19:03:40"^^xsd:dateTime ;
+    ns1:phone_number "5112677315" ;
+    ns1:ref-area_code <http://valuenet/ontop/area_code_state/area_code=973> ;
+    ns1:ref-contestant_number <http://valuenet/ontop/contestants/contestant_number=5> ;
+    ns1:state "NJ" ;
+    ns1:vote_id 5 .
+

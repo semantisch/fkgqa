@@ -1,0 +1,5141 @@
+@prefix ns1: <http://valuenet/ontop/city#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/city/id=1001> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Yogyakarta          " ;
+    ns1:id 1001 ;
+    ns1:name "Depok                              " ;
+    ns1:population 106800 .
+
+<http://valuenet/ontop/city/id=1005> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Central Java        " ;
+    ns1:id 1005 ;
+    ns1:name "Salatiga                           " ;
+    ns1:population 103000 .
+
+<http://valuenet/ontop/city/id=1018> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Sumatera Utara      " ;
+    ns1:id 1018 ;
+    ns1:name "Sunggal                            " ;
+    ns1:population 92300 .
+
+<http://valuenet/ontop/city/id=1023> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Riau                " ;
+    ns1:id 1023 ;
+    ns1:name "Tanjung Pinang                     " ;
+    ns1:population 89900 .
+
+<http://valuenet/ontop/city/id=1029> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1029 ;
+    ns1:name "Ahmedabad                          " ;
+    ns1:population 2876710 .
+
+<http://valuenet/ontop/city/id=1036> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Rajasthan           " ;
+    ns1:id 1036 ;
+    ns1:name "Jaipur                             " ;
+    ns1:population 1458483 .
+
+<http://valuenet/ontop/city/id=1040> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1040 ;
+    ns1:name "Vadodara (Baroda)                  " ;
+    ns1:population 1031346 .
+
+<http://valuenet/ontop/city/id=1068> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Rajasthan           " ;
+    ns1:id 1068 ;
+    ns1:name "Kota                               " ;
+    ns1:population 537371 .
+
+<http://valuenet/ontop/city/id=108> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 108 ;
+    ns1:name "Ituzaingó                          " ;
+    ns1:population 158197 .
+
+<http://valuenet/ontop/city/id=109> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 109 ;
+    ns1:name "San Fernando                       " ;
+    ns1:population 153036 .
+
+<http://valuenet/ontop/city/id=1090> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1090 ;
+    ns1:name "Bhavnagar                          " ;
+    ns1:population 402338 .
+
+<http://valuenet/ontop/city/id=1094> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttar Pradesh       " ;
+    ns1:id 1094 ;
+    ns1:name "Saharanpur                         " ;
+    ns1:population 374945 .
+
+<http://valuenet/ontop/city/id=1098> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Maharashtra         " ;
+    ns1:id 1098 ;
+    ns1:name "Malegaon                           " ;
+    ns1:population 342595 .
+
+<http://valuenet/ontop/city/id=110> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Formosa             " ;
+    ns1:id 110 ;
+    ns1:name "Formosa                            " ;
+    ns1:population 147636 .
+
+<http://valuenet/ontop/city/id=1104> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1104 ;
+    ns1:name "Nellore                            " ;
+    ns1:population 316606 .
+
+<http://valuenet/ontop/city/id=1116> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Karnataka           " ;
+    ns1:id 1116 ;
+    ns1:name "Mangalore                          " ;
+    ns1:population 273304 .
+
+<http://valuenet/ontop/city/id=1121> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Bihar               " ;
+    ns1:id 1121 ;
+    ns1:name "Bhagalpur                          " ;
+    ns1:population 253225 .
+
+<http://valuenet/ontop/city/id=1126> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Bihar               " ;
+    ns1:id 1126 ;
+    ns1:name "Muzaffarpur                        " ;
+    ns1:population 241107 .
+
+<http://valuenet/ontop/city/id=1127> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1127 ;
+    ns1:name "Nizamabad                          " ;
+    ns1:population 241034 .
+
+<http://valuenet/ontop/city/id=1128> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttar Pradesh       " ;
+    ns1:id 1128 ;
+    ns1:name "Muzaffarnagar                      " ;
+    ns1:population 240609 .
+
+<http://valuenet/ontop/city/id=1133> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Haryana             " ;
+    ns1:id 1133 ;
+    ns1:name "Rohtak                             " ;
+    ns1:population 233400 .
+
+<http://valuenet/ontop/city/id=1141> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1141 ;
+    ns1:name "Ambattur                           " ;
+    ns1:population 215424 .
+
+<http://valuenet/ontop/city/id=1150> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Pondicherry         " ;
+    ns1:id 1150 ;
+    ns1:name "Pondicherry                        " ;
+    ns1:population 203065 .
+
+<http://valuenet/ontop/city/id=1156> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Madhya Pradesh      " ;
+    ns1:id 1156 ;
+    ns1:name "Sagar                              " ;
+    ns1:population 195346 .
+
+<http://valuenet/ontop/city/id=1168> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Maharashtra         " ;
+    ns1:id 1168 ;
+    ns1:name "Ahmadnagar                         " ;
+    ns1:population 181339 .
+
+<http://valuenet/ontop/city/id=117> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 117 ;
+    ns1:name "San Nicolás de los Arroyos         " ;
+    ns1:population 119302 .
+
+<http://valuenet/ontop/city/id=1176> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1176 ;
+    ns1:name "Anantapur                          " ;
+    ns1:population 174924 .
+
+<http://valuenet/ontop/city/id=1191> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1191 ;
+    ns1:name "Machilipatnam (Masulipatam)        " ;
+    ns1:population 159110 .
+
+<http://valuenet/ontop/city/id=1195> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Bihar               " ;
+    ns1:id 1195 ;
+    ns1:name "Arrah (Ara)                        " ;
+    ns1:population 157082 .
+
+<http://valuenet/ontop/city/id=1197> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1197 ;
+    ns1:name "Lalbahadur Nagar                   " ;
+    ns1:population 155500 .
+
+<http://valuenet/ontop/city/id=121> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 121 ;
+    ns1:name "Pilar                              " ;
+    ns1:population 113428 .
+
+<http://valuenet/ontop/city/id=1247> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Madhya Pradesh      " ;
+    ns1:id 1247 ;
+    ns1:name "Rewa                               " ;
+    ns1:population 128981 .
+
+<http://valuenet/ontop/city/id=1248> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Haryana             " ;
+    ns1:id 1248 ;
+    ns1:name "Gurgaon                            " ;
+    ns1:population 128608 .
+
+<http://valuenet/ontop/city/id=125> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 125 ;
+    ns1:name "Tandil                             " ;
+    ns1:population 91101 .
+
+<http://valuenet/ontop/city/id=1250> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttar Pradesh       " ;
+    ns1:id 1250 ;
+    ns1:name "Bulandshahr                        " ;
+    ns1:population 127201 .
+
+<http://valuenet/ontop/city/id=1251> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1251 ;
+    ns1:name "Navsari                            " ;
+    ns1:population 126089 .
+
+<http://valuenet/ontop/city/id=1266> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1266 ;
+    ns1:name "Veraval                            " ;
+    ns1:population 123000 .
+
+<http://valuenet/ontop/city/id=1268> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Haryana             " ;
+    ns1:id 1268 ;
+    ns1:name "Ambala                             " ;
+    ns1:population 122596 .
+
+<http://valuenet/ontop/city/id=127> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARM" ;
+    ns1:district "Širak               " ;
+    ns1:id 127 ;
+    ns1:name "Gjumri                             " ;
+    ns1:population 211700 .
+
+<http://valuenet/ontop/city/id=1270> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Haryana             " ;
+    ns1:id 1270 ;
+    ns1:name "Bhiwani                            " ;
+    ns1:population 121629 .
+
+<http://valuenet/ontop/city/id=1274> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "West Bengali        " ;
+    ns1:id 1274 ;
+    ns1:name "Chandannagar                       " ;
+    ns1:population 120378 .
+
+<http://valuenet/ontop/city/id=1279> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1279 ;
+    ns1:name "Neyveli                            " ;
+    ns1:population 118080 .
+
+<http://valuenet/ontop/city/id=1296> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "West Bengali        " ;
+    ns1:id 1296 ;
+    ns1:name "Santipur                           " ;
+    ns1:population 109956 .
+
+<http://valuenet/ontop/city/id=1299> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1299 ;
+    ns1:name "Tiruvannamalai                     " ;
+    ns1:population 109196 .
+
+<http://valuenet/ontop/city/id=1300> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Maharashtra         " ;
+    ns1:id 1300 ;
+    ns1:name "Yeotmal (Yavatmal)                 " ;
+    ns1:population 108578 .
+
+<http://valuenet/ontop/city/id=1304> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Karnataka           " ;
+    ns1:id 1304 ;
+    ns1:name "Bidar                              " ;
+    ns1:population 108016 .
+
+<http://valuenet/ontop/city/id=1308> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1308 ;
+    ns1:name "Tambaram                           " ;
+    ns1:population 107187 .
+
+<http://valuenet/ontop/city/id=1311> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1311 ;
+    ns1:name "Valparai                           " ;
+    ns1:population 106523 .
+
+<http://valuenet/ontop/city/id=1317> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Gujarat             " ;
+    ns1:id 1317 ;
+    ns1:name "Gandhidham                         " ;
+    ns1:population 104585 .
+
+<http://valuenet/ontop/city/id=1318> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttaranchal         " ;
+    ns1:id 1318 ;
+    ns1:name "Haldwani-cum-Kathgodam             " ;
+    ns1:population 104195 .
+
+<http://valuenet/ontop/city/id=1321> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "West Bengali        " ;
+    ns1:id 1321 ;
+    ns1:name "Rishra                             " ;
+    ns1:population 102649 .
+
+<http://valuenet/ontop/city/id=1323> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttar Pradesh       " ;
+    ns1:id 1323 ;
+    ns1:name "Modinagar                          " ;
+    ns1:population 101660 .
+
+<http://valuenet/ontop/city/id=1326> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "West Bengali        " ;
+    ns1:id 1326 ;
+    ns1:name "Uttarpara-Kotrung                  " ;
+    ns1:population 100867 .
+
+<http://valuenet/ontop/city/id=1327> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Andhra Pradesh      " ;
+    ns1:id 1327 ;
+    ns1:name "Ongole                             " ;
+    ns1:population 100836 .
+
+<http://valuenet/ontop/city/id=1336> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Tamil Nadu          " ;
+    ns1:id 1336 ;
+    ns1:name "Pudukkottai                        " ;
+    ns1:population 98619 .
+
+<http://valuenet/ontop/city/id=1340> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Uttar Pradesh       " ;
+    ns1:id 1340 ;
+    ns1:name "Banda                              " ;
+    ns1:population 97227 .
+
+<http://valuenet/ontop/city/id=1347> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Madhya Pradesh      " ;
+    ns1:id 1347 ;
+    ns1:name "Damoh                              " ;
+    ns1:population 95661 .
+
+<http://valuenet/ontop/city/id=135> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "AUS" ;
+    ns1:district "Capital Region      " ;
+    ns1:id 135 ;
+    ns1:name "Canberra                           " ;
+    ns1:population 322723 .
+
+<http://valuenet/ontop/city/id=1352> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "Madhya Pradesh      " ;
+    ns1:id 1352 ;
+    ns1:name "Chhindwara                         " ;
+    ns1:population 93731 .
+
+<http://valuenet/ontop/city/id=1361> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IND" ;
+    ns1:district "West Bengali        " ;
+    ns1:id 1361 ;
+    ns1:name "Baidyabati                         " ;
+    ns1:population 90601 .
+
+<http://valuenet/ontop/city/id=1366> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRQ" ;
+    ns1:district "Ninawa              " ;
+    ns1:id 1366 ;
+    ns1:name "Mosul                              " ;
+    ns1:population 879000 .
+
+<http://valuenet/ontop/city/id=1367> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRQ" ;
+    ns1:district "Irbil               " ;
+    ns1:id 1367 ;
+    ns1:name "Irbil                              " ;
+    ns1:population 485968 .
+
+<http://valuenet/ontop/city/id=1368> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRQ" ;
+    ns1:district "al-Tamim            " ;
+    ns1:id 1368 ;
+    ns1:name "Kirkuk                             " ;
+    ns1:population 418624 .
+
+<http://valuenet/ontop/city/id=1372> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRQ" ;
+    ns1:district "Karbala             " ;
+    ns1:id 1372 ;
+    ns1:name "Karbala                            " ;
+    ns1:population 296705 .
+
+<http://valuenet/ontop/city/id=1379> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRQ" ;
+    ns1:district "Diyala              " ;
+    ns1:id 1379 ;
+    ns1:name "Baquba                             " ;
+    ns1:population 114516 .
+
+<http://valuenet/ontop/city/id=1382> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Esfahan             " ;
+    ns1:id 1382 ;
+    ns1:name "Esfahan                            " ;
+    ns1:population 1266072 .
+
+<http://valuenet/ontop/city/id=1383> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "East Azerbaidzan    " ;
+    ns1:id 1383 ;
+    ns1:name "Tabriz                             " ;
+    ns1:population 1191043 .
+
+<http://valuenet/ontop/city/id=1384> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Fars                " ;
+    ns1:id 1384 ;
+    ns1:name "Shiraz                             " ;
+    ns1:population 1053025 .
+
+<http://valuenet/ontop/city/id=1385> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Teheran             " ;
+    ns1:id 1385 ;
+    ns1:name "Karaj                              " ;
+    ns1:population 940968 .
+
+<http://valuenet/ontop/city/id=1389> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "West Azerbaidzan    " ;
+    ns1:id 1389 ;
+    ns1:name "Urmia                              " ;
+    ns1:population 435200 .
+
+<http://valuenet/ontop/city/id=1392> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Hamadan             " ;
+    ns1:id 1392 ;
+    ns1:name "Hamadan                            " ;
+    ns1:population 401281 .
+
+<http://valuenet/ontop/city/id=1393> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Kerman              " ;
+    ns1:id 1393 ;
+    ns1:name "Kerman                             " ;
+    ns1:population 384991 .
+
+<http://valuenet/ontop/city/id=1397> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Qazvin              " ;
+    ns1:id 1397 ;
+    ns1:name "Qazvin                             " ;
+    ns1:population 291117 .
+
+<http://valuenet/ontop/city/id=1399> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Kordestan           " ;
+    ns1:id 1399 ;
+    ns1:name "Sanandaj                           " ;
+    ns1:population 277808 .
+
+<http://valuenet/ontop/city/id=1401> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Lorestan            " ;
+    ns1:id 1401 ;
+    ns1:name "Khorramabad                        " ;
+    ns1:population 272815 .
+
+<http://valuenet/ontop/city/id=1407> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Mazandaran          " ;
+    ns1:id 1407 ;
+    ns1:name "Sari                               " ;
+    ns1:population 195882 .
+
+<http://valuenet/ontop/city/id=1408> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Golestan            " ;
+    ns1:id 1408 ;
+    ns1:name "Gorgan                             " ;
+    ns1:population 188710 .
+
+<http://valuenet/ontop/city/id=1409> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Esfahan             " ;
+    ns1:id 1409 ;
+    ns1:name "Najafabad                          " ;
+    ns1:population 178498 .
+
+<http://valuenet/ontop/city/id=142> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "AUS" ;
+    ns1:district "Queensland          " ;
+    ns1:id 142 ;
+    ns1:name "Townsville                         " ;
+    ns1:population 109914 .
+
+<http://valuenet/ontop/city/id=1421> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Kerman              " ;
+    ns1:id 1421 ;
+    ns1:name "Sirjan                             " ;
+    ns1:population 135024 .
+
+<http://valuenet/ontop/city/id=1431> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "West Azerbaidzan    " ;
+    ns1:id 1431 ;
+    ns1:name "Mahabad                            " ;
+    ns1:population 107799 .
+
+<http://valuenet/ontop/city/id=1443> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRN" ;
+    ns1:district "Fars                " ;
+    ns1:id 1443 ;
+    ns1:name "Jahrom                             " ;
+    ns1:population 94200 .
+
+<http://valuenet/ontop/city/id=1447> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IRL" ;
+    ns1:district "Leinster            " ;
+    ns1:id 1447 ;
+    ns1:name "Dublin                             " ;
+    ns1:population 481854 .
+
+<http://valuenet/ontop/city/id=1451> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ISR" ;
+    ns1:district "Tel Aviv            " ;
+    ns1:id 1451 ;
+    ns1:name "Tel Aviv-Jaffa                     " ;
+    ns1:population 348100 .
+
+<http://valuenet/ontop/city/id=1452> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ISR" ;
+    ns1:district "Haifa               " ;
+    ns1:id 1452 ;
+    ns1:name "Haifa                              " ;
+    ns1:population 265700 .
+
+<http://valuenet/ontop/city/id=1454> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ISR" ;
+    ns1:district "Ha Darom            " ;
+    ns1:id 1454 ;
+    ns1:name "Beerseba                           " ;
+    ns1:population 163700 .
+
+<http://valuenet/ontop/city/id=1455> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ISR" ;
+    ns1:district "Tel Aviv            " ;
+    ns1:id 1455 ;
+    ns1:name "Holon                              " ;
+    ns1:population 163100 .
+
+<http://valuenet/ontop/city/id=1456> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ISR" ;
+    ns1:district "Ha Merkaz           " ;
+    ns1:id 1456 ;
+    ns1:name "Petah Tiqwa                        " ;
+    ns1:population 159400 .
+
+<http://valuenet/ontop/city/id=1467> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Piemonte            " ;
+    ns1:id 1467 ;
+    ns1:name "Torino                             " ;
+    ns1:population 903705 .
+
+<http://valuenet/ontop/city/id=1471> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Toscana             " ;
+    ns1:id 1471 ;
+    ns1:name "Firenze                            " ;
+    ns1:population 376662 .
+
+<http://valuenet/ontop/city/id=1474> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Veneto              " ;
+    ns1:id 1474 ;
+    ns1:name "Venezia                            " ;
+    ns1:population 277305 .
+
+<http://valuenet/ontop/city/id=1475> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Sisilia             " ;
+    ns1:id 1475 ;
+    ns1:name "Messina                            " ;
+    ns1:population 259156 .
+
+<http://valuenet/ontop/city/id=1477> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Friuli-Venezia Giuli" ;
+    ns1:id 1477 ;
+    ns1:name "Trieste                            " ;
+    ns1:population 216459 .
+
+<http://valuenet/ontop/city/id=1484> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Emilia-Romagna      " ;
+    ns1:id 1484 ;
+    ns1:name "Parma                              " ;
+    ns1:population 168717 .
+
+<http://valuenet/ontop/city/id=1496> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Lombardia           " ;
+    ns1:id 1496 ;
+    ns1:name "Monza                              " ;
+    ns1:population 119516 .
+
+<http://valuenet/ontop/city/id=1505> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Emilia-Romagna      " ;
+    ns1:id 1505 ;
+    ns1:name "Piacenza                           " ;
+    ns1:population 98384 .
+
+<http://valuenet/ontop/city/id=1508> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Trentino-Alto Adige " ;
+    ns1:id 1508 ;
+    ns1:name "Bolzano                            " ;
+    ns1:population 97232 .
+
+<http://valuenet/ontop/city/id=151> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGD" ;
+    ns1:district "Chittagong          " ;
+    ns1:id 151 ;
+    ns1:name "Chittagong                         " ;
+    ns1:population 1392860 .
+
+<http://valuenet/ontop/city/id=1511> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ITA" ;
+    ns1:district "Friuli-Venezia Giuli" ;
+    ns1:id 1511 ;
+    ns1:name "Udine                              " ;
+    ns1:population 94932 .
+
+<http://valuenet/ontop/city/id=1522> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TMP" ;
+    ns1:district "Dili                " ;
+    ns1:id 1522 ;
+    ns1:name "Dili                               " ;
+    ns1:population 47900 .
+
+<http://valuenet/ontop/city/id=1524> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "AUT" ;
+    ns1:district "Steiermark          " ;
+    ns1:id 1524 ;
+    ns1:name "Graz                               " ;
+    ns1:population 240967 .
+
+<http://valuenet/ontop/city/id=1532> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Tokyo-to            " ;
+    ns1:id 1532 ;
+    ns1:name "Tokyo                              " ;
+    ns1:population 7980230 .
+
+<http://valuenet/ontop/city/id=1537> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Kyoto               " ;
+    ns1:id 1537 ;
+    ns1:name "Kioto                              " ;
+    ns1:population 1461974 .
+
+<http://valuenet/ontop/city/id=1538> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Hyogo               " ;
+    ns1:id 1538 ;
+    ns1:name "Kobe                               " ;
+    ns1:population 1425139 .
+
+<http://valuenet/ontop/city/id=1552> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Osaka               " ;
+    ns1:id 1552 ;
+    ns1:name "Higashiosaka                       " ;
+    ns1:population 517785 .
+
+<http://valuenet/ontop/city/id=1554> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Niigata             " ;
+    ns1:id 1554 ;
+    ns1:name "Niigata                            " ;
+    ns1:population 497464 .
+
+<http://valuenet/ontop/city/id=1558> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Saitama             " ;
+    ns1:id 1558 ;
+    ns1:name "Urawa                              " ;
+    ns1:population 469675 .
+
+<http://valuenet/ontop/city/id=156> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGD" ;
+    ns1:district "Dhaka               " ;
+    ns1:id 156 ;
+    ns1:name "Mymensingh                         " ;
+    ns1:population 188713 .
+
+<http://valuenet/ontop/city/id=1560> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Chiba               " ;
+    ns1:id 1560 ;
+    ns1:name "Matsudo                            " ;
+    ns1:population 461126 .
+
+<http://valuenet/ontop/city/id=1563> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Chiba               " ;
+    ns1:id 1563 ;
+    ns1:name "Ichikawa                           " ;
+    ns1:population 441893 .
+
+<http://valuenet/ontop/city/id=1565> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Tochigi             " ;
+    ns1:id 1565 ;
+    ns1:name "Utsunomiya                         " ;
+    ns1:population 440353 .
+
+<http://valuenet/ontop/city/id=1569> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Okayama             " ;
+    ns1:id 1569 ;
+    ns1:name "Kurashiki                          " ;
+    ns1:population 425103 .
+
+<http://valuenet/ontop/city/id=1570> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Gifu                " ;
+    ns1:id 1570 ;
+    ns1:name "Gifu                               " ;
+    ns1:population 408007 .
+
+<http://valuenet/ontop/city/id=1580> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Osaka               " ;
+    ns1:id 1580 ;
+    ns1:name "Takatsuki                          " ;
+    ns1:population 361747 .
+
+<http://valuenet/ontop/city/id=1590> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Saitama             " ;
+    ns1:id 1590 ;
+    ns1:name "Tokorozawa                         " ;
+    ns1:population 325809 .
+
+<http://valuenet/ontop/city/id=160> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGD" ;
+    ns1:district "Chittagong          " ;
+    ns1:id 160 ;
+    ns1:name "Comilla                            " ;
+    ns1:population 135313 .
+
+<http://valuenet/ontop/city/id=1602> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Fukushima           " ;
+    ns1:id 1602 ;
+    ns1:name "Fukushima                          " ;
+    ns1:population 287525 .
+
+<http://valuenet/ontop/city/id=1614> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Yamaguchi           " ;
+    ns1:id 1614 ;
+    ns1:name "Shimonoseki                        " ;
+    ns1:population 257263 .
+
+<http://valuenet/ontop/city/id=1622> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Shizuoka            " ;
+    ns1:id 1622 ;
+    ns1:name "Shimizu                            " ;
+    ns1:population 239123 .
+
+<http://valuenet/ontop/city/id=1625> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Saitama             " ;
+    ns1:id 1625 ;
+    ns1:name "Soka                               " ;
+    ns1:population 222768 .
+
+<http://valuenet/ontop/city/id=1627> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Kanagawa            " ;
+    ns1:id 1627 ;
+    ns1:name "Chigasaki                          " ;
+    ns1:population 216015 .
+
+<http://valuenet/ontop/city/id=1631> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Kanagawa            " ;
+    ns1:id 1631 ;
+    ns1:name "Yamato                             " ;
+    ns1:population 208234 .
+
+<http://valuenet/ontop/city/id=1641> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Ibaragi             " ;
+    ns1:id 1641 ;
+    ns1:name "Hitachi                            " ;
+    ns1:population 196622 .
+
+<http://valuenet/ontop/city/id=1647> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Yamaguchi           " ;
+    ns1:id 1647 ;
+    ns1:name "Ube                                " ;
+    ns1:population 175206 .
+
+<http://valuenet/ontop/city/id=1663> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Ibaragi             " ;
+    ns1:id 1663 ;
+    ns1:name "Tsukuba                            " ;
+    ns1:population 160768 .
+
+<http://valuenet/ontop/city/id=1666> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Osaka               " ;
+    ns1:id 1666 ;
+    ns1:name "Moriguchi                          " ;
+    ns1:population 155941 .
+
+<http://valuenet/ontop/city/id=1670> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Tochigi             " ;
+    ns1:id 1670 ;
+    ns1:name "Oyama                              " ;
+    ns1:population 152820 .
+
+<http://valuenet/ontop/city/id=1676> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Chiba               " ;
+    ns1:id 1676 ;
+    ns1:name "Nagareyama                         " ;
+    ns1:population 147738 .
+
+<http://valuenet/ontop/city/id=168> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGD" ;
+    ns1:district "Rajshahi            " ;
+    ns1:id 168 ;
+    ns1:name "Pabna                              " ;
+    ns1:population 103277 .
+
+<http://valuenet/ontop/city/id=1682> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Aichi               " ;
+    ns1:id 1682 ;
+    ns1:name "Komaki                             " ;
+    ns1:population 139827 .
+
+<http://valuenet/ontop/city/id=1683> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Tokyo-to            " ;
+    ns1:id 1683 ;
+    ns1:name "Ome                                " ;
+    ns1:population 139216 .
+
+<http://valuenet/ontop/city/id=1691> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Niigata             " ;
+    ns1:id 1691 ;
+    ns1:name "Joetsu                             " ;
+    ns1:population 133505 .
+
+<http://valuenet/ontop/city/id=1694> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Gifu                " ;
+    ns1:id 1694 ;
+    ns1:name "Kakamigahara                       " ;
+    ns1:population 131831 .
+
+<http://valuenet/ontop/city/id=1700> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Ehime               " ;
+    ns1:id 1700 ;
+    ns1:name "Niihama                            " ;
+    ns1:population 127207 .
+
+<http://valuenet/ontop/city/id=1711> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Chiba               " ;
+    ns1:id 1711 ;
+    ns1:name "Kisarazu                           " ;
+    ns1:population 121967 .
+
+<http://valuenet/ontop/city/id=1716> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Ehime               " ;
+    ns1:id 1716 ;
+    ns1:name "Imabari                            " ;
+    ns1:population 119357 .
+
+<http://valuenet/ontop/city/id=1725> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Aichi               " ;
+    ns1:id 1725 ;
+    ns1:name "Toyokawa                           " ;
+    ns1:population 115781 .
+
+<http://valuenet/ontop/city/id=173> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGD" ;
+    ns1:district "Dhaka               " ;
+    ns1:id 173 ;
+    ns1:name "Gazipur                            " ;
+    ns1:population 96717 .
+
+<http://valuenet/ontop/city/id=1730> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Hokkaido            " ;
+    ns1:id 1730 ;
+    ns1:name "Kitami                             " ;
+    ns1:population 111295 .
+
+<http://valuenet/ontop/city/id=1741> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Tokyo-to            " ;
+    ns1:id 1741 ;
+    ns1:name "Akishima                           " ;
+    ns1:population 106914 .
+
+<http://valuenet/ontop/city/id=1746> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Shiga               " ;
+    ns1:id 1746 ;
+    ns1:name "Hikone                             " ;
+    ns1:population 105508 .
+
+<http://valuenet/ontop/city/id=1754> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Chiba               " ;
+    ns1:id 1754 ;
+    ns1:name "Kamagaya                           " ;
+    ns1:population 100821 .
+
+<http://valuenet/ontop/city/id=176> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BEL" ;
+    ns1:district "East Flanderi       " ;
+    ns1:id 176 ;
+    ns1:name "Gent                               " ;
+    ns1:population 224180 .
+
+<http://valuenet/ontop/city/id=1764> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Okinawa             " ;
+    ns1:id 1764 ;
+    ns1:name "Urasoe                             " ;
+    ns1:population 96002 .
+
+<http://valuenet/ontop/city/id=1775> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JPN" ;
+    ns1:district "Kyoto               " ;
+    ns1:id 1775 ;
+    ns1:name "Kameoka                            " ;
+    ns1:population 92398 .
+
+<http://valuenet/ontop/city/id=1789> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "JOR" ;
+    ns1:district "al-Zarqa            " ;
+    ns1:id 1789 ;
+    ns1:name "al-Rusayfa                         " ;
+    ns1:population 137247 .
+
+<http://valuenet/ontop/city/id=1791> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CXR" ;
+    ns1:district "–                   " ;
+    ns1:id 1791 ;
+    ns1:name "Flying Fish Cove                   " ;
+    ns1:population 700 .
+
+<http://valuenet/ontop/city/id=180> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BEL" ;
+    ns1:district "West Flanderi       " ;
+    ns1:id 180 ;
+    ns1:name "Brugge                             " ;
+    ns1:population 116246 .
+
+<http://valuenet/ontop/city/id=1802> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KHM" ;
+    ns1:district "Siem Reap           " ;
+    ns1:id 1802 ;
+    ns1:name "Siem Reap                          " ;
+    ns1:population 105100 .
+
+<http://valuenet/ontop/city/id=1807> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CMR" ;
+    ns1:district "Nord-Ouest          " ;
+    ns1:id 1807 ;
+    ns1:name "Bamenda                            " ;
+    ns1:population 138000 .
+
+<http://valuenet/ontop/city/id=181> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BEL" ;
+    ns1:district "Bryssel             " ;
+    ns1:id 181 ;
+    ns1:name "Schaerbeek                         " ;
+    ns1:population 105692 .
+
+<http://valuenet/ontop/city/id=1812> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Ontario             " ;
+    ns1:id 1812 ;
+    ns1:name "Toronto                            " ;
+    ns1:population 688275 .
+
+<http://valuenet/ontop/city/id=1832> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Québec              " ;
+    ns1:id 1832 ;
+    ns1:name "Québec                             " ;
+    ns1:population 167264 .
+
+<http://valuenet/ontop/city/id=1835> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Ontario             " ;
+    ns1:id 1835 ;
+    ns1:name "Vaughan                            " ;
+    ns1:population 147889 .
+
+<http://valuenet/ontop/city/id=1839> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Ontario             " ;
+    ns1:id 1839 ;
+    ns1:name "Saint Catharines                   " ;
+    ns1:population 136216 .
+
+<http://valuenet/ontop/city/id=184> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BLZ" ;
+    ns1:district "Belize City         " ;
+    ns1:id 184 ;
+    ns1:name "Belize City                        " ;
+    ns1:population 55810 .
+
+<http://valuenet/ontop/city/id=185> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BLZ" ;
+    ns1:district "Cayo                " ;
+    ns1:id 185 ;
+    ns1:name "Belmopan                           " ;
+    ns1:population 7105 .
+
+<http://valuenet/ontop/city/id=1850> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Ontario             " ;
+    ns1:id 1850 ;
+    ns1:name "Guelph                             " ;
+    ns1:population 103593 .
+
+<http://valuenet/ontop/city/id=1851> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CAN" ;
+    ns1:district "Newfoundland        " ;
+    ns1:id 1851 ;
+    ns1:name "Saint John´s                       " ;
+    ns1:population 101936 .
+
+<http://valuenet/ontop/city/id=1872> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KAZ" ;
+    ns1:district "Qaraghandy          " ;
+    ns1:id 1872 ;
+    ns1:name "Temirtau                           " ;
+    ns1:population 170500 .
+
+<http://valuenet/ontop/city/id=1878> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KAZ" ;
+    ns1:district "Qostanay            " ;
+    ns1:id 1878 ;
+    ns1:name "Rudnyy                             " ;
+    ns1:population 109500 .
+
+<http://valuenet/ontop/city/id=1898> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Sichuan             " ;
+    ns1:id 1898 ;
+    ns1:name "Chengdu                            " ;
+    ns1:population 3361500 .
+
+<http://valuenet/ontop/city/id=1901> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shaanxi             " ;
+    ns1:id 1901 ;
+    ns1:name "Xi´an                              " ;
+    ns1:population 2761400 .
+
+<http://valuenet/ontop/city/id=1903> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 1903 ;
+    ns1:name "Qingdao                            " ;
+    ns1:population 2596000 .
+
+<http://valuenet/ontop/city/id=1915> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Zhejiang            " ;
+    ns1:id 1915 ;
+    ns1:name "Ningbo                             " ;
+    ns1:population 1371200 .
+
+<http://valuenet/ontop/city/id=1921> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 1921 ;
+    ns1:name "Zibo                               " ;
+    ns1:population 1140000 .
+
+<http://valuenet/ontop/city/id=1925> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Inner Mongolia      " ;
+    ns1:id 1925 ;
+    ns1:name "Baotou                             " ;
+    ns1:population 980000 .
+
+<http://valuenet/ontop/city/id=193> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BOL" ;
+    ns1:district "Santa Cruz          " ;
+    ns1:id 193 ;
+    ns1:name "Santa Cruz de la Sierra            " ;
+    ns1:population 935361 .
+
+<http://valuenet/ontop/city/id=1935> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jiangsu             " ;
+    ns1:id 1935 ;
+    ns1:name "Suzhou                             " ;
+    ns1:population 710000 .
+
+<http://valuenet/ontop/city/id=1956> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jilin               " ;
+    ns1:id 1956 ;
+    ns1:name "Hunjiang                           " ;
+    ns1:population 482043 .
+
+<http://valuenet/ontop/city/id=1959> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hainan              " ;
+    ns1:id 1959 ;
+    ns1:name "Haikou                             " ;
+    ns1:population 454300 .
+
+<http://valuenet/ontop/city/id=1962> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hunan               " ;
+    ns1:id 1962 ;
+    ns1:name "Xiangtan                           " ;
+    ns1:population 441968 .
+
+<http://valuenet/ontop/city/id=1963> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 1963 ;
+    ns1:name "Weifang                            " ;
+    ns1:population 428522 .
+
+<http://valuenet/ontop/city/id=1964> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Anhui               " ;
+    ns1:id 1964 ;
+    ns1:name "Wuhu                               " ;
+    ns1:population 425740 .
+
+<http://valuenet/ontop/city/id=1982> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hebei               " ;
+    ns1:id 1982 ;
+    ns1:name "Qinhuangdao                        " ;
+    ns1:population 364972 .
+
+<http://valuenet/ontop/city/id=1995> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Sichuan             " ;
+    ns1:id 1995 ;
+    ns1:name "Leshan                             " ;
+    ns1:population 341128 .
+
+<http://valuenet/ontop/city/id=1998> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jilin               " ;
+    ns1:id 1998 ;
+    ns1:name "Tonghua                            " ;
+    ns1:population 324600 .
+
+<http://valuenet/ontop/city/id=200> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BOL" ;
+    ns1:district "Tarija              " ;
+    ns1:id 200 ;
+    ns1:name "Tarija                             " ;
+    ns1:population 125255 .
+
+<http://valuenet/ontop/city/id=2003> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jiangsu             " ;
+    ns1:id 2003 ;
+    ns1:name "Yangzhou                           " ;
+    ns1:population 312892 .
+
+<http://valuenet/ontop/city/id=2010> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Xinxiang            " ;
+    ns1:id 2010 ;
+    ns1:name "Shihezi                            " ;
+    ns1:population 299676 .
+
+<http://valuenet/ontop/city/id=2013> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2013 ;
+    ns1:name "Dongying                           " ;
+    ns1:population 281728 .
+
+<http://valuenet/ontop/city/id=2015> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2015 ;
+    ns1:name "Xintai                             " ;
+    ns1:population 281248 .
+
+<http://valuenet/ontop/city/id=2019> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hubei               " ;
+    ns1:id 2019 ;
+    ns1:name "Shiyan                             " ;
+    ns1:population 273786 .
+
+<http://valuenet/ontop/city/id=2039> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jiangsu             " ;
+    ns1:id 2039 ;
+    ns1:name "Huaiyin                            " ;
+    ns1:population 239675 .
+
+<http://valuenet/ontop/city/id=2045> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jilin               " ;
+    ns1:id 2045 ;
+    ns1:name "Gongziling                         " ;
+    ns1:population 226569 .
+
+<http://valuenet/ontop/city/id=2049> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Zhejiang            " ;
+    ns1:id 2049 ;
+    ns1:name "Huzhou                             " ;
+    ns1:population 218071 .
+
+<http://valuenet/ontop/city/id=2060> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Henan               " ;
+    ns1:id 2060 ;
+    ns1:name "Xuchang                            " ;
+    ns1:population 208815 .
+
+<http://valuenet/ontop/city/id=2061> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2061 ;
+    ns1:name "Liaocheng                          " ;
+    ns1:population 207844 .
+
+<http://valuenet/ontop/city/id=2073> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Liaoning            " ;
+    ns1:id 2073 ;
+    ns1:name "Beipiao                            " ;
+    ns1:population 194301 .
+
+<http://valuenet/ontop/city/id=2081> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2081 ;
+    ns1:name "Heze                               " ;
+    ns1:population 189293 .
+
+<http://valuenet/ontop/city/id=2097> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Anhui               " ;
+    ns1:id 2097 ;
+    ns1:name "Fuyang                             " ;
+    ns1:population 179572 .
+
+<http://valuenet/ontop/city/id=2099> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Yunnan              " ;
+    ns1:id 2099 ;
+    ns1:name "Qujing                             " ;
+    ns1:population 178669 .
+
+<http://valuenet/ontop/city/id=210> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Ceará               " ;
+    ns1:id 210 ;
+    ns1:name "Fortaleza                          " ;
+    ns1:population 2097757 .
+
+<http://valuenet/ontop/city/id=212> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 212 ;
+    ns1:name "Curitiba                           " ;
+    ns1:population 1584232 .
+
+<http://valuenet/ontop/city/id=2132> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jiangsu             " ;
+    ns1:id 2132 ;
+    ns1:name "Taizhou                            " ;
+    ns1:population 152442 .
+
+<http://valuenet/ontop/city/id=2133> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Anhui               " ;
+    ns1:id 2133 ;
+    ns1:name "Suzhou                             " ;
+    ns1:population 151862 .
+
+<http://valuenet/ontop/city/id=2138> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2138 ;
+    ns1:name "Longkou                            " ;
+    ns1:population 148362 .
+
+<http://valuenet/ontop/city/id=2142> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Guangxi             " ;
+    ns1:id 2142 ;
+    ns1:name "Yulin                              " ;
+    ns1:population 144467 .
+
+<http://valuenet/ontop/city/id=215> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Amazonas            " ;
+    ns1:id 215 ;
+    ns1:name "Manaus                             " ;
+    ns1:population 1255049 .
+
+<http://valuenet/ontop/city/id=2152> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2152 ;
+    ns1:name "Laiyang                            " ;
+    ns1:population 137080 .
+
+<http://valuenet/ontop/city/id=2154> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Yunnan              " ;
+    ns1:id 2154 ;
+    ns1:name "Dali                               " ;
+    ns1:population 136554 .
+
+<http://valuenet/ontop/city/id=2169> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jilin               " ;
+    ns1:id 2169 ;
+    ns1:name "Yushu                              " ;
+    ns1:population 131861 .
+
+<http://valuenet/ontop/city/id=2170> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Liaoning            " ;
+    ns1:id 2170 ;
+    ns1:name "Tiefa                              " ;
+    ns1:population 131807 .
+
+<http://valuenet/ontop/city/id=2175> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hunan               " ;
+    ns1:id 2175 ;
+    ns1:name "Loudi                              " ;
+    ns1:population 128418 .
+
+<http://valuenet/ontop/city/id=218> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Goiás               " ;
+    ns1:id 218 ;
+    ns1:name "Goiânia                            " ;
+    ns1:population 1056330 .
+
+<http://valuenet/ontop/city/id=2183> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Anhui               " ;
+    ns1:id 2183 ;
+    ns1:name "Chaohu                             " ;
+    ns1:population 123676 .
+
+<http://valuenet/ontop/city/id=2185> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Sichuan             " ;
+    ns1:id 2185 ;
+    ns1:name "Dujiangyan                         " ;
+    ns1:population 123357 .
+
+<http://valuenet/ontop/city/id=2186> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Henan               " ;
+    ns1:id 2186 ;
+    ns1:name "Zhumadian                          " ;
+    ns1:population 123232 .
+
+<http://valuenet/ontop/city/id=2188> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2188 ;
+    ns1:name "Jiaonan                            " ;
+    ns1:population 121397 .
+
+<http://valuenet/ontop/city/id=2194> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Xinxiang            " ;
+    ns1:id 2194 ;
+    ns1:name "Kuytun                             " ;
+    ns1:population 118553 .
+
+<http://valuenet/ontop/city/id=2195> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hubei               " ;
+    ns1:id 2195 ;
+    ns1:name "Puqi                               " ;
+    ns1:population 117264 .
+
+<http://valuenet/ontop/city/id=2196> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hunan               " ;
+    ns1:id 2196 ;
+    ns1:name "Hongjiang                          " ;
+    ns1:population 116188 .
+
+<http://valuenet/ontop/city/id=2198> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hebei               " ;
+    ns1:id 2198 ;
+    ns1:name "Renqiu                             " ;
+    ns1:population 114256 .
+
+<http://valuenet/ontop/city/id=2213> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Guangdong           " ;
+    ns1:id 2213 ;
+    ns1:name "Shanwei                            " ;
+    ns1:population 107847 .
+
+<http://valuenet/ontop/city/id=2220> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Hubei               " ;
+    ns1:id 2220 ;
+    ns1:name "Shishou                            " ;
+    ns1:population 104571 .
+
+<http://valuenet/ontop/city/id=2229> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Jiangsu             " ;
+    ns1:id 2229 ;
+    ns1:name "Kunshan                            " ;
+    ns1:population 102052 .
+
+<http://valuenet/ontop/city/id=2232> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Fujian              " ;
+    ns1:id 2232 ;
+    ns1:name "Fuqing                             " ;
+    ns1:population 99193 .
+
+<http://valuenet/ontop/city/id=2241> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Guangxi             " ;
+    ns1:id 2241 ;
+    ns1:name "Bose                               " ;
+    ns1:population 93009 .
+
+<http://valuenet/ontop/city/id=2251> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Shandong            " ;
+    ns1:id 2251 ;
+    ns1:name "Pingyi                             " ;
+    ns1:population 89373 .
+
+<http://valuenet/ontop/city/id=2252> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHN" ;
+    ns1:district "Zhejiang            " ;
+    ns1:id 2252 ;
+    ns1:name "Huangyan                           " ;
+    ns1:population 89288 .
+
+<http://valuenet/ontop/city/id=2256> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KIR" ;
+    ns1:district "South Tarawa        " ;
+    ns1:id 2256 ;
+    ns1:name "Bairiki                            " ;
+    ns1:population 2226 .
+
+<http://valuenet/ontop/city/id=2259> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COL" ;
+    ns1:district "Antioquia           " ;
+    ns1:id 2259 ;
+    ns1:name "Medellín                           " ;
+    ns1:population 1861265 .
+
+<http://valuenet/ontop/city/id=2264> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COL" ;
+    ns1:district "Tolima              " ;
+    ns1:id 2264 ;
+    ns1:name "Ibagué                             " ;
+    ns1:population 393664 .
+
+<http://valuenet/ontop/city/id=2287> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COL" ;
+    ns1:district "Valle               " ;
+    ns1:id 2287 ;
+    ns1:name "Cartago                            " ;
+    ns1:population 125884 .
+
+<http://valuenet/ontop/city/id=229> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Mato Grosso do Sul  " ;
+    ns1:id 229 ;
+    ns1:name "Campo Grande                       " ;
+    ns1:population 649593 .
+
+<http://valuenet/ontop/city/id=2294> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COL" ;
+    ns1:district "Santander           " ;
+    ns1:id 2294 ;
+    ns1:name "Giron                              " ;
+    ns1:population 90688 .
+
+<http://valuenet/ontop/city/id=2296> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COG" ;
+    ns1:district "Brazzaville         " ;
+    ns1:id 2296 ;
+    ns1:name "Brazzaville                        " ;
+    ns1:population 950000 .
+
+<http://valuenet/ontop/city/id=23> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NLD" ;
+    ns1:district "Zuid-Holland        " ;
+    ns1:id 23 ;
+    ns1:name "Dordrecht                          " ;
+    ns1:population 119811 .
+
+<http://valuenet/ontop/city/id=2300> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COD" ;
+    ns1:district "East Kasai          " ;
+    ns1:id 2300 ;
+    ns1:name "Mbuji-Mayi                         " ;
+    ns1:population 806475 .
+
+<http://valuenet/ontop/city/id=2304> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COD" ;
+    ns1:district "Shaba               " ;
+    ns1:id 2304 ;
+    ns1:name "Likasi                             " ;
+    ns1:population 299118 .
+
+<http://valuenet/ontop/city/id=2307> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COD" ;
+    ns1:district "West Kasai          " ;
+    ns1:id 2307 ;
+    ns1:name "Tshikapa                           " ;
+    ns1:population 180860 .
+
+<http://valuenet/ontop/city/id=2316> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CCK" ;
+    ns1:district "Home Island         " ;
+    ns1:id 2316 ;
+    ns1:name "Bantam                             " ;
+    ns1:population 503 .
+
+<http://valuenet/ontop/city/id=2325> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PRK" ;
+    ns1:district "Hwanghae P          " ;
+    ns1:id 2325 ;
+    ns1:name "Sariwon                            " ;
+    ns1:population 254146 .
+
+<http://valuenet/ontop/city/id=2330> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PRK" ;
+    ns1:district "Kaesong-si          " ;
+    ns1:id 2330 ;
+    ns1:name "Kaesong                            " ;
+    ns1:population 171500 .
+
+<http://valuenet/ontop/city/id=2335> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Taejon              " ;
+    ns1:id 2335 ;
+    ns1:name "Taejon                             " ;
+    ns1:population 1425835 .
+
+<http://valuenet/ontop/city/id=2348> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2348 ;
+    ns1:name "Masan                              " ;
+    ns1:population 441242 .
+
+<http://valuenet/ontop/city/id=235> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 235 ;
+    ns1:name "Uberlândia                         " ;
+    ns1:population 487222 .
+
+<http://valuenet/ontop/city/id=2351> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2351 ;
+    ns1:name "Chinju                             " ;
+    ns1:population 329886 .
+
+<http://valuenet/ontop/city/id=2353> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyonggi             " ;
+    ns1:id 2353 ;
+    ns1:name "Pyongtaek                          " ;
+    ns1:population 312927 .
+
+<http://valuenet/ontop/city/id=2354> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangbuk        " ;
+    ns1:id 2354 ;
+    ns1:name "Kumi                               " ;
+    ns1:population 311431 .
+
+<http://valuenet/ontop/city/id=2359> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2359 ;
+    ns1:name "Kimhae                             " ;
+    ns1:population 256370 .
+
+<http://valuenet/ontop/city/id=236> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Bahia               " ;
+    ns1:id 236 ;
+    ns1:name "Feira de Santana                   " ;
+    ns1:population 479992 .
+
+<http://valuenet/ontop/city/id=2368> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Chungchongbuk       " ;
+    ns1:id 2368 ;
+    ns1:name "Chungju                            " ;
+    ns1:population 205206 .
+
+<http://valuenet/ontop/city/id=2371> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangbuk        " ;
+    ns1:id 2371 ;
+    ns1:name "Kyongsan                           " ;
+    ns1:population 173746 .
+
+<http://valuenet/ontop/city/id=2373> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2373 ;
+    ns1:name "Yangsan                            " ;
+    ns1:population 163351 .
+
+<http://valuenet/ontop/city/id=2381> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Chungchongbuk       " ;
+    ns1:id 2381 ;
+    ns1:name "Chechon                            " ;
+    ns1:population 137070 .
+
+<http://valuenet/ontop/city/id=2382> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Chungchongnam       " ;
+    ns1:id 2382 ;
+    ns1:name "Sosan                              " ;
+    ns1:population 134746 .
+
+<http://valuenet/ontop/city/id=2387> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2387 ;
+    ns1:name "Chinhae                            " ;
+    ns1:population 125997 .
+
+<http://valuenet/ontop/city/id=2388> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangbuk        " ;
+    ns1:id 2388 ;
+    ns1:name "Sangju                             " ;
+    ns1:population 124116 .
+
+<http://valuenet/ontop/city/id=239> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio de Janeiro      " ;
+    ns1:id 239 ;
+    ns1:name "Niterói                            " ;
+    ns1:population 459884 .
+
+<http://valuenet/ontop/city/id=2391> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyongsangnam        " ;
+    ns1:id 2391 ;
+    ns1:name "Miryang                            " ;
+    ns1:population 121501 .
+
+<http://valuenet/ontop/city/id=2392> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Kyonggi             " ;
+    ns1:id 2392 ;
+    ns1:name "Hanam                              " ;
+    ns1:population 115812 .
+
+<http://valuenet/ontop/city/id=2393> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "KOR" ;
+    ns1:district "Chollabuk           " ;
+    ns1:id 2393 ;
+    ns1:name "Kimje                              " ;
+    ns1:population 115427 .
+
+<http://valuenet/ontop/city/id=24> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NLD" ;
+    ns1:district "Zuid-Holland        " ;
+    ns1:id 24 ;
+    ns1:name "Leiden                             " ;
+    ns1:population 117196 .
+
+<http://valuenet/ontop/city/id=2404> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GRC" ;
+    ns1:district "West Greece         " ;
+    ns1:id 2404 ;
+    ns1:name "Patras                             " ;
+    ns1:population 153344 .
+
+<http://valuenet/ontop/city/id=2407> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GRC" ;
+    ns1:district "Attika              " ;
+    ns1:id 2407 ;
+    ns1:name "Kallithea                          " ;
+    ns1:population 114233 .
+
+<http://valuenet/ontop/city/id=2435> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LVA" ;
+    ns1:district "Daugavpils          " ;
+    ns1:id 2435 ;
+    ns1:name "Daugavpils                         " ;
+    ns1:population 114829 .
+
+<http://valuenet/ontop/city/id=2436> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LVA" ;
+    ns1:district "Liepaja             " ;
+    ns1:id 2436 ;
+    ns1:name "Liepaja                            " ;
+    ns1:population 89439 .
+
+<http://valuenet/ontop/city/id=2448> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LTU" ;
+    ns1:district "Kaunas              " ;
+    ns1:id 2448 ;
+    ns1:name "Kaunas                             " ;
+    ns1:population 412639 .
+
+<http://valuenet/ontop/city/id=2449> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LTU" ;
+    ns1:district "Klaipeda            " ;
+    ns1:id 2449 ;
+    ns1:name "Klaipeda                           " ;
+    ns1:population 202451 .
+
+<http://valuenet/ontop/city/id=2450> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LTU" ;
+    ns1:district "Šiauliai            " ;
+    ns1:id 2450 ;
+    ns1:name "Šiauliai                           " ;
+    ns1:population 146563 .
+
+<http://valuenet/ontop/city/id=2456> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MDG" ;
+    ns1:district "Toamasina           " ;
+    ns1:id 2456 ;
+    ns1:name "Toamasina                          " ;
+    ns1:population 127441 .
+
+<http://valuenet/ontop/city/id=2460> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MKD" ;
+    ns1:district "Skopje              " ;
+    ns1:id 2460 ;
+    ns1:name "Skopje                             " ;
+    ns1:population 444299 .
+
+<http://valuenet/ontop/city/id=2461> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MWI" ;
+    ns1:district "Blantyre            " ;
+    ns1:id 2461 ;
+    ns1:name "Blantyre                           " ;
+    ns1:population 478155 .
+
+<http://valuenet/ontop/city/id=2466> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Johor               " ;
+    ns1:id 2466 ;
+    ns1:name "Johor Baharu                       " ;
+    ns1:population 328436 .
+
+<http://valuenet/ontop/city/id=2470> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Pulau Pinang        " ;
+    ns1:id 2470 ;
+    ns1:name "Pinang                             " ;
+    ns1:population 219603 .
+
+<http://valuenet/ontop/city/id=2474> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Negeri Sembilan     " ;
+    ns1:id 2474 ;
+    ns1:name "Seremban                           " ;
+    ns1:population 182869 .
+
+<http://valuenet/ontop/city/id=2476> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Sarawak             " ;
+    ns1:id 2476 ;
+    ns1:name "Sibu                               " ;
+    ns1:population 126381 .
+
+<http://valuenet/ontop/city/id=2477> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Sabah               " ;
+    ns1:id 2477 ;
+    ns1:name "Sandakan                           " ;
+    ns1:population 125841 .
+
+<http://valuenet/ontop/city/id=2480> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MYS" ;
+    ns1:district "Kedah               " ;
+    ns1:id 2480 ;
+    ns1:name "Sungai Petani                      " ;
+    ns1:population 114763 .
+
+<http://valuenet/ontop/city/id=2494> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MAR" ;
+    ns1:district "Tanger-Tétouan      " ;
+    ns1:id 2494 ;
+    ns1:name "Tétouan                            " ;
+    ns1:population 277516 .
+
+<http://valuenet/ontop/city/id=2497> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MAR" ;
+    ns1:district "Casablanca          " ;
+    ns1:id 2497 ;
+    ns1:name "Mohammedia                         " ;
+    ns1:population 154706 .
+
+<http://valuenet/ontop/city/id=2504> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MAR" ;
+    ns1:district "Chaouia-Ouardigha   " ;
+    ns1:id 2504 ;
+    ns1:name "Settat                             " ;
+    ns1:population 96200 .
+
+<http://valuenet/ontop/city/id=2506> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MAR" ;
+    ns1:district "Tanger-Tétouan      " ;
+    ns1:id 2506 ;
+    ns1:name "El Araich                          " ;
+    ns1:population 90400 .
+
+<http://valuenet/ontop/city/id=2515> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Distrito Federal    " ;
+    ns1:id 2515 ;
+    ns1:name "Ciudad de México                   " ;
+    ns1:population 8591309 .
+
+<http://valuenet/ontop/city/id=2522> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guanajuato          " ;
+    ns1:id 2522 ;
+    ns1:name "León                               " ;
+    ns1:population 1133576 .
+
+<http://valuenet/ontop/city/id=2526> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Baja California     " ;
+    ns1:id 2526 ;
+    ns1:name "Mexicali                           " ;
+    ns1:population 764902 .
+
+<http://valuenet/ontop/city/id=2528> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guerrero            " ;
+    ns1:id 2528 ;
+    ns1:name "Acapulco de Juárez                 " ;
+    ns1:population 721011 .
+
+<http://valuenet/ontop/city/id=2537> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Michoacán de Ocampo " ;
+    ns1:id 2537 ;
+    ns1:name "Morelia                            " ;
+    ns1:population 619958 .
+
+<http://valuenet/ontop/city/id=2542> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Nuevo León          " ;
+    ns1:id 2542 ;
+    ns1:name "San Nicolás de los Garza           " ;
+    ns1:population 495540 .
+
+<http://valuenet/ontop/city/id=2545> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Jalisco             " ;
+    ns1:id 2545 ;
+    ns1:name "Tlaquepaque                        " ;
+    ns1:population 475472 .
+
+<http://valuenet/ontop/city/id=2548> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2548 ;
+    ns1:name "Cuautitlán Izcalli                 " ;
+    ns1:population 452976 .
+
+<http://valuenet/ontop/city/id=2554> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Tamaulipas          " ;
+    ns1:id 2554 ;
+    ns1:name "Matamoros                          " ;
+    ns1:population 416428 .
+
+<http://valuenet/ontop/city/id=2560> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Sonora              " ;
+    ns1:id 2560 ;
+    ns1:name "Cajeme                             " ;
+    ns1:population 355679 .
+
+<http://valuenet/ontop/city/id=2567> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2567 ;
+    ns1:name "Ixtapaluca                         " ;
+    ns1:population 293160 .
+
+<http://valuenet/ontop/city/id=2568> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Nuevo León          " ;
+    ns1:id 2568 ;
+    ns1:name "Apodaca                            " ;
+    ns1:population 282941 .
+
+<http://valuenet/ontop/city/id=2578> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Hidalgo             " ;
+    ns1:id 2578 ;
+    ns1:name "Pachuca de Soto                    " ;
+    ns1:population 244688 .
+
+<http://valuenet/ontop/city/id=2579> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Nuevo León          " ;
+    ns1:id 2579 ;
+    ns1:name "General Escobedo                   " ;
+    ns1:population 232961 .
+
+<http://valuenet/ontop/city/id=258> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Goiás               " ;
+    ns1:id 258 ;
+    ns1:name "Aparecida de Goiânia               " ;
+    ns1:population 324662 .
+
+<http://valuenet/ontop/city/id=259> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 259 ;
+    ns1:name "Piracicaba                         " ;
+    ns1:population 319104 .
+
+<http://valuenet/ontop/city/id=2592> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2592 ;
+    ns1:name "Huixquilucan                       " ;
+    ns1:population 193156 .
+
+<http://valuenet/ontop/city/id=2596> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Tamaulipas          " ;
+    ns1:id 2596 ;
+    ns1:name "Ciudad Madero                      " ;
+    ns1:population 182012 .
+
+<http://valuenet/ontop/city/id=2601> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2601 ;
+    ns1:name "Tecámac                            " ;
+    ns1:population 172410 .
+
+<http://valuenet/ontop/city/id=2609> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Sonora              " ;
+    ns1:id 2609 ;
+    ns1:name "Nogales                            " ;
+    ns1:population 159103 .
+
+<http://valuenet/ontop/city/id=2611> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Morelos             " ;
+    ns1:id 2611 ;
+    ns1:name "Cuautla                            " ;
+    ns1:population 153132 .
+
+<http://valuenet/ontop/city/id=2614> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "San Luis Potosí     " ;
+    ns1:id 2614 ;
+    ns1:name "Ciudad Valles                      " ;
+    ns1:population 146411 .
+
+<http://valuenet/ontop/city/id=262> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 262 ;
+    ns1:name "Pelotas                            " ;
+    ns1:population 315415 .
+
+<http://valuenet/ontop/city/id=2621> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Michoacán de Ocampo " ;
+    ns1:id 2621 ;
+    ns1:name "Zitácuaro                          " ;
+    ns1:population 137970 .
+
+<http://valuenet/ontop/city/id=2623> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guanajuato          " ;
+    ns1:id 2623 ;
+    ns1:name "Allende                            " ;
+    ns1:population 134645 .
+
+<http://valuenet/ontop/city/id=2633> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Coahuila de Zaragoza" ;
+    ns1:id 2633 ;
+    ns1:name "Piedras Negras                     " ;
+    ns1:population 127898 .
+
+<http://valuenet/ontop/city/id=264> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rondônia            " ;
+    ns1:id 264 ;
+    ns1:name "Porto Velho                        " ;
+    ns1:population 309750 .
+
+<http://valuenet/ontop/city/id=2650> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Chihuahua           " ;
+    ns1:id 2650 ;
+    ns1:name "Delicias                           " ;
+    ns1:population 116132 .
+
+<http://valuenet/ontop/city/id=266> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 266 ;
+    ns1:name "Betim                              " ;
+    ns1:population 302108 .
+
+<http://valuenet/ontop/city/id=2666> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Chihuahua           " ;
+    ns1:id 2666 ;
+    ns1:name "Hidalgo del Parral                 " ;
+    ns1:population 100881 .
+
+<http://valuenet/ontop/city/id=2667> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guanajuato          " ;
+    ns1:id 2667 ;
+    ns1:name "San Francisco del Rincón           " ;
+    ns1:population 100149 .
+
+<http://valuenet/ontop/city/id=2671> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2671 ;
+    ns1:name "Lerma                              " ;
+    ns1:population 99714 .
+
+<http://valuenet/ontop/city/id=2675> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guanajuato          " ;
+    ns1:id 2675 ;
+    ns1:name "San Luis de la Paz                 " ;
+    ns1:population 96763 .
+
+<http://valuenet/ontop/city/id=2676> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Guerrero            " ;
+    ns1:id 2676 ;
+    ns1:name "José Azueta                        " ;
+    ns1:population 95448 .
+
+<http://valuenet/ontop/city/id=2677> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Nayarit             " ;
+    ns1:id 2677 ;
+    ns1:name "Santiago Ixcuintla                 " ;
+    ns1:population 95311 .
+
+<http://valuenet/ontop/city/id=2680> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Veracruz            " ;
+    ns1:id 2680 ;
+    ns1:name "Tantoyuca                          " ;
+    ns1:population 94709 .
+
+<http://valuenet/ontop/city/id=2682> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "México              " ;
+    ns1:id 2682 ;
+    ns1:name "Tultepec                           " ;
+    ns1:population 93364 .
+
+<http://valuenet/ontop/city/id=2684> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MEX" ;
+    ns1:district "Coahuila de Zaragoza" ;
+    ns1:id 2684 ;
+    ns1:name "Matamoros                          " ;
+    ns1:population 91858 .
+
+<http://valuenet/ontop/city/id=269> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 269 ;
+    ns1:name "Franca                             " ;
+    ns1:population 290139 .
+
+<http://valuenet/ontop/city/id=2691> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MDA" ;
+    ns1:district "Dnjestria           " ;
+    ns1:id 2691 ;
+    ns1:name "Tiraspol                           " ;
+    ns1:population 194300 .
+
+<http://valuenet/ontop/city/id=2696> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MNG" ;
+    ns1:district "Ulaanbaatar         " ;
+    ns1:id 2696 ;
+    ns1:name "Ulan Bator                         " ;
+    ns1:population 773700 .
+
+<http://valuenet/ontop/city/id=2704> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MOZ" ;
+    ns1:district "Zambézia            " ;
+    ns1:id 2704 ;
+    ns1:name "Quelimane                          " ;
+    ns1:population 150116 .
+
+<http://valuenet/ontop/city/id=2718> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MMR" ;
+    ns1:district "Mandalay            " ;
+    ns1:id 2718 ;
+    ns1:name "Meikhtila                          " ;
+    ns1:population 129700 .
+
+<http://valuenet/ontop/city/id=2721> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "MMR" ;
+    ns1:district "Pegu [Bago]         " ;
+    ns1:id 2721 ;
+    ns1:name "Prome (Pyay)                       " ;
+    ns1:population 105700 .
+
+<http://valuenet/ontop/city/id=2728> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NRU" ;
+    ns1:district "–                   " ;
+    ns1:id 2728 ;
+    ns1:name "Yaren                              " ;
+    ns1:population 559 .
+
+<http://valuenet/ontop/city/id=2729> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NPL" ;
+    ns1:district "Central             " ;
+    ns1:id 2729 ;
+    ns1:name "Kathmandu                          " ;
+    ns1:population 591835 .
+
+<http://valuenet/ontop/city/id=273> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Goiás               " ;
+    ns1:id 273 ;
+    ns1:name "Anápolis                           " ;
+    ns1:population 282197 .
+
+<http://valuenet/ontop/city/id=2738> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NER" ;
+    ns1:district "Niamey              " ;
+    ns1:id 2738 ;
+    ns1:name "Niamey                             " ;
+    ns1:population 420000 .
+
+<http://valuenet/ontop/city/id=2740> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NER" ;
+    ns1:district "Maradi              " ;
+    ns1:id 2740 ;
+    ns1:name "Maradi                             " ;
+    ns1:population 112965 .
+
+<http://valuenet/ontop/city/id=2745> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Oyo & Osun          " ;
+    ns1:id 2745 ;
+    ns1:name "Oshogbo                            " ;
+    ns1:population 476800 .
+
+<http://valuenet/ontop/city/id=2750> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Oyo & Osun          " ;
+    ns1:id 2750 ;
+    ns1:name "Ilesha                             " ;
+    ns1:population 378400 .
+
+<http://valuenet/ontop/city/id=2763> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Oyo & Osun          " ;
+    ns1:id 2763 ;
+    ns1:name "Oyo                                " ;
+    ns1:population 256400 .
+
+<http://valuenet/ontop/city/id=2765> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Edo & Delta         " ;
+    ns1:id 2765 ;
+    ns1:name "Benin City                         " ;
+    ns1:population 229400 .
+
+<http://valuenet/ontop/city/id=2782> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Oyo & Osun          " ;
+    ns1:id 2782 ;
+    ns1:name "Effon-Alaiye                       " ;
+    ns1:population 153100 .
+
+<http://valuenet/ontop/city/id=2798> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Bauchi & Gombe      " ;
+    ns1:id 2798 ;
+    ns1:name "Gombe                              " ;
+    ns1:population 107800 .
+
+<http://valuenet/ontop/city/id=2802> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NGA" ;
+    ns1:district "Ondo & Ekiti        " ;
+    ns1:id 2802 ;
+    ns1:name "Ise-Ekiti                          " ;
+    ns1:population 103400 .
+
+<http://valuenet/ontop/city/id=2806> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NFK" ;
+    ns1:district "–                   " ;
+    ns1:id 2806 ;
+    ns1:name "Kingston                           " ;
+    ns1:population 800 .
+
+<http://valuenet/ontop/city/id=2807> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NOR" ;
+    ns1:district "Oslo                " ;
+    ns1:id 2807 ;
+    ns1:name "Oslo                               " ;
+    ns1:population 508726 .
+
+<http://valuenet/ontop/city/id=2810> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NOR" ;
+    ns1:district "Rogaland            " ;
+    ns1:id 2810 ;
+    ns1:name "Stavanger                          " ;
+    ns1:population 108848 .
+
+<http://valuenet/ontop/city/id=2811> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NOR" ;
+    ns1:district "Akershus            " ;
+    ns1:id 2811 ;
+    ns1:name "Bærum                              " ;
+    ns1:population 101340 .
+
+<http://valuenet/ontop/city/id=2830> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Baluchistan         " ;
+    ns1:id 2830 ;
+    ns1:name "Quetta                             " ;
+    ns1:population 560307 .
+
+<http://valuenet/ontop/city/id=2838> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Sindh               " ;
+    ns1:id 2838 ;
+    ns1:name "Larkana                            " ;
+    ns1:population 270366 .
+
+<http://valuenet/ontop/city/id=2839> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2839 ;
+    ns1:name "Gujrat                             " ;
+    ns1:population 250121 .
+
+<http://valuenet/ontop/city/id=2852> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2852 ;
+    ns1:name "Mandi Burewala                     " ;
+    ns1:population 149900 .
+
+<http://valuenet/ontop/city/id=2859> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Nothwest Border Prov" ;
+    ns1:id 2859 ;
+    ns1:name "Kohat                              " ;
+    ns1:population 125300 .
+
+<http://valuenet/ontop/city/id=2860> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2860 ;
+    ns1:name "Muzaffargarh                       " ;
+    ns1:population 121600 .
+
+<http://valuenet/ontop/city/id=2865> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2865 ;
+    ns1:name "Pak Pattan                         " ;
+    ns1:population 107800 .
+
+<http://valuenet/ontop/city/id=2871> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2871 ;
+    ns1:name "Daska                              " ;
+    ns1:population 101500 .
+
+<http://valuenet/ontop/city/id=2872> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Sind                " ;
+    ns1:id 2872 ;
+    ns1:name "Dadu                               " ;
+    ns1:population 98600 .
+
+<http://valuenet/ontop/city/id=2873> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PAK" ;
+    ns1:district "Punjab              " ;
+    ns1:id 2873 ;
+    ns1:name "Mandi Bahauddin                    " ;
+    ns1:population 97300 .
+
+<http://valuenet/ontop/city/id=2890> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Lima                " ;
+    ns1:id 2890 ;
+    ns1:name "Lima                               " ;
+    ns1:population 6464693 .
+
+<http://valuenet/ontop/city/id=2892> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "La Libertad         " ;
+    ns1:id 2892 ;
+    ns1:name "Trujillo                           " ;
+    ns1:population 652000 .
+
+<http://valuenet/ontop/city/id=2896> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Ancash              " ;
+    ns1:id 2896 ;
+    ns1:name "Chimbote                           " ;
+    ns1:population 336000 .
+
+<http://valuenet/ontop/city/id=2898> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Piura               " ;
+    ns1:id 2898 ;
+    ns1:name "Piura                              " ;
+    ns1:population 325000 .
+
+<http://valuenet/ontop/city/id=290> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio de Janeiro      " ;
+    ns1:id 290 ;
+    ns1:name "Volta Redonda                      " ;
+    ns1:population 240315 .
+
+<http://valuenet/ontop/city/id=2900> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Ucayali             " ;
+    ns1:id 2900 ;
+    ns1:name "Pucallpa                           " ;
+    ns1:population 220866 .
+
+<http://valuenet/ontop/city/id=2902> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Ica                 " ;
+    ns1:id 2902 ;
+    ns1:name "Ica                                " ;
+    ns1:population 194820 .
+
+<http://valuenet/ontop/city/id=2905> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PER" ;
+    ns1:district "Huanuco             " ;
+    ns1:id 2905 ;
+    ns1:name "Huánuco                            " ;
+    ns1:population 129688 .
+
+<http://valuenet/ontop/city/id=291> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 291 ;
+    ns1:name "Novo Hamburgo                      " ;
+    ns1:population 239940 .
+
+<http://valuenet/ontop/city/id=2917> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PRT" ;
+    ns1:district "Coímbra             " ;
+    ns1:id 2917 ;
+    ns1:name "Coímbra                            " ;
+    ns1:population 96100 .
+
+<http://valuenet/ontop/city/id=2920> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PRI" ;
+    ns1:district "Bayamón             " ;
+    ns1:id 2920 ;
+    ns1:name "Bayamón                            " ;
+    ns1:population 224044 .
+
+<http://valuenet/ontop/city/id=2930> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Malopolskie         " ;
+    ns1:id 2930 ;
+    ns1:name "Kraków                             " ;
+    ns1:population 738150 .
+
+<http://valuenet/ontop/city/id=2931> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Dolnoslaskie        " ;
+    ns1:id 2931 ;
+    ns1:name "Wroclaw                            " ;
+    ns1:population 636765 .
+
+<http://valuenet/ontop/city/id=294> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 294 ;
+    ns1:name "Cascavel                           " ;
+    ns1:population 237510 .
+
+<http://valuenet/ontop/city/id=2940> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Pomorskie           " ;
+    ns1:id 2940 ;
+    ns1:name "Gdynia                             " ;
+    ns1:population 253521 .
+
+<http://valuenet/ontop/city/id=2941> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Slaskie             " ;
+    ns1:id 2941 ;
+    ns1:name "Sosnowiec                          " ;
+    ns1:population 244102 .
+
+<http://valuenet/ontop/city/id=2946> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Slaskie             " ;
+    ns1:id 2946 ;
+    ns1:name "Bytom                              " ;
+    ns1:population 205560 .
+
+<http://valuenet/ontop/city/id=2951> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Slaskie             " ;
+    ns1:id 2951 ;
+    ns1:name "Ruda Slaska                        " ;
+    ns1:population 159665 .
+
+<http://valuenet/ontop/city/id=2958> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "POL" ;
+    ns1:district "Opolskie            " ;
+    ns1:id 2958 ;
+    ns1:name "Opole                              " ;
+    ns1:population 129553 .
+
+<http://valuenet/ontop/city/id=296> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 296 ;
+    ns1:name "Ribeirão das Neves                 " ;
+    ns1:population 232685 .
+
+<http://valuenet/ontop/city/id=2977> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Midi-Pyrénées       " ;
+    ns1:id 2977 ;
+    ns1:name "Toulouse                           " ;
+    ns1:population 390350 .
+
+<http://valuenet/ontop/city/id=2987> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Bretagne            " ;
+    ns1:id 2987 ;
+    ns1:name "St-Étienne                         " ;
+    ns1:population 180210 .
+
+<http://valuenet/ontop/city/id=2989> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Rhône-Alpes         " ;
+    ns1:id 2989 ;
+    ns1:name "Grenoble                           " ;
+    ns1:population 153317 .
+
+<http://valuenet/ontop/city/id=2991> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Bourgogne           " ;
+    ns1:id 2991 ;
+    ns1:name "Dijon                              " ;
+    ns1:population 149867 .
+
+<http://valuenet/ontop/city/id=2994> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Auvergne            " ;
+    ns1:id 2994 ;
+    ns1:name "Clermont-Ferrand                   " ;
+    ns1:population 137140 .
+
+<http://valuenet/ontop/city/id=2996> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Provence-Alpes-Côte " ;
+    ns1:id 2996 ;
+    ns1:name "Aix-en-Provence                    " ;
+    ns1:population 134222 .
+
+<http://valuenet/ontop/city/id=300> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 300 ;
+    ns1:name "Gravataí                           " ;
+    ns1:population 223011 .
+
+<http://valuenet/ontop/city/id=3005> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Alsace              " ;
+    ns1:id 3005 ;
+    ns1:name "Mulhouse                           " ;
+    ns1:population 110359 .
+
+<http://valuenet/ontop/city/id=3013> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FRA" ;
+    ns1:district "Île-de-France       " ;
+    ns1:id 3013 ;
+    ns1:name "Montreuil                          " ;
+    ns1:population 90674 .
+
+<http://valuenet/ontop/city/id=3014> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GUF" ;
+    ns1:district "Cayenne             " ;
+    ns1:id 3014 ;
+    ns1:name "Cayenne                            " ;
+    ns1:population 50699 .
+
+<http://valuenet/ontop/city/id=3016> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PYF" ;
+    ns1:district "Tahiti              " ;
+    ns1:id 3016 ;
+    ns1:name "Papeete                            " ;
+    ns1:population 25553 .
+
+<http://valuenet/ontop/city/id=3019> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Iasi                " ;
+    ns1:id 3019 ;
+    ns1:name "Iasi                               " ;
+    ns1:population 348070 .
+
+<http://valuenet/ontop/city/id=3024> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Brasov              " ;
+    ns1:id 3024 ;
+    ns1:name "Brasov                             " ;
+    ns1:population 314225 .
+
+<http://valuenet/ontop/city/id=3029> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Bacau               " ;
+    ns1:id 3029 ;
+    ns1:name "Bacau                              " ;
+    ns1:population 209235 .
+
+<http://valuenet/ontop/city/id=3031> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Arad                " ;
+    ns1:id 3031 ;
+    ns1:name "Arad                               " ;
+    ns1:population 184408 .
+
+<http://valuenet/ontop/city/id=3033> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Mures               " ;
+    ns1:id 3033 ;
+    ns1:name "Târgu Mures                        " ;
+    ns1:population 165153 .
+
+<http://valuenet/ontop/city/id=3038> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Neamt               " ;
+    ns1:id 3038 ;
+    ns1:name "Piatra Neamt                       " ;
+    ns1:population 125070 .
+
+<http://valuenet/ontop/city/id=3041> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ROM" ;
+    ns1:district "Mehedinti           " ;
+    ns1:id 3041 ;
+    ns1:name "Drobeta-Turnu Severin              " ;
+    ns1:population 117865 .
+
+<http://valuenet/ontop/city/id=3048> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SWE" ;
+    ns1:district "Lisboa              " ;
+    ns1:id 3048 ;
+    ns1:name "Stockholm                          " ;
+    ns1:population 750348 .
+
+<http://valuenet/ontop/city/id=3058> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SWE" ;
+    ns1:district "Västerbottens län   " ;
+    ns1:id 3058 ;
+    ns1:name "Umeå                               " ;
+    ns1:population 104512 .
+
+<http://valuenet/ontop/city/id=3065> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LCA" ;
+    ns1:district "Castries            " ;
+    ns1:id 3065 ;
+    ns1:name "Castries                           " ;
+    ns1:population 2301 .
+
+<http://valuenet/ontop/city/id=3067> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SPM" ;
+    ns1:district "Saint-Pierre        " ;
+    ns1:id 3067 ;
+    ns1:name "Saint-Pierre                       " ;
+    ns1:population 5808 .
+
+<http://valuenet/ontop/city/id=3099> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Anhalt Sachsen      " ;
+    ns1:id 3099 ;
+    ns1:name "Magdeburg                          " ;
+    ns1:population 235073 .
+
+<http://valuenet/ontop/city/id=3107> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Hessen              " ;
+    ns1:id 3107 ;
+    ns1:name "Kassel                             " ;
+    ns1:population 196211 .
+
+<http://valuenet/ontop/city/id=3109> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Rheinland-Pfalz     " ;
+    ns1:id 3109 ;
+    ns1:name "Mainz                              " ;
+    ns1:population 183134 .
+
+<http://valuenet/ontop/city/id=3117> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Niedersachsen       " ;
+    ns1:id 3117 ;
+    ns1:name "Oldenburg                          " ;
+    ns1:population 154125 .
+
+<http://valuenet/ontop/city/id=3118> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Nordrhein-Westfalen " ;
+    ns1:id 3118 ;
+    ns1:name "Neuss                              " ;
+    ns1:population 149702 .
+
+<http://valuenet/ontop/city/id=3121> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Nordrhein-Westfalen " ;
+    ns1:id 3121 ;
+    ns1:name "Paderborn                          " ;
+    ns1:population 137647 .
+
+<http://valuenet/ontop/city/id=3123> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Baijeri             " ;
+    ns1:id 3123 ;
+    ns1:name "Würzburg                           " ;
+    ns1:population 127350 .
+
+<http://valuenet/ontop/city/id=3133> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Hessen              " ;
+    ns1:id 3133 ;
+    ns1:name "Offenbach am Main                  " ;
+    ns1:population 116627 .
+
+<http://valuenet/ontop/city/id=3138> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Brandenburg         " ;
+    ns1:id 3138 ;
+    ns1:name "Cottbus                            " ;
+    ns1:population 110894 .
+
+<http://valuenet/ontop/city/id=3139> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Baden-Württemberg   " ;
+    ns1:id 3139 ;
+    ns1:name "Reutlingen                         " ;
+    ns1:population 110343 .
+
+<http://valuenet/ontop/city/id=3141> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Nordrhein-Westfalen " ;
+    ns1:id 3141 ;
+    ns1:name "Siegen                             " ;
+    ns1:population 109225 .
+
+<http://valuenet/ontop/city/id=3146> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Niedersachsen       " ;
+    ns1:id 3146 ;
+    ns1:name "Hildesheim                         " ;
+    ns1:population 104013 .
+
+<http://valuenet/ontop/city/id=3156> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Nordrhein-Westfalen " ;
+    ns1:id 3156 ;
+    ns1:name "Lünen                              " ;
+    ns1:population 92044 .
+
+<http://valuenet/ontop/city/id=3157> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DEU" ;
+    ns1:district "Nordrhein-Westfalen " ;
+    ns1:id 3157 ;
+    ns1:name "Düren                              " ;
+    ns1:population 91092 .
+
+<http://valuenet/ontop/city/id=316> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 316 ;
+    ns1:name "São Carlos                         " ;
+    ns1:population 187122 .
+
+<http://valuenet/ontop/city/id=3164> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZMB" ;
+    ns1:district "Copperbelt          " ;
+    ns1:id 3164 ;
+    ns1:name "Kitwe                              " ;
+    ns1:population 288600 .
+
+<http://valuenet/ontop/city/id=3167> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZMB" ;
+    ns1:district "Copperbelt          " ;
+    ns1:id 3167 ;
+    ns1:name "Mufulira                           " ;
+    ns1:population 123900 .
+
+<http://valuenet/ontop/city/id=3169> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "WSM" ;
+    ns1:district "Upolu               " ;
+    ns1:id 3169 ;
+    ns1:name "Apia                               " ;
+    ns1:population 35900 .
+
+<http://valuenet/ontop/city/id=317> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 317 ;
+    ns1:name "Sumaré                             " ;
+    ns1:population 186205 .
+
+<http://valuenet/ontop/city/id=3175> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "Mekka               " ;
+    ns1:id 3175 ;
+    ns1:name "Mekka                              " ;
+    ns1:population 965700 .
+
+<http://valuenet/ontop/city/id=3176> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "Medina              " ;
+    ns1:id 3176 ;
+    ns1:name "Medina                             " ;
+    ns1:population 608300 .
+
+<http://valuenet/ontop/city/id=3180> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "al-Qasim            " ;
+    ns1:id 3180 ;
+    ns1:name "Burayda                            " ;
+    ns1:population 248600 .
+
+<http://valuenet/ontop/city/id=3182> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "al-Sharqiya         " ;
+    ns1:id 3182 ;
+    ns1:name "al-Mubarraz                        " ;
+    ns1:population 219100 .
+
+<http://valuenet/ontop/city/id=3184> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "Hail                " ;
+    ns1:id 3184 ;
+    ns1:name "Hail                               " ;
+    ns1:population 176800 .
+
+<http://valuenet/ontop/city/id=3187> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "al-Sharqiya         " ;
+    ns1:id 3187 ;
+    ns1:name "Jubayl                             " ;
+    ns1:population 140800 .
+
+<http://valuenet/ontop/city/id=3189> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "al-Sharqiya         " ;
+    ns1:id 3189 ;
+    ns1:name "al-Tuqba                           " ;
+    ns1:population 125700 .
+
+<http://valuenet/ontop/city/id=3196> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SAU" ;
+    ns1:district "Najran              " ;
+    ns1:id 3196 ;
+    ns1:name "Najran                             " ;
+    ns1:population 91000 .
+
+<http://valuenet/ontop/city/id=32> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NLD" ;
+    ns1:district "Noord-Holland       " ;
+    ns1:id 32 ;
+    ns1:name "Alkmaar                            " ;
+    ns1:population 92713 .
+
+<http://valuenet/ontop/city/id=3200> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SEN" ;
+    ns1:district "Kaolack             " ;
+    ns1:id 3200 ;
+    ns1:name "Kaolack                            " ;
+    ns1:population 199000 .
+
+<http://valuenet/ontop/city/id=3206> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SYC" ;
+    ns1:district "Mahé                " ;
+    ns1:id 3206 ;
+    ns1:name "Victoria                           " ;
+    ns1:population 41000 .
+
+<http://valuenet/ontop/city/id=321> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 321 ;
+    ns1:name "Rio Grande                         " ;
+    ns1:population 182222 .
+
+<http://valuenet/ontop/city/id=3216> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SOM" ;
+    ns1:district "Jubbada Hoose       " ;
+    ns1:id 3216 ;
+    ns1:name "Kismaayo                           " ;
+    ns1:population 90000 .
+
+<http://valuenet/ontop/city/id=322> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Bahia               " ;
+    ns1:id 322 ;
+    ns1:name "Itabuna                            " ;
+    ns1:population 182148 .
+
+<http://valuenet/ontop/city/id=3221> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LKA" ;
+    ns1:district "Central             " ;
+    ns1:id 3221 ;
+    ns1:name "Kandy                              " ;
+    ns1:population 140000 .
+
+<http://valuenet/ontop/city/id=3223> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "LKA" ;
+    ns1:district "Western             " ;
+    ns1:id 3223 ;
+    ns1:name "Negombo                            " ;
+    ns1:population 100000 .
+
+<http://valuenet/ontop/city/id=3225> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SDN" ;
+    ns1:district "Khartum             " ;
+    ns1:id 3225 ;
+    ns1:name "Khartum                            " ;
+    ns1:population 947483 .
+
+<http://valuenet/ontop/city/id=323> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Bahia               " ;
+    ns1:id 323 ;
+    ns1:name "Jequié                             " ;
+    ns1:population 179128 .
+
+<http://valuenet/ontop/city/id=3235> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SDN" ;
+    ns1:district "Bahr al-Jabal       " ;
+    ns1:id 3235 ;
+    ns1:name "Juba                               " ;
+    ns1:population 114980 .
+
+<http://valuenet/ontop/city/id=3239> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FIN" ;
+    ns1:district "Newmaa              " ;
+    ns1:id 3239 ;
+    ns1:name "Vantaa                             " ;
+    ns1:population 178471 .
+
+<http://valuenet/ontop/city/id=324> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Alagoas             " ;
+    ns1:id 324 ;
+    ns1:name "Arapiraca                          " ;
+    ns1:population 178988 .
+
+<http://valuenet/ontop/city/id=3240> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "FIN" ;
+    ns1:district "Varsinais-Suomi     " ;
+    ns1:id 3240 ;
+    ns1:name "Turku [Åbo]                        " ;
+    ns1:population 172561 .
+
+<http://valuenet/ontop/city/id=3244> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SWZ" ;
+    ns1:district "Hhohho              " ;
+    ns1:id 3244 ;
+    ns1:name "Mbabane                            " ;
+    ns1:population 61000 .
+
+<http://valuenet/ontop/city/id=3253> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SYR" ;
+    ns1:district "Hama                " ;
+    ns1:id 3253 ;
+    ns1:name "Hama                               " ;
+    ns1:population 343361 .
+
+<http://valuenet/ontop/city/id=3258> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SYR" ;
+    ns1:district "Damaskos            " ;
+    ns1:id 3258 ;
+    ns1:name "Duma                               " ;
+    ns1:population 131158 .
+
+<http://valuenet/ontop/city/id=3259> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SYR" ;
+    ns1:district "al-Raqqa            " ;
+    ns1:id 3259 ;
+    ns1:name "al-Raqqa                           " ;
+    ns1:population 108020 .
+
+<http://valuenet/ontop/city/id=3261> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TJK" ;
+    ns1:district "Karotegin           " ;
+    ns1:id 3261 ;
+    ns1:name "Dushanbe                           " ;
+    ns1:population 524000 .
+
+<http://valuenet/ontop/city/id=3266> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "Tainan              " ;
+    ns1:id 3266 ;
+    ns1:name "Tainan                             " ;
+    ns1:population 728060 .
+
+<http://valuenet/ontop/city/id=3269> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "Keelung             " ;
+    ns1:id 3269 ;
+    ns1:name "Keelung (Chilung)                  " ;
+    ns1:population 385201 .
+
+<http://valuenet/ontop/city/id=3280> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "Taipei              " ;
+    ns1:id 3280 ;
+    ns1:name "Tucheng                            " ;
+    ns1:population 224897 .
+
+<http://valuenet/ontop/city/id=3290> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "Taipei              " ;
+    ns1:id 3290 ;
+    ns1:name "Shulin                             " ;
+    ns1:population 151260 .
+
+<http://valuenet/ontop/city/id=3293> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "                    " ;
+    ns1:id 3293 ;
+    ns1:name "Taliao                             " ;
+    ns1:population 115897 .
+
+<http://valuenet/ontop/city/id=3294> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "                    " ;
+    ns1:id 3294 ;
+    ns1:name "Kueishan                           " ;
+    ns1:population 112195 .
+
+<http://valuenet/ontop/city/id=3298> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TWN" ;
+    ns1:district "Nantou              " ;
+    ns1:id 3298 ;
+    ns1:name "Nantou                             " ;
+    ns1:population 104723 .
+
+<http://valuenet/ontop/city/id=3307> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TZA" ;
+    ns1:district "Mwanza              " ;
+    ns1:id 3307 ;
+    ns1:name "Mwanza                             " ;
+    ns1:population 172300 .
+
+<http://valuenet/ontop/city/id=3308> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TZA" ;
+    ns1:district "Zanzibar West       " ;
+    ns1:id 3308 ;
+    ns1:name "Zanzibar                           " ;
+    ns1:population 157634 .
+
+<http://valuenet/ontop/city/id=3311> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TZA" ;
+    ns1:district "Morogoro            " ;
+    ns1:id 3311 ;
+    ns1:name "Morogoro                           " ;
+    ns1:population 117800 .
+
+<http://valuenet/ontop/city/id=3313> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TZA" ;
+    ns1:district "Kilimanjaro         " ;
+    ns1:id 3313 ;
+    ns1:name "Moshi                              " ;
+    ns1:population 96800 .
+
+<http://valuenet/ontop/city/id=3325> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "THA" ;
+    ns1:district "Songkhla            " ;
+    ns1:id 3325 ;
+    ns1:name "Hat Yai                            " ;
+    ns1:population 148632 .
+
+<http://valuenet/ontop/city/id=3332> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TGO" ;
+    ns1:district "Maritime            " ;
+    ns1:id 3332 ;
+    ns1:name "Lomé                               " ;
+    ns1:population 375000 .
+
+<http://valuenet/ontop/city/id=3351> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUN" ;
+    ns1:district "Ariana              " ;
+    ns1:id 3351 ;
+    ns1:name "Ariana                             " ;
+    ns1:population 197000 .
+
+<http://valuenet/ontop/city/id=3353> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUN" ;
+    ns1:district "Sousse              " ;
+    ns1:id 3353 ;
+    ns1:name "Sousse                             " ;
+    ns1:population 145900 .
+
+<http://valuenet/ontop/city/id=3364> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUR" ;
+    ns1:district "Içel                " ;
+    ns1:id 3364 ;
+    ns1:name "Mersin (Içel)                      " ;
+    ns1:population 587212 .
+
+<http://valuenet/ontop/city/id=3372> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUR" ;
+    ns1:district "Kocaeli             " ;
+    ns1:id 3372 ;
+    ns1:name "Gebze                              " ;
+    ns1:population 264170 .
+
+<http://valuenet/ontop/city/id=3377> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUR" ;
+    ns1:district "Kahramanmaras       " ;
+    ns1:id 3377 ;
+    ns1:name "Kahramanmaras                      " ;
+    ns1:population 245772 .
+
+<http://valuenet/ontop/city/id=3392> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUR" ;
+    ns1:district "Adiyaman            " ;
+    ns1:id 3392 ;
+    ns1:name "Adiyaman                           " ;
+    ns1:population 141529 .
+
+<http://valuenet/ontop/city/id=3416> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUR" ;
+    ns1:district "Kars                " ;
+    ns1:id 3416 ;
+    ns1:name "Kars                               " ;
+    ns1:population 93000 .
+
+<http://valuenet/ontop/city/id=3424> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "TUV" ;
+    ns1:district "Funafuti            " ;
+    ns1:id 3424 ;
+    ns1:name "Funafuti                           " ;
+    ns1:population 4600 .
+
+<http://valuenet/ontop/city/id=3425> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UGA" ;
+    ns1:district "Central             " ;
+    ns1:id 3425 ;
+    ns1:name "Kampala                            " ;
+    ns1:population 890800 .
+
+<http://valuenet/ontop/city/id=3428> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Dnipropetrovsk      " ;
+    ns1:id 3428 ;
+    ns1:name "Dnipropetrovsk                     " ;
+    ns1:population 1103000 .
+
+<http://valuenet/ontop/city/id=3439> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Herson              " ;
+    ns1:id 3439 ;
+    ns1:name "Herson                             " ;
+    ns1:population 353000 .
+
+<http://valuenet/ontop/city/id=344> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 344 ;
+    ns1:name "Guarapuava                         " ;
+    ns1:population 160510 .
+
+<http://valuenet/ontop/city/id=3441> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Krim                " ;
+    ns1:id 3441 ;
+    ns1:name "Simferopol                         " ;
+    ns1:population 339000 .
+
+<http://valuenet/ontop/city/id=345> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Mato Grosso         " ;
+    ns1:id 345 ;
+    ns1:name "Rondonópolis                       " ;
+    ns1:population 155115 .
+
+<http://valuenet/ontop/city/id=3454> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Ivano-Frankivsk     " ;
+    ns1:id 3454 ;
+    ns1:name "Ivano-Frankivsk                    " ;
+    ns1:population 237000 .
+
+<http://valuenet/ontop/city/id=3455> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Ternopil            " ;
+    ns1:id 3455 ;
+    ns1:name "Ternopil                           " ;
+    ns1:population 236000 .
+
+<http://valuenet/ontop/city/id=3456> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Volynia             " ;
+    ns1:id 3456 ;
+    ns1:name "Lutsk                              " ;
+    ns1:population 217000 .
+
+<http://valuenet/ontop/city/id=3462> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Zaporizzja          " ;
+    ns1:id 3462 ;
+    ns1:name "Berdjansk                          " ;
+    ns1:population 130000 .
+
+<http://valuenet/ontop/city/id=3466> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Taka-Karpatia       " ;
+    ns1:id 3466 ;
+    ns1:name "Uzgorod                            " ;
+    ns1:population 127000 .
+
+<http://valuenet/ontop/city/id=3481> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UKR" ;
+    ns1:district "Kiova               " ;
+    ns1:id 3481 ;
+    ns1:name "Brovary                            " ;
+    ns1:population 89000 .
+
+<http://valuenet/ontop/city/id=3487> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "HUN" ;
+    ns1:district "Baranya             " ;
+    ns1:id 3487 ;
+    ns1:name "Pécs                               " ;
+    ns1:population 157332 .
+
+<http://valuenet/ontop/city/id=3495> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NZL" ;
+    ns1:district "Canterbury          " ;
+    ns1:id 3495 ;
+    ns1:name "Christchurch                       " ;
+    ns1:population 324200 .
+
+<http://valuenet/ontop/city/id=3500> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NZL" ;
+    ns1:district "Dunedin             " ;
+    ns1:id 3500 ;
+    ns1:name "Dunedin                            " ;
+    ns1:population 119600 .
+
+<http://valuenet/ontop/city/id=3509> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UZB" ;
+    ns1:district "Karakalpakistan     " ;
+    ns1:id 3509 ;
+    ns1:name "Nukus                              " ;
+    ns1:population 194100 .
+
+<http://valuenet/ontop/city/id=3511> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UZB" ;
+    ns1:district "Fargona             " ;
+    ns1:id 3511 ;
+    ns1:name "Fargona                            " ;
+    ns1:population 180500 .
+
+<http://valuenet/ontop/city/id=3516> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UZB" ;
+    ns1:district "Cizah               " ;
+    ns1:id 3516 ;
+    ns1:name "Cizah                              " ;
+    ns1:population 124800 .
+
+<http://valuenet/ontop/city/id=3519> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "UZB" ;
+    ns1:district "Surkhondaryo        " ;
+    ns1:id 3519 ;
+    ns1:name "Termiz                             " ;
+    ns1:population 109500 .
+
+<http://valuenet/ontop/city/id=3526> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BLR" ;
+    ns1:district "Mogiljov            " ;
+    ns1:id 3526 ;
+    ns1:name "Bobruisk                           " ;
+    ns1:population 221000 .
+
+<http://valuenet/ontop/city/id=3530> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BLR" ;
+    ns1:district "Vitebsk             " ;
+    ns1:id 3530 ;
+    ns1:name "Orša                               " ;
+    ns1:population 124000 .
+
+<http://valuenet/ontop/city/id=3534> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BLR" ;
+    ns1:district "Minsk               " ;
+    ns1:id 3534 ;
+    ns1:name "Soligorsk                          " ;
+    ns1:population 101000 .
+
+<http://valuenet/ontop/city/id=3537> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VUT" ;
+    ns1:district "Shefa               " ;
+    ns1:id 3537 ;
+    ns1:name "Port-Vila                          " ;
+    ns1:population 33700 .
+
+<http://valuenet/ontop/city/id=3548> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "Táchira             " ;
+    ns1:id 3548 ;
+    ns1:name "San Cristóbal                      " ;
+    ns1:population 319373 .
+
+<http://valuenet/ontop/city/id=355> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 355 ;
+    ns1:name "Cotia                              " ;
+    ns1:population 140042 .
+
+<http://valuenet/ontop/city/id=3552> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "Zulia               " ;
+    ns1:id 3552 ;
+    ns1:name "Cabimas                            " ;
+    ns1:population 221329 .
+
+<http://valuenet/ontop/city/id=3557> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "Falcón              " ;
+    ns1:id 3557 ;
+    ns1:name "Santa Ana de Coro                  " ;
+    ns1:population 185766 .
+
+<http://valuenet/ontop/city/id=3563> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "                    " ;
+    ns1:id 3563 ;
+    ns1:name "Ciudad Losada                      " ;
+    ns1:population 134501 .
+
+<http://valuenet/ontop/city/id=3565> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "Trujillo            " ;
+    ns1:id 3565 ;
+    ns1:name "Valera                             " ;
+    ns1:population 130281 .
+
+<http://valuenet/ontop/city/id=357> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 357 ;
+    ns1:name "Ferraz de Vasconcelos              " ;
+    ns1:population 139283 .
+
+<http://valuenet/ontop/city/id=3575> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VEN" ;
+    ns1:district "Guárico             " ;
+    ns1:id 3575 ;
+    ns1:name "Valle de la Pascua                 " ;
+    ns1:population 95927 .
+
+<http://valuenet/ontop/city/id=3582> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Novosibirsk         " ;
+    ns1:id 3582 ;
+    ns1:name "Novosibirsk                        " ;
+    ns1:population 1398800 .
+
+<http://valuenet/ontop/city/id=3588> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Baškortostan        " ;
+    ns1:id 3588 ;
+    ns1:name "Ufa                                " ;
+    ns1:population 1091200 .
+
+<http://valuenet/ontop/city/id=3589> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tšeljabinsk         " ;
+    ns1:id 3589 ;
+    ns1:name "Tšeljabinsk                        " ;
+    ns1:population 1083200 .
+
+<http://valuenet/ontop/city/id=359> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 359 ;
+    ns1:name "Hortolândia                        " ;
+    ns1:population 135755 .
+
+<http://valuenet/ontop/city/id=3590> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Rostov-na-Donu      " ;
+    ns1:id 3590 ;
+    ns1:name "Rostov-na-Donu                     " ;
+    ns1:population 1012700 .
+
+<http://valuenet/ontop/city/id=3595> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Saratov             " ;
+    ns1:id 3595 ;
+    ns1:name "Saratov                            " ;
+    ns1:population 874000 .
+
+<http://valuenet/ontop/city/id=3598> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Udmurtia            " ;
+    ns1:id 3598 ;
+    ns1:name "Izevsk                             " ;
+    ns1:population 652800 .
+
+<http://valuenet/ontop/city/id=3605> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kemerovo            " ;
+    ns1:id 3605 ;
+    ns1:name "Novokuznetsk                       " ;
+    ns1:population 561600 .
+
+<http://valuenet/ontop/city/id=3607> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Rjazan              " ;
+    ns1:id 3607 ;
+    ns1:name "Rjazan                             " ;
+    ns1:population 529900 .
+
+<http://valuenet/ontop/city/id=3612> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tjumen              " ;
+    ns1:id 3612 ;
+    ns1:name "Tjumen                             " ;
+    ns1:population 503400 .
+
+<http://valuenet/ontop/city/id=3615> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tomsk               " ;
+    ns1:id 3615 ;
+    ns1:name "Tomsk                              " ;
+    ns1:population 482100 .
+
+<http://valuenet/ontop/city/id=3621> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kursk               " ;
+    ns1:id 3621 ;
+    ns1:name "Kursk                              " ;
+    ns1:population 443500 .
+
+<http://valuenet/ontop/city/id=3630> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Smolensk            " ;
+    ns1:id 3630 ;
+    ns1:name "Smolensk                           " ;
+    ns1:population 353400 .
+
+<http://valuenet/ontop/city/id=3632> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Stavropol           " ;
+    ns1:id 3632 ;
+    ns1:name "Stavropol                          " ;
+    ns1:population 343300 .
+
+<http://valuenet/ontop/city/id=3636> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Dagestan            " ;
+    ns1:id 3636 ;
+    ns1:name "Mahatškala                         " ;
+    ns1:population 332800 .
+
+<http://valuenet/ontop/city/id=3641> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tšita               " ;
+    ns1:id 3641 ;
+    ns1:name "Tšita                              " ;
+    ns1:population 309900 .
+
+<http://valuenet/ontop/city/id=3642> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Vologda             " ;
+    ns1:id 3642 ;
+    ns1:name "Vologda                            " ;
+    ns1:population 302500 .
+
+<http://valuenet/ontop/city/id=3647> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Rostov-na-Donu      " ;
+    ns1:id 3647 ;
+    ns1:name "Taganrog                           " ;
+    ns1:population 284400 .
+
+<http://valuenet/ontop/city/id=3649> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Irkutsk             " ;
+    ns1:id 3649 ;
+    ns1:name "Bratsk                             " ;
+    ns1:population 277600 .
+
+<http://valuenet/ontop/city/id=365> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 365 ;
+    ns1:name "Poços de Caldas                    " ;
+    ns1:population 129683 .
+
+<http://valuenet/ontop/city/id=3655> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Marinmaa            " ;
+    ns1:id 3655 ;
+    ns1:name "Joškar-Ola                         " ;
+    ns1:population 249200 .
+
+<http://valuenet/ontop/city/id=3657> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kemerovo            " ;
+    ns1:id 3657 ;
+    ns1:name "Prokopjevsk                        " ;
+    ns1:population 237300 .
+
+<http://valuenet/ontop/city/id=3670> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Pihkova             " ;
+    ns1:id 3670 ;
+    ns1:name "Pihkova                            " ;
+    ns1:population 201500 .
+
+<http://valuenet/ontop/city/id=3678> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tšetšenia           " ;
+    ns1:id 3678 ;
+    ns1:name "Grozny                             " ;
+    ns1:population 186000 .
+
+<http://valuenet/ontop/city/id=3683> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Hakassia            " ;
+    ns1:id 3683 ;
+    ns1:name "Abakan                             " ;
+    ns1:population 169200 .
+
+<http://valuenet/ontop/city/id=3684> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Adygea              " ;
+    ns1:id 3684 ;
+    ns1:name "Maikop                             " ;
+    ns1:population 167300 .
+
+<http://valuenet/ontop/city/id=3697> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Pietari             " ;
+    ns1:id 3697 ;
+    ns1:name "Kolpino                            " ;
+    ns1:population 141200 .
+
+<http://valuenet/ontop/city/id=3698> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Krasnojarsk         " ;
+    ns1:id 3698 ;
+    ns1:name "Norilsk                            " ;
+    ns1:population 140800 .
+
+<http://valuenet/ontop/city/id=37> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DZA" ;
+    ns1:district "Constantine         " ;
+    ns1:id 37 ;
+    ns1:name "Constantine                        " ;
+    ns1:population 443727 .
+
+<http://valuenet/ontop/city/id=3700> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tula                " ;
+    ns1:id 3700 ;
+    ns1:name "Novomoskovsk                       " ;
+    ns1:population 138100 .
+
+<http://valuenet/ontop/city/id=3704> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Moskova             " ;
+    ns1:id 3704 ;
+    ns1:name "Balašiha                           " ;
+    ns1:population 132900 .
+
+<http://valuenet/ontop/city/id=3706> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Stavropol           " ;
+    ns1:id 3706 ;
+    ns1:name "Pjatigorsk                         " ;
+    ns1:population 132500 .
+
+<http://valuenet/ontop/city/id=3707> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Moskova             " ;
+    ns1:id 3707 ;
+    ns1:name "Korolev                            " ;
+    ns1:population 132400 .
+
+<http://valuenet/ontop/city/id=3708> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Moskova             " ;
+    ns1:id 3708 ;
+    ns1:name "Serpuhov                           " ;
+    ns1:population 132000 .
+
+<http://valuenet/ontop/city/id=3712> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tšuvassia           " ;
+    ns1:id 3712 ;
+    ns1:name "Novotšeboksarsk                    " ;
+    ns1:population 123400 .
+
+<http://valuenet/ontop/city/id=3713> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Karatšai-Tšerkessia " ;
+    ns1:id 3713 ;
+    ns1:name "Tšerkessk                          " ;
+    ns1:population 121700 .
+
+<http://valuenet/ontop/city/id=3716> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tambov              " ;
+    ns1:id 3716 ;
+    ns1:name "Mitšurinsk                         " ;
+    ns1:population 120700 .
+
+<http://valuenet/ontop/city/id=3719> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tomsk               " ;
+    ns1:id 3719 ;
+    ns1:name "Seversk                            " ;
+    ns1:population 118600 .
+
+<http://valuenet/ontop/city/id=3723> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Baškortostan        " ;
+    ns1:id 3723 ;
+    ns1:name "Neftekamsk                         " ;
+    ns1:population 115700 .
+
+<http://valuenet/ontop/city/id=3724> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kemerovo            " ;
+    ns1:id 3724 ;
+    ns1:name "Leninsk-Kuznetski                  " ;
+    ns1:population 113800 .
+
+<http://valuenet/ontop/city/id=3727> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Nizni Novgorod      " ;
+    ns1:id 3727 ;
+    ns1:name "Arzamas                            " ;
+    ns1:population 110700 .
+
+<http://valuenet/ontop/city/id=3731> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Krasnojarsk         " ;
+    ns1:id 3731 ;
+    ns1:name "Kansk                              " ;
+    ns1:population 107400 .
+
+<http://valuenet/ontop/city/id=3733> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Perm                " ;
+    ns1:id 3733 ;
+    ns1:name "Solikamsk                          " ;
+    ns1:population 106000 .
+
+<http://valuenet/ontop/city/id=3734> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Udmurtia            " ;
+    ns1:id 3734 ;
+    ns1:name "Sarapul                            " ;
+    ns1:population 105700 .
+
+<http://valuenet/ontop/city/id=3737> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kemerovo            " ;
+    ns1:id 3737 ;
+    ns1:name "Mezduretšensk                      " ;
+    ns1:population 104400 .
+
+<http://valuenet/ontop/city/id=3738> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Irkutsk             " ;
+    ns1:id 3738 ;
+    ns1:name "Usolje-Sibirskoje                  " ;
+    ns1:population 103500 .
+
+<http://valuenet/ontop/city/id=3740> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Rostov-na-Donu      " ;
+    ns1:id 3740 ;
+    ns1:name "Novošahtinsk                       " ;
+    ns1:population 101900 .
+
+<http://valuenet/ontop/city/id=3755> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Kursk               " ;
+    ns1:id 3755 ;
+    ns1:name "Zeleznogorsk                       " ;
+    ns1:population 96900 .
+
+<http://valuenet/ontop/city/id=3758> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Tatarstan           " ;
+    ns1:id 3758 ;
+    ns1:name "Bugulma                            " ;
+    ns1:population 94100 .
+
+<http://valuenet/ontop/city/id=3767> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "RUS" ;
+    ns1:district "Perm                " ;
+    ns1:id 3767 ;
+    ns1:name "Tšaikovski                         " ;
+    ns1:population 90000 .
+
+<http://valuenet/ontop/city/id=3769> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VNM" ;
+    ns1:district "Ho Chi Minh City    " ;
+    ns1:id 3769 ;
+    ns1:name "Ho Chi Minh City                   " ;
+    ns1:population 3980000 .
+
+<http://valuenet/ontop/city/id=3775> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VNM" ;
+    ns1:district "Thua Thien-Hue      " ;
+    ns1:id 3775 ;
+    ns1:name "Hue                                " ;
+    ns1:population 219149 .
+
+<http://valuenet/ontop/city/id=3778> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VNM" ;
+    ns1:district "Nam Ha              " ;
+    ns1:id 3778 ;
+    ns1:name "Nam Dinh                           " ;
+    ns1:population 171699 .
+
+<http://valuenet/ontop/city/id=3781> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VNM" ;
+    ns1:district "Kien Giang          " ;
+    ns1:id 3781 ;
+    ns1:name "Rach Gia                           " ;
+    ns1:population 141132 .
+
+<http://valuenet/ontop/city/id=3783> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "VNM" ;
+    ns1:district "Bac Thai            " ;
+    ns1:id 3783 ;
+    ns1:name "Thai Nguyen                        " ;
+    ns1:population 127643 .
+
+<http://valuenet/ontop/city/id=3793> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "New York            " ;
+    ns1:id 3793 ;
+    ns1:name "New York                           " ;
+    ns1:population 8008278 .
+
+<http://valuenet/ontop/city/id=3813> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "District of Columbia" ;
+    ns1:id 3813 ;
+    ns1:name "Washington                         " ;
+    ns1:population 572059 .
+
+<http://valuenet/ontop/city/id=3816> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Washington          " ;
+    ns1:id 3816 ;
+    ns1:name "Seattle                            " ;
+    ns1:population 563374 .
+
+<http://valuenet/ontop/city/id=3825> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Ohio                " ;
+    ns1:id 3825 ;
+    ns1:name "Cleveland                          " ;
+    ns1:population 478403 .
+
+<http://valuenet/ontop/city/id=3827> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "New Mexico          " ;
+    ns1:id 3827 ;
+    ns1:name "Albuquerque                        " ;
+    ns1:population 448607 .
+
+<http://valuenet/ontop/city/id=3835> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Oklahoma            " ;
+    ns1:id 3835 ;
+    ns1:name "Tulsa                              " ;
+    ns1:population 393049 .
+
+<http://valuenet/ontop/city/id=3838> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Hawaii              " ;
+    ns1:id 3838 ;
+    ns1:name "Honolulu                           " ;
+    ns1:population 371657 .
+
+<http://valuenet/ontop/city/id=3840> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Colorado            " ;
+    ns1:id 3840 ;
+    ns1:name "Colorado Springs                   " ;
+    ns1:population 360890 .
+
+<http://valuenet/ontop/city/id=3851> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Minnesota           " ;
+    ns1:id 3851 ;
+    ns1:name "Saint Paul                         " ;
+    ns1:population 287151 .
+
+<http://valuenet/ontop/city/id=3856> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Kentucky            " ;
+    ns1:id 3856 ;
+    ns1:name "Lexington-Fayette                  " ;
+    ns1:population 260512 .
+
+<http://valuenet/ontop/city/id=3857> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Alaska              " ;
+    ns1:id 3857 ;
+    ns1:name "Anchorage                          " ;
+    ns1:population 260283 .
+
+<http://valuenet/ontop/city/id=3858> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Kentucky            " ;
+    ns1:id 3858 ;
+    ns1:name "Louisville                         " ;
+    ns1:population 256231 .
+
+<http://valuenet/ontop/city/id=3863> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Alabama             " ;
+    ns1:id 3863 ;
+    ns1:name "Birmingham                         " ;
+    ns1:population 242820 .
+
+<http://valuenet/ontop/city/id=3868> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Nebraska            " ;
+    ns1:id 3868 ;
+    ns1:name "Lincoln                            " ;
+    ns1:population 225581 .
+
+<http://valuenet/ontop/city/id=387> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Pernambuco          " ;
+    ns1:id 387 ;
+    ns1:name "Camaragibe                         " ;
+    ns1:population 118968 .
+
+<http://valuenet/ontop/city/id=3871> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "New York            " ;
+    ns1:id 3871 ;
+    ns1:name "Rochester                          " ;
+    ns1:population 219773 .
+
+<http://valuenet/ontop/city/id=389> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio de Janeiro      " ;
+    ns1:id 389 ;
+    ns1:name "Queimados                          " ;
+    ns1:population 115020 .
+
+<http://valuenet/ontop/city/id=3890> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3890 ;
+    ns1:name "Glendale                           " ;
+    ns1:population 194973 .
+
+<http://valuenet/ontop/city/id=3891> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Washington          " ;
+    ns1:id 3891 ;
+    ns1:name "Tacoma                             " ;
+    ns1:population 193556 .
+
+<http://valuenet/ontop/city/id=3896> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Georgia             " ;
+    ns1:id 3896 ;
+    ns1:name "Columbus                           " ;
+    ns1:population 186291 .
+
+<http://valuenet/ontop/city/id=3898> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Idaho               " ;
+    ns1:id 3898 ;
+    ns1:name "Boise City                         " ;
+    ns1:population 185787 .
+
+<http://valuenet/ontop/city/id=3915> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3915 ;
+    ns1:name "Oxnard                             " ;
+    ns1:population 170358 .
+
+<http://valuenet/ontop/city/id=3917> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3917 ;
+    ns1:name "Garden Grove                       " ;
+    ns1:population 165196 .
+
+<http://valuenet/ontop/city/id=392> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Pernambuco          " ;
+    ns1:id 392 ;
+    ns1:name "Vitória de Santo Antão             " ;
+    ns1:population 113595 .
+
+<http://valuenet/ontop/city/id=3923> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Florida             " ;
+    ns1:id 3923 ;
+    ns1:name "Fort Lauderdale                    " ;
+    ns1:population 152397 .
+
+<http://valuenet/ontop/city/id=3924> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Massachusetts       " ;
+    ns1:id 3924 ;
+    ns1:name "Springfield                        " ;
+    ns1:population 152082 .
+
+<http://valuenet/ontop/city/id=3926> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3926 ;
+    ns1:name "Santa Clarita                      " ;
+    ns1:population 151088 .
+
+<http://valuenet/ontop/city/id=3930> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3930 ;
+    ns1:name "Pomona                             " ;
+    ns1:population 149473 .
+
+<http://valuenet/ontop/city/id=3932> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "New Jersey          " ;
+    ns1:id 3932 ;
+    ns1:name "Paterson                           " ;
+    ns1:population 149222 .
+
+<http://valuenet/ontop/city/id=3934> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3934 ;
+    ns1:name "Santa Rosa                         " ;
+    ns1:population 147595 .
+
+<http://valuenet/ontop/city/id=3935> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "New York            " ;
+    ns1:id 3935 ;
+    ns1:name "Syracuse                           " ;
+    ns1:population 147306 .
+
+<http://valuenet/ontop/city/id=394> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 394 ;
+    ns1:name "Barbacena                          " ;
+    ns1:population 113079 .
+
+<http://valuenet/ontop/city/id=3951> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Florida             " ;
+    ns1:id 3951 ;
+    ns1:name "Pembroke Pines                     " ;
+    ns1:population 137427 .
+
+<http://valuenet/ontop/city/id=3952> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Oregon              " ;
+    ns1:id 3952 ;
+    ns1:name "Salem                              " ;
+    ns1:population 136924 .
+
+<http://valuenet/ontop/city/id=3959> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Illinois            " ;
+    ns1:id 3959 ;
+    ns1:name "Naperville                         " ;
+    ns1:population 128358 .
+
+<http://valuenet/ontop/city/id=3960> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Virginia            " ;
+    ns1:id 3960 ;
+    ns1:name "Alexandria                         " ;
+    ns1:population 128283 .
+
+<http://valuenet/ontop/city/id=3968> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Texas               " ;
+    ns1:id 3968 ;
+    ns1:name "Mesquite                           " ;
+    ns1:population 124523 .
+
+<http://valuenet/ontop/city/id=3971> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Connecticut         " ;
+    ns1:id 3971 ;
+    ns1:name "New Haven                          " ;
+    ns1:population 123626 .
+
+<http://valuenet/ontop/city/id=3975> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Connecticut         " ;
+    ns1:id 3975 ;
+    ns1:name "Hartford                           " ;
+    ns1:population 121578 .
+
+<http://valuenet/ontop/city/id=3977> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Iowa                " ;
+    ns1:id 3977 ;
+    ns1:name "Cedar Rapids                       " ;
+    ns1:population 120758 .
+
+<http://valuenet/ontop/city/id=3982> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Florida             " ;
+    ns1:id 3982 ;
+    ns1:name "Coral Springs                      " ;
+    ns1:population 117549 .
+
+<http://valuenet/ontop/city/id=3988> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3988 ;
+    ns1:name "El Monte                           " ;
+    ns1:population 115965 .
+
+<http://valuenet/ontop/city/id=3989> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Texas               " ;
+    ns1:id 3989 ;
+    ns1:name "Abilene                            " ;
+    ns1:population 115930 .
+
+<http://valuenet/ontop/city/id=3990> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Nevada              " ;
+    ns1:id 3990 ;
+    ns1:name "North Las Vegas                    " ;
+    ns1:population 115488 .
+
+<http://valuenet/ontop/city/id=3998> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Illinois            " ;
+    ns1:id 3998 ;
+    ns1:name "Springfield                        " ;
+    ns1:population 111454 .
+
+<http://valuenet/ontop/city/id=3999> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 3999 ;
+    ns1:name "Simi Valley                        " ;
+    ns1:population 111351 .
+
+<http://valuenet/ontop/city/id=4002> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Texas               " ;
+    ns1:id 4002 ;
+    ns1:name "Carrollton                         " ;
+    ns1:population 109576 .
+
+<http://valuenet/ontop/city/id=4004> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Utah                " ;
+    ns1:id 4004 ;
+    ns1:name "West Valley City                   " ;
+    ns1:population 108896 .
+
+<http://valuenet/ontop/city/id=4006> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 4006 ;
+    ns1:name "Costa Mesa                         " ;
+    ns1:population 108724 .
+
+<http://valuenet/ontop/city/id=4012> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Pennsylvania        " ;
+    ns1:id 4012 ;
+    ns1:name "Allentown                          " ;
+    ns1:population 106632 .
+
+<http://valuenet/ontop/city/id=4013> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Texas               " ;
+    ns1:id 4013 ;
+    ns1:name "McAllen                            " ;
+    ns1:population 106414 .
+
+<http://valuenet/ontop/city/id=4016> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Utah                " ;
+    ns1:id 4016 ;
+    ns1:name "Provo                              " ;
+    ns1:population 105166 .
+
+<http://valuenet/ontop/city/id=4018> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Texas               " ;
+    ns1:id 4018 ;
+    ns1:name "Wichita Falls                      " ;
+    ns1:population 104197 .
+
+<http://valuenet/ontop/city/id=4034> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 4034 ;
+    ns1:name "San Buenaventura                   " ;
+    ns1:population 100916 .
+
+<http://valuenet/ontop/city/id=404> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Goiás               " ;
+    ns1:id 404 ;
+    ns1:name "Rio Verde                          " ;
+    ns1:population 107755 .
+
+<http://valuenet/ontop/city/id=4040> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Iowa                " ;
+    ns1:id 4040 ;
+    ns1:name "Davenport                          " ;
+    ns1:population 98256 .
+
+<http://valuenet/ontop/city/id=4043> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Nevada              " ;
+    ns1:id 4043 ;
+    ns1:name "Sunrise Manor                      " ;
+    ns1:population 95362 .
+
+<http://valuenet/ontop/city/id=4044> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "Massachusetts       " ;
+    ns1:id 4044 ;
+    ns1:name "New Bedford                        " ;
+    ns1:population 94780 .
+
+<http://valuenet/ontop/city/id=4054> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 4054 ;
+    ns1:name "Fairfield                          " ;
+    ns1:population 92256 .
+
+<http://valuenet/ontop/city/id=4060> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "USA" ;
+    ns1:district "California          " ;
+    ns1:id 4060 ;
+    ns1:name "Santa Monica                       " ;
+    ns1:population 91084 .
+
+<http://valuenet/ontop/city/id=4068> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZWE" ;
+    ns1:district "Harare              " ;
+    ns1:id 4068 ;
+    ns1:name "Harare                             " ;
+    ns1:population 1410000 .
+
+<http://valuenet/ontop/city/id=4070> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZWE" ;
+    ns1:district "Harare              " ;
+    ns1:id 4070 ;
+    ns1:name "Chitungwiza                        " ;
+    ns1:population 274912 .
+
+<http://valuenet/ontop/city/id=4071> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZWE" ;
+    ns1:district "Harare              " ;
+    ns1:id 4071 ;
+    ns1:name "Mount Darwin                       " ;
+    ns1:population 164362 .
+
+<http://valuenet/ontop/city/id=4072> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZWE" ;
+    ns1:district "Manicaland          " ;
+    ns1:id 4072 ;
+    ns1:name "Mutare                             " ;
+    ns1:population 131367 .
+
+<http://valuenet/ontop/city/id=41> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "DZA" ;
+    ns1:district "Sidi Bel Abbès      " ;
+    ns1:id 41 ;
+    ns1:name "Sidi Bel Abbès                     " ;
+    ns1:population 153106 .
+
+<http://valuenet/ontop/city/id=410> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 410 ;
+    ns1:name "Barretos                           " ;
+    ns1:population 104156 .
+
+<http://valuenet/ontop/city/id=413> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Maranhão            " ;
+    ns1:id 413 ;
+    ns1:name "Codó                               " ;
+    ns1:population 103153 .
+
+<http://valuenet/ontop/city/id=422> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 422 ;
+    ns1:name "Toledo                             " ;
+    ns1:population 99387 .
+
+<http://valuenet/ontop/city/id=423> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Ceará               " ;
+    ns1:id 423 ;
+    ns1:name "Crato                              " ;
+    ns1:population 98965 .
+
+<http://valuenet/ontop/city/id=424> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 424 ;
+    ns1:name "Passos                             " ;
+    ns1:population 98570 .
+
+<http://valuenet/ontop/city/id=427> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 427 ;
+    ns1:name "Pinhais                            " ;
+    ns1:population 98198 .
+
+<http://valuenet/ontop/city/id=430> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Bahia               " ;
+    ns1:id 430 ;
+    ns1:name "Paulo Afonso                       " ;
+    ns1:population 97291 .
+
+<http://valuenet/ontop/city/id=431> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio de Janeiro      " ;
+    ns1:id 431 ;
+    ns1:name "Angra dos Reis                     " ;
+    ns1:population 96864 .
+
+<http://valuenet/ontop/city/id=438> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "São Paulo           " ;
+    ns1:id 438 ;
+    ns1:name "Birigui                            " ;
+    ns1:population 94685 .
+
+<http://valuenet/ontop/city/id=442> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Pará                " ;
+    ns1:id 442 ;
+    ns1:name "Cametá                             " ;
+    ns1:population 92779 .
+
+<http://valuenet/ontop/city/id=445> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 445 ;
+    ns1:name "Santana do Livramento              " ;
+    ns1:population 91779 .
+
+<http://valuenet/ontop/city/id=447> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Paraná              " ;
+    ns1:id 447 ;
+    ns1:name "Campo Largo                        " ;
+    ns1:population 91203 .
+
+<http://valuenet/ontop/city/id=449> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Minas Gerais        " ;
+    ns1:id 449 ;
+    ns1:name "Ituiutaba                          " ;
+    ns1:population 90507 .
+
+<http://valuenet/ontop/city/id=450> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Mato Grosso do Sul  " ;
+    ns1:id 450 ;
+    ns1:name "Corumbá                            " ;
+    ns1:population 90111 .
+
+<http://valuenet/ontop/city/id=453> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BRA" ;
+    ns1:district "Rio Grande do Sul   " ;
+    ns1:id 453 ;
+    ns1:name "Bento Gonçalves                    " ;
+    ns1:population 89254 .
+
+<http://valuenet/ontop/city/id=461> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 461 ;
+    ns1:name "Sheffield                          " ;
+    ns1:population 431607 .
+
+<http://valuenet/ontop/city/id=463> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 463 ;
+    ns1:name "Leeds                              " ;
+    ns1:population 424194 .
+
+<http://valuenet/ontop/city/id=464> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 464 ;
+    ns1:name "Bristol                            " ;
+    ns1:population 402000 .
+
+<http://valuenet/ontop/city/id=467> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 467 ;
+    ns1:name "Leicester                          " ;
+    ns1:population 294000 .
+
+<http://valuenet/ontop/city/id=471> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 471 ;
+    ns1:name "Kingston upon Hull                 " ;
+    ns1:population 262000 .
+
+<http://valuenet/ontop/city/id=472> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 472 ;
+    ns1:name "Plymouth                           " ;
+    ns1:population 253000 .
+
+<http://valuenet/ontop/city/id=486> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 486 ;
+    ns1:name "Southend-on-Sea                    " ;
+    ns1:population 176000 .
+
+<http://valuenet/ontop/city/id=492> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "Scotland            " ;
+    ns1:id 492 ;
+    ns1:name "Dundee                             " ;
+    ns1:population 146690 .
+
+<http://valuenet/ontop/city/id=495> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 495 ;
+    ns1:name "Oldbury/Smethwick (Warley)         " ;
+    ns1:population 145542 .
+
+<http://valuenet/ontop/city/id=504> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 504 ;
+    ns1:name "Stockport                          " ;
+    ns1:population 132813 .
+
+<http://valuenet/ontop/city/id=513> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 513 ;
+    ns1:name "Gloucester                         " ;
+    ns1:population 107000 .
+
+<http://valuenet/ontop/city/id=519> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 519 ;
+    ns1:name "Worthing                           " ;
+    ns1:population 100000 .
+
+<http://valuenet/ontop/city/id=529> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GBR" ;
+    ns1:district "England             " ;
+    ns1:id 529 ;
+    ns1:name "Halifax                            " ;
+    ns1:population 91069 .
+
+<http://valuenet/ontop/city/id=539> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "BGR" ;
+    ns1:district "Grad Sofija         " ;
+    ns1:id 539 ;
+    ns1:name "Sofija                             " ;
+    ns1:population 1122302 .
+
+<http://valuenet/ontop/city/id=563> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHL" ;
+    ns1:district "O´Higgins           " ;
+    ns1:id 563 ;
+    ns1:name "Rancagua                           " ;
+    ns1:population 212977 .
+
+<http://valuenet/ontop/city/id=567> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHL" ;
+    ns1:district "Tarapacá            " ;
+    ns1:id 567 ;
+    ns1:name "Iquique                            " ;
+    ns1:population 177892 .
+
+<http://valuenet/ontop/city/id=573> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHL" ;
+    ns1:district "Antofagasta         " ;
+    ns1:id 573 ;
+    ns1:name "Calama                             " ;
+    ns1:population 137265 .
+
+<http://valuenet/ontop/city/id=576> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHL" ;
+    ns1:district "Atacama             " ;
+    ns1:id 576 ;
+    ns1:name "Copiapó                            " ;
+    ns1:population 120128 .
+
+<http://valuenet/ontop/city/id=579> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CHL" ;
+    ns1:district "Coquimbo            " ;
+    ns1:id 579 ;
+    ns1:name "Ovalle                             " ;
+    ns1:population 94854 .
+
+<http://valuenet/ontop/city/id=583> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "COK" ;
+    ns1:district "Rarotonga           " ;
+    ns1:id 583 ;
+    ns1:name "Avarua                             " ;
+    ns1:population 11900 .
+
+<http://valuenet/ontop/city/id=584> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "CRI" ;
+    ns1:district "San José            " ;
+    ns1:id 584 ;
+    ns1:name "San José                           " ;
+    ns1:population 339131 .
+
+<http://valuenet/ontop/city/id=594> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ECU" ;
+    ns1:district "Pichincha           " ;
+    ns1:id 594 ;
+    ns1:name "Quito                              " ;
+    ns1:population 1573458 .
+
+<http://valuenet/ontop/city/id=595> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ECU" ;
+    ns1:district "Azuay               " ;
+    ns1:id 595 ;
+    ns1:name "Cuenca                             " ;
+    ns1:population 270353 .
+
+<http://valuenet/ontop/city/id=608> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "Kairo               " ;
+    ns1:id 608 ;
+    ns1:name "Cairo                              " ;
+    ns1:population 6789479 .
+
+<http://valuenet/ontop/city/id=612> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "Port Said           " ;
+    ns1:id 612 ;
+    ns1:name "Port Said                          " ;
+    ns1:population 469533 .
+
+<http://valuenet/ontop/city/id=615> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Gharbiya         " ;
+    ns1:id 615 ;
+    ns1:name "Tanta                              " ;
+    ns1:population 371010 .
+
+<http://valuenet/ontop/city/id=616> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Daqahliya        " ;
+    ns1:id 616 ;
+    ns1:name "al-Mansura                         " ;
+    ns1:population 369621 .
+
+<http://valuenet/ontop/city/id=618> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "Asyut               " ;
+    ns1:id 618 ;
+    ns1:name "Asyut                              " ;
+    ns1:population 343498 .
+
+<http://valuenet/ontop/city/id=628> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "Qina                " ;
+    ns1:id 628 ;
+    ns1:name "Qina                               " ;
+    ns1:population 171275 .
+
+<http://valuenet/ontop/city/id=629> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "Sawhaj              " ;
+    ns1:id 629 ;
+    ns1:name "Sawhaj                             " ;
+    ns1:population 170125 .
+
+<http://valuenet/ontop/city/id=630> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Minufiya         " ;
+    ns1:id 630 ;
+    ns1:name "Shibin al-Kawm                     " ;
+    ns1:population 159909 .
+
+<http://valuenet/ontop/city/id=632> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Qalyubiya        " ;
+    ns1:id 632 ;
+    ns1:name "Banha                              " ;
+    ns1:population 145792 .
+
+<http://valuenet/ontop/city/id=636> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Sharqiya         " ;
+    ns1:id 636 ;
+    ns1:name "Bilbays                            " ;
+    ns1:population 113608 .
+
+<http://valuenet/ontop/city/id=637> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Daqahliya        " ;
+    ns1:id 637 ;
+    ns1:name "Mit Ghamr                          " ;
+    ns1:population 101801 .
+
+<http://valuenet/ontop/city/id=639> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "EGY" ;
+    ns1:district "al-Daqahliya        " ;
+    ns1:id 639 ;
+    ns1:name "Talkha                             " ;
+    ns1:population 97700 .
+
+<http://valuenet/ontop/city/id=64> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARE" ;
+    ns1:district "Dubai               " ;
+    ns1:id 64 ;
+    ns1:name "Dubai                              " ;
+    ns1:population 669181 .
+
+<http://valuenet/ontop/city/id=646> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SLV" ;
+    ns1:district "Santa Ana           " ;
+    ns1:id 646 ;
+    ns1:name "Santa Ana                          " ;
+    ns1:population 139389 .
+
+<http://valuenet/ontop/city/id=650> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "SLV" ;
+    ns1:district "La Libertad         " ;
+    ns1:id 650 ;
+    ns1:name "Nueva San Salvador                 " ;
+    ns1:population 98400 .
+
+<http://valuenet/ontop/city/id=658> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Andalusia           " ;
+    ns1:id 658 ;
+    ns1:name "Málaga                             " ;
+    ns1:population 530553 .
+
+<http://valuenet/ontop/city/id=661> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Murcia              " ;
+    ns1:id 661 ;
+    ns1:name "Murcia                             " ;
+    ns1:population 353504 .
+
+<http://valuenet/ontop/city/id=664> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Andalusia           " ;
+    ns1:id 664 ;
+    ns1:name "Córdoba                            " ;
+    ns1:population 311708 .
+
+<http://valuenet/ontop/city/id=679> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Andalusia           " ;
+    ns1:id 679 ;
+    ns1:name "Jerez de la Frontera               " ;
+    ns1:population 182660 .
+
+<http://valuenet/ontop/city/id=682> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Murcia              " ;
+    ns1:id 682 ;
+    ns1:name "Cartagena                          " ;
+    ns1:population 177709 .
+
+<http://valuenet/ontop/city/id=684> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Madrid              " ;
+    ns1:id 684 ;
+    ns1:name "Fuenlabrada                        " ;
+    ns1:population 171173 .
+
+<http://valuenet/ontop/city/id=686> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Katalonia           " ;
+    ns1:id 686 ;
+    ns1:name "Terrassa                           " ;
+    ns1:population 168695 .
+
+<http://valuenet/ontop/city/id=687> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Madrid              " ;
+    ns1:id 687 ;
+    ns1:name "Alcalá de Henares                  " ;
+    ns1:population 164463 .
+
+<http://valuenet/ontop/city/id=69> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Distrito Federal    " ;
+    ns1:id 69 ;
+    ns1:name "Buenos Aires                       " ;
+    ns1:population 2982146 .
+
+<http://valuenet/ontop/city/id=696> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Valencia            " ;
+    ns1:id 696 ;
+    ns1:name "Castellón de la Plana [Castell     " ;
+    ns1:population 139712 .
+
+<http://valuenet/ontop/city/id=699> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "La Rioja            " ;
+    ns1:id 699 ;
+    ns1:name "Logroño                            " ;
+    ns1:population 127093 .
+
+<http://valuenet/ontop/city/id=700> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Katalonia           " ;
+    ns1:id 700 ;
+    ns1:name "Santa Coloma de Gramenet           " ;
+    ns1:population 120802 .
+
+<http://valuenet/ontop/city/id=702> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Katalonia           " ;
+    ns1:id 702 ;
+    ns1:name "Lleida (Lérida)                    " ;
+    ns1:population 112207 .
+
+<http://valuenet/ontop/city/id=703> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Andalusia           " ;
+    ns1:id 703 ;
+    ns1:name "Jaén                               " ;
+    ns1:population 109247 .
+
+<http://valuenet/ontop/city/id=709> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Andalusia           " ;
+    ns1:id 709 ;
+    ns1:name "Dos Hermanas                       " ;
+    ns1:population 94591 .
+
+<http://valuenet/ontop/city/id=710> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ESP" ;
+    ns1:district "Galicia             " ;
+    ns1:id 710 ;
+    ns1:name "Santiago de Compostela             " ;
+    ns1:population 93745 .
+
+<http://valuenet/ontop/city/id=72> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Santa Fé            " ;
+    ns1:id 72 ;
+    ns1:name "Rosario                            " ;
+    ns1:population 907718 .
+
+<http://valuenet/ontop/city/id=720> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "Gauteng             " ;
+    ns1:id 720 ;
+    ns1:name "Kempton Park                       " ;
+    ns1:population 442633 .
+
+<http://valuenet/ontop/city/id=724> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "Gauteng             " ;
+    ns1:id 724 ;
+    ns1:name "Benoni                             " ;
+    ns1:population 365467 .
+
+<http://valuenet/ontop/city/id=726> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "KwaZulu-Natal       " ;
+    ns1:id 726 ;
+    ns1:name "Umlazi                             " ;
+    ns1:population 339233 .
+
+<http://valuenet/ontop/city/id=739> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "KwaZulu-Natal       " ;
+    ns1:id 739 ;
+    ns1:name "Chatsworth                         " ;
+    ns1:population 189885 .
+
+<http://valuenet/ontop/city/id=74> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 74 ;
+    ns1:name "Quilmes                            " ;
+    ns1:population 559249 .
+
+<http://valuenet/ontop/city/id=747> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "Gauteng             " ;
+    ns1:id 747 ;
+    ns1:name "Springs                            " ;
+    ns1:population 162072 .
+
+<http://valuenet/ontop/city/id=75> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 75 ;
+    ns1:name "Almirante Brown                    " ;
+    ns1:population 538918 .
+
+<http://valuenet/ontop/city/id=750> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "Western Cape        " ;
+    ns1:id 750 ;
+    ns1:name "Paarl                              " ;
+    ns1:population 105768 .
+
+<http://valuenet/ontop/city/id=752> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ZAF" ;
+    ns1:district "North West          " ;
+    ns1:id 752 ;
+    ns1:name "Rustenburg                         " ;
+    ns1:population 97008 .
+
+<http://valuenet/ontop/city/id=759> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ETH" ;
+    ns1:district "Amhara              " ;
+    ns1:id 759 ;
+    ns1:name "Gonder                             " ;
+    ns1:population 112249 .
+
+<http://valuenet/ontop/city/id=761> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ETH" ;
+    ns1:district "Tigray              " ;
+    ns1:id 761 ;
+    ns1:name "Mekele                             " ;
+    ns1:population 96938 .
+
+<http://valuenet/ontop/city/id=762> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ETH" ;
+    ns1:district "Amhara              " ;
+    ns1:id 762 ;
+    ns1:name "Bahir Dar                          " ;
+    ns1:population 96140 .
+
+<http://valuenet/ontop/city/id=766> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "National Capital Reg" ;
+    ns1:id 766 ;
+    ns1:name "Manila                             " ;
+    ns1:population 1581082 .
+
+<http://valuenet/ontop/city/id=770> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Western Mindanao    " ;
+    ns1:id 770 ;
+    ns1:name "Zamboanga                          " ;
+    ns1:population 601794 .
+
+<http://valuenet/ontop/city/id=778> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "National Capital Reg" ;
+    ns1:id 778 ;
+    ns1:name "Makati                             " ;
+    ns1:population 444867 .
+
+<http://valuenet/ontop/city/id=781> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "National Capital Reg" ;
+    ns1:id 781 ;
+    ns1:name "Marikina                           " ;
+    ns1:population 391170 .
+
+<http://valuenet/ontop/city/id=782> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 782 ;
+    ns1:name "Dasmariñas                         " ;
+    ns1:population 379520 .
+
+<http://valuenet/ontop/city/id=791> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "National Capital Reg" ;
+    ns1:id 791 ;
+    ns1:name "Mandaluyong                        " ;
+    ns1:population 278474 .
+
+<http://valuenet/ontop/city/id=794> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Central Luzon       " ;
+    ns1:id 794 ;
+    ns1:name "Tarlac                             " ;
+    ns1:population 262481 .
+
+<http://valuenet/ontop/city/id=797> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 797 ;
+    ns1:name "Batangas                           " ;
+    ns1:population 247588 .
+
+<http://valuenet/ontop/city/id=799> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 799 ;
+    ns1:name "San Pedro                          " ;
+    ns1:population 231403 .
+
+<http://valuenet/ontop/city/id=8> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "NLD" ;
+    ns1:district "Utrecht             " ;
+    ns1:id 8 ;
+    ns1:name "Utrecht                            " ;
+    ns1:population 234323 .
+
+<http://valuenet/ontop/city/id=801> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Central Luzon       " ;
+    ns1:id 801 ;
+    ns1:name "Cabanatuan                         " ;
+    ns1:population 222859 .
+
+<http://valuenet/ontop/city/id=808> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 808 ;
+    ns1:name "Lucena                             " ;
+    ns1:population 196075 .
+
+<http://valuenet/ontop/city/id=811> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 811 ;
+    ns1:name "Binangonan                         " ;
+    ns1:population 187691 .
+
+<http://valuenet/ontop/city/id=812> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 812 ;
+    ns1:name "Santa Rosa                         " ;
+    ns1:population 185633 .
+
+<http://valuenet/ontop/city/id=821> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 821 ;
+    ns1:name "Silang                             " ;
+    ns1:population 156137 .
+
+<http://valuenet/ontop/city/id=822> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Eastern Visayas     " ;
+    ns1:id 822 ;
+    ns1:name "Ormoc                              " ;
+    ns1:population 154297 .
+
+<http://valuenet/ontop/city/id=83> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 83 ;
+    ns1:name "Moreno                             " ;
+    ns1:population 356993 .
+
+<http://valuenet/ontop/city/id=836> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Mindanao   " ;
+    ns1:id 836 ;
+    ns1:name "Koronadal                          " ;
+    ns1:population 133786 .
+
+<http://valuenet/ontop/city/id=839> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Western Visayas     " ;
+    ns1:id 839 ;
+    ns1:name "Sagay                              " ;
+    ns1:population 129765 .
+
+<http://valuenet/ontop/city/id=841> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Central Luzon       " ;
+    ns1:id 841 ;
+    ns1:name "Lubao                              " ;
+    ns1:population 125699 .
+
+<http://valuenet/ontop/city/id=860> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Mindanao   " ;
+    ns1:id 860 ;
+    ns1:name "Polomolok                          " ;
+    ns1:population 110709 .
+
+<http://valuenet/ontop/city/id=887> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Central Luzon       " ;
+    ns1:id 887 ;
+    ns1:name "Talavera                           " ;
+    ns1:population 97329 .
+
+<http://valuenet/ontop/city/id=890> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "PHL" ;
+    ns1:district "Southern Tagalog    " ;
+    ns1:id 890 ;
+    ns1:name "Nasugbu                            " ;
+    ns1:population 96113 .
+
+<http://valuenet/ontop/city/id=906> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GEO" ;
+    ns1:district "Imereti             " ;
+    ns1:id 906 ;
+    ns1:name "Kutaisi                            " ;
+    ns1:population 240900 .
+
+<http://valuenet/ontop/city/id=923> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GTM" ;
+    ns1:district "Guatemala           " ;
+    ns1:id 923 ;
+    ns1:name "Mixco                              " ;
+    ns1:population 209791 .
+
+<http://valuenet/ontop/city/id=928> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "GUY" ;
+    ns1:district "Georgetown          " ;
+    ns1:id 928 ;
+    ns1:name "Georgetown                         " ;
+    ns1:population 254000 .
+
+<http://valuenet/ontop/city/id=931> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "HTI" ;
+    ns1:district "Ouest               " ;
+    ns1:id 931 ;
+    ns1:name "Delmas                             " ;
+    ns1:population 240429 .
+
+<http://valuenet/ontop/city/id=941> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 941 ;
+    ns1:name "Bandung                            " ;
+    ns1:population 2429000 .
+
+<http://valuenet/ontop/city/id=943> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Sumatera Selatan    " ;
+    ns1:id 943 ;
+    ns1:name "Palembang                          " ;
+    ns1:population 1222764 .
+
+<http://valuenet/ontop/city/id=947> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "East Java           " ;
+    ns1:id 947 ;
+    ns1:name "Malang                             " ;
+    ns1:population 716862 .
+
+<http://valuenet/ontop/city/id=948> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Lampung             " ;
+    ns1:id 948 ;
+    ns1:name "Bandar Lampung                     " ;
+    ns1:population 680332 .
+
+<http://valuenet/ontop/city/id=952> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Kalimantan Selatan  " ;
+    ns1:id 952 ;
+    ns1:name "Banjarmasin                        " ;
+    ns1:population 482931 .
+
+<http://valuenet/ontop/city/id=955> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Yogyakarta          " ;
+    ns1:id 955 ;
+    ns1:name "Yogyakarta                         " ;
+    ns1:population 418944 .
+
+<http://valuenet/ontop/city/id=960> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 960 ;
+    ns1:name "Cimahi                             " ;
+    ns1:population 344600 .
+
+<http://valuenet/ontop/city/id=965> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Central Java        " ;
+    ns1:id 965 ;
+    ns1:name "Tegal                              " ;
+    ns1:population 289744 .
+
+<http://valuenet/ontop/city/id=966> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 966 ;
+    ns1:name "Bogor                              " ;
+    ns1:population 285114 .
+
+<http://valuenet/ontop/city/id=969> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 969 ;
+    ns1:name "Cirebon                            " ;
+    ns1:population 254406 .
+
+<http://valuenet/ontop/city/id=97> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "ARG" ;
+    ns1:district "Buenos Aires        " ;
+    ns1:id 97 ;
+    ns1:name "Esteban Echeverría                 " ;
+    ns1:population 235760 .
+
+<http://valuenet/ontop/city/id=973> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Central Java        " ;
+    ns1:id 973 ;
+    ns1:name "Cilacap                            " ;
+    ns1:population 206900 .
+
+<http://valuenet/ontop/city/id=975> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Sumatera Utara      " ;
+    ns1:id 975 ;
+    ns1:name "Pematang Siantar                   " ;
+    ns1:population 203056 .
+
+<http://valuenet/ontop/city/id=976> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Central Java        " ;
+    ns1:id 976 ;
+    ns1:name "Purwokerto                         " ;
+    ns1:population 202500 .
+
+<http://valuenet/ontop/city/id=978> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 978 ;
+    ns1:name "Tasikmalaya                        " ;
+    ns1:population 179800 .
+
+<http://valuenet/ontop/city/id=979> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "East Java           " ;
+    ns1:id 979 ;
+    ns1:name "Madiun                             " ;
+    ns1:population 171532 .
+
+<http://valuenet/ontop/city/id=984> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "East Java           " ;
+    ns1:id 984 ;
+    ns1:name "Pasuruan                           " ;
+    ns1:population 134019 .
+
+<http://valuenet/ontop/city/id=991> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Sumatera Selatan    " ;
+    ns1:id 991 ;
+    ns1:name "Pangkal Pinang                     " ;
+    ns1:population 124000 .
+
+<http://valuenet/ontop/city/id=995> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "East Java           " ;
+    ns1:id 995 ;
+    ns1:name "Probolinggo                        " ;
+    ns1:population 120770 .
+
+<http://valuenet/ontop/city/id=996> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "West Java           " ;
+    ns1:id 996 ;
+    ns1:name "Cilegon                            " ;
+    ns1:population 117000 .
+
+<http://valuenet/ontop/city/id=999> a <http://valuenet/ontop/city> ;
+    ns1:countrycode "IDN" ;
+    ns1:district "Aceh                " ;
+    ns1:id 999 ;
+    ns1:name "Lhokseumawe                        " ;
+    ns1:population 109600 .
+

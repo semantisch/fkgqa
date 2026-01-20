@@ -1,0 +1,48 @@
+{
+  "kg": "tvshow",
+  "query_id": 330,
+  "question_version": 2,
+  "question": "How many cartoons did each director create?",
+  "query": "select (count( *) as ?aggregation_all) ?t1_directed_by where { ?t1 a :cartoon . ?t1 :cartoon\\#directed_by ?t1_directed_by .        } group by ?t1_directed_by",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t1_directed_by"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Ben Jones"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Brandon Vietti"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_directed_by": {
+          "type": "literal",
+          "value": "Michael Chang"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kg": "voter_1",
+  "query_id": 373,
+  "question_version": 1,
+  "question": "List the area codes in which voters voted both for the contestant 'Tabatha Gehling' and the contestant 'Kelly Clauss'.",
+  "query": "SELECT DISTINCT ?T1_area_code WHERE { ?T1 a :area_code_state . ?T13 a :votes . ?T13 :votes\\#ref-state ?T1 .  ?T1 :area_code_state\\#area_code ?T1_area_code . ?T2 :contestants\\#contestant_name ?T2_contestant_name . ?T2 a :contestants . ?T13 :votes\\#ref-contestant_number ?T2 .  ?T1 :area_code_state\\#area_code ?T1_area_code . ?T2 :contestants\\#contestant_name ?T2_contestant_name . FILTER(?T2_contestant_name = 'Tabatha Gehling') . FILTER (?T1_area_code in (?T3_area_code)) .   ?T3 a :area_code_state . ?T15 a :votes . ?T15 :votes\\#ref-state ?T3 .  ?T3 :area_code_state\\#area_code ?T3_area_code . ?T4 :contestants\\#contestant_name ?T4_contestant_name . ?T4 a :contestants . ?T15 :votes\\#ref-contestant_number ?T4 .  ?T3 :area_code_state\\#area_code ?T3_area_code . ?T4 :contestants\\#contestant_name ?T4_contestant_name .  FILTER(?T4_contestant_name = 'Kelly Clauss') .             }",
+  "results": {
+    "vars": [
+      "T1_area_code"
+    ],
+    "rows": []
+  }
+}

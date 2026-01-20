@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 273,
+  "question_version": 1,
+  "question": "What is the zip code of the address in the city Port Chelsea?",
+  "query": "select ?t1_zip_postcode where { ?t1 a :addresses . ?t1 :addresses\\#zip_postcode ?t1_zip_postcode . ?t1 :addresses\\#city ?t1_city . FILTER(?t1_city = 'Port Chelsea') .        }",
+  "results": {
+    "vars": [
+      "t1_zip_postcode"
+    ],
+    "rows": [
+      {
+        "t1_zip_postcode": {
+          "type": "literal",
+          "value": "148"
+        }
+      }
+    ]
+  }
+}

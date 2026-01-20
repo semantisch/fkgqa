@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 409,
+  "question_version": 1,
+  "question": "What is the total number of unique official languages spoken in the countries that are founded before 1930?",
+  "query": "select distinct (count(distinct ?t1_language) as ?aggregation_t1_language_83 ) where { ?t1 a :countrylanguage . ?t2 a :country . ?t1 :countrylanguage\\#ref-countrycode ?t2 .  ?t1 :countrylanguage\\#language ?t1_language . ?t2 :country\\#indepyear ?t2_indepyear . ?t1 :countrylanguage\\#isofficial ?t1_isofficial . FILTER(?t2_indepyear < 1930 && ?t1_isofficial = 'T') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

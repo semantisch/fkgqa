@@ -1,0 +1,70 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 501,
+  "question_version": 2,
+  "question": "Which dogs are of the rarest breed? Show their names and treatment dates.",
+  "query": "select ?t1_name ?t2_date_of_treatment where { ?t1 a :dogs . ?t2 a :treatments . ?t2 :treatments\\#ref-dog_id ?t1 .  ?t1 :dogs\\#name ?t1_name . ?t2 :treatments\\#date_of_treatment ?t2_date_of_treatment . ?t1 :dogs\\#breed_code ?t1_breed_code . FILTER(?t1_breed_code = ?t23_breed_code) .       {select ?t23_breed_code (count( *) as ?aggregation_all) where { ?t23 a :dogs . ?t23 :dogs\\#breed_code ?t23_breed_code .        } group by ?t23_breed_code  order by asc (?aggregation_all) limit 1 } }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t2_date_of_treatment"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kacey"
+        },
+        "t2_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-15T19:10:02",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Houston"
+        },
+        "t2_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-15T20:25:34",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lyric"
+        },
+        "t2_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-19T04:39:54",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lyric"
+        },
+        "t2_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-08T05:26:23",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lyric"
+        },
+        "t2_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-14T19:10:40",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

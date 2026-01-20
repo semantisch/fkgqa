@@ -1,0 +1,26 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 494,
+  "question_version": 1,
+  "question": "Which owner has paid the largest amount of money in total for their dogs? Show the owner id and zip code.",
+  "query": "select ?t1_owner_id ?t1_zip_code where { ?t1 a :owners . ?t3 a :dogs . ?t3 :dogs\\#ref-owner_id ?t1 .  ?t1 :owners\\#owner_id ?t1_owner_id . ?t1 :owners\\#zip_code ?t1_zip_code . ?t2 :treatments\\#cost_of_treatment ?t2_cost_of_treatment . ?t1 :owners\\#owner_id ?t1_owner_id . ?t2 a :treatments . ?t2 :treatments\\#ref-dog_id ?t3 .  ?t1 :owners\\#owner_id ?t1_owner_id . ?t1 :owners\\#zip_code ?t1_zip_code . ?t2 :treatments\\#cost_of_treatment ?t2_cost_of_treatment . ?t1 :owners\\#owner_id ?t1_owner_id .        } group by ?t1_owner_id ?t1_zip_code  order by desc (sum( ?t2_cost_of_treatment)) limit 1",
+  "results": {
+    "vars": [
+      "t1_owner_id",
+      "t1_zip_code"
+    ],
+    "rows": [
+      {
+        "t1_owner_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_zip_code": {
+          "type": "literal",
+          "value": "02647"
+        }
+      }
+    ]
+  }
+}

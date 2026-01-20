@@ -1,0 +1,27 @@
+{
+  "kg": "battle_death",
+  "query_id": 257,
+  "question_version": 1,
+  "question": "What is maximum and minimum death toll caused each time?",
+  "query": "select (max( ?t1_killed) as ?aggregation_t1_killed_150 ) (min( ?t1_killed) as ?aggregation_t1_killed_146 ) where { ?t1 a :death . ?t1 :death\\#killed ?t1_killed . ?t1 :death\\#killed ?t1_killed .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_killed_150",
+      "aggregation_t1_killed_146"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_killed_150": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_t1_killed_146": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

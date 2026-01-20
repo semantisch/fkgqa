@@ -1,0 +1,189 @@
+@prefix ns1: <http://valuenet/ontop/owners#> .
+@prefix ns2: <http://valuenet/ontop/charges#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/charges/charge_id=3> a <http://valuenet/ontop/charges> ;
+    ns2:charge_amount 640.0000 ;
+    ns2:charge_id 3 ;
+    ns2:charge_type "Health Check" .
+
+<http://valuenet/ontop/owners/owner_id=1> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "478.978.0729" ;
+    ns1:city "Lake Tia" ;
+    ns1:email_address "lynn81@example.org" ;
+    ns1:first_name "Nora" ;
+    ns1:home_phone "1-682-845-0116x63235" ;
+    ns1:last_name "Haley" ;
+    ns1:owner_id 1 ;
+    ns1:state "Wisconsin" ;
+    ns1:street "0647 Hintz Village Apt. 024" ;
+    ns1:zip_code "93165" .
+
+<http://valuenet/ontop/owners/owner_id=10> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "559.874.3011x989" ;
+    ns1:city "New Margaretteborough" ;
+    ns1:email_address "ymaggio@example.com" ;
+    ns1:first_name "Lorenz" ;
+    ns1:home_phone "085.557.0379x84348" ;
+    ns1:last_name "Nicolas" ;
+    ns1:owner_id 10 ;
+    ns1:state "SouthDakota" ;
+    ns1:street "59509 Mellie Mountain" ;
+    ns1:zip_code "78297" .
+
+<http://valuenet/ontop/owners/owner_id=11> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "762.589.6117x1328" ;
+    ns1:city "Port Zackery" ;
+    ns1:email_address "pearlie18@example.com" ;
+    ns1:first_name "Gay" ;
+    ns1:home_phone "130-796-4589x05454" ;
+    ns1:last_name "Feil" ;
+    ns1:owner_id 11 ;
+    ns1:state "Indiana" ;
+    ns1:street "60352 Kayleigh Crossing Suite 700" ;
+    ns1:zip_code "35747" .
+
+<http://valuenet/ontop/owners/owner_id=12> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "1-739-421-2225x38148" ;
+    ns1:city "East Maribelbury" ;
+    ns1:email_address "christy49@example.org" ;
+    ns1:first_name "Orlando" ;
+    ns1:home_phone "363.948.1090" ;
+    ns1:last_name "Price" ;
+    ns1:owner_id 12 ;
+    ns1:state "Mississippi" ;
+    ns1:street "89011 Kertzmann Spring Suite 642" ;
+    ns1:zip_code "11990" .
+
+<http://valuenet/ontop/owners/owner_id=13> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "633.455.3045x85484" ;
+    ns1:city "Beerton" ;
+    ns1:email_address "wpfeffer@example.net" ;
+    ns1:first_name "Cindy" ;
+    ns1:home_phone "(094)747-5094x8134" ;
+    ns1:last_name "Schmitt" ;
+    ns1:owner_id 13 ;
+    ns1:state "NorthDakota" ;
+    ns1:street "6950 Katherine Forges Apt. 630" ;
+    ns1:zip_code "36871" .
+
+<http://valuenet/ontop/owners/owner_id=14> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "(257)399-3116" ;
+    ns1:city "West Leonard" ;
+    ns1:email_address "edythe62@example.org" ;
+    ns1:first_name "Rachelle" ;
+    ns1:home_phone "1-346-655-5842x768" ;
+    ns1:last_name "Funk" ;
+    ns1:owner_id 14 ;
+    ns1:state "Maryland" ;
+    ns1:street "15828 Spencer Extensions" ;
+    ns1:zip_code "22731" .
+
+<http://valuenet/ontop/owners/owner_id=15> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "341.667.8085" ;
+    ns1:city "South Daisyfurt" ;
+    ns1:email_address "ybergstrom@example.com" ;
+    ns1:first_name "Heather" ;
+    ns1:home_phone "893-862-5295x61709" ;
+    ns1:last_name "Hauck" ;
+    ns1:owner_id 15 ;
+    ns1:state "Pennsylvania" ;
+    ns1:street "1858 Jan Park" ;
+    ns1:zip_code "22693" .
+
+<http://valuenet/ontop/owners/owner_id=2> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "(722)768-5439x484" ;
+    ns1:city "Port Reannamouth" ;
+    ns1:email_address "ykris@example.com" ;
+    ns1:first_name "Melisa" ;
+    ns1:home_phone "(799)563-0260x454" ;
+    ns1:last_name "DuBuque" ;
+    ns1:owner_id 2 ;
+    ns1:state "Virginia" ;
+    ns1:street "1204 Mae Highway Apt. 107" ;
+    ns1:zip_code "45244" .
+
+<http://valuenet/ontop/owners/owner_id=3> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "481-483-9083x37986" ;
+    ns1:city "Barrettburgh" ;
+    ns1:email_address "hudson.favian@example.com" ;
+    ns1:first_name "Jaclyn" ;
+    ns1:home_phone "916.976.9480x13851" ;
+    ns1:last_name "Stoltenberg" ;
+    ns1:owner_id 3 ;
+    ns1:state "Vermont" ;
+    ns1:street "2635 Caitlyn Plains" ;
+    ns1:zip_code "02647" .
+
+<http://valuenet/ontop/owners/owner_id=4> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "739-136-7202" ;
+    ns1:city "Brakusfurt" ;
+    ns1:email_address "marks.gail@example.org" ;
+    ns1:first_name "Tre" ;
+    ns1:home_phone "1-332-849-1908" ;
+    ns1:last_name "Hamill" ;
+    ns1:owner_id 4 ;
+    ns1:state "Florida" ;
+    ns1:street "692 Jaskolski Forges" ;
+    ns1:zip_code "87304" .
+
+<http://valuenet/ontop/owners/owner_id=5> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "1-626-264-7659x1697" ;
+    ns1:city "Lake Valentin" ;
+    ns1:email_address "zboncak.madonna@example.net" ;
+    ns1:first_name "Johann" ;
+    ns1:home_phone "(544)034-1670" ;
+    ns1:last_name "Fisher" ;
+    ns1:owner_id 5 ;
+    ns1:state "NorthDakota" ;
+    ns1:street "68118 Daniel Row" ;
+    ns1:zip_code "61019" .
+
+<http://valuenet/ontop/owners/owner_id=6> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "+70(4)9217952551" ;
+    ns1:city "Lake Carleyborough" ;
+    ns1:email_address "margaretta.runte@example.net" ;
+    ns1:first_name "Kade" ;
+    ns1:home_phone "318-052-6573" ;
+    ns1:last_name "Rippin" ;
+    ns1:owner_id 6 ;
+    ns1:state "Arizona" ;
+    ns1:street "51934 Treutel Harbor" ;
+    ns1:zip_code "25609" .
+
+<http://valuenet/ontop/owners/owner_id=7> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "121.381.3316x6535" ;
+    ns1:city "Lake Jennyferfort" ;
+    ns1:email_address "angeline99@example.com" ;
+    ns1:first_name "Emelie" ;
+    ns1:home_phone "(058)997-7627" ;
+    ns1:last_name "Mertz" ;
+    ns1:owner_id 7 ;
+    ns1:state "NewYork" ;
+    ns1:street "2417 Keara Stravenue Apt. 146" ;
+    ns1:zip_code "00589" .
+
+<http://valuenet/ontop/owners/owner_id=8> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "(783)271-6744x4507" ;
+    ns1:city "South Afton" ;
+    ns1:email_address "kturner@example.net" ;
+    ns1:first_name "Rolando" ;
+    ns1:home_phone "01802479758" ;
+    ns1:last_name "Prohaska" ;
+    ns1:owner_id 8 ;
+    ns1:state "Arkansas" ;
+    ns1:street "57382 Yost Ridges" ;
+    ns1:zip_code "86010" .
+
+<http://valuenet/ontop/owners/owner_id=9> a <http://valuenet/ontop/owners> ;
+    ns1:cell_number "+00(2)4323592985" ;
+    ns1:city "East Hillardberg" ;
+    ns1:email_address "fschoen@example.net" ;
+    ns1:first_name "Adelle" ;
+    ns1:home_phone "066.264.7885" ;
+    ns1:last_name "Ondricka" ;
+    ns1:owner_id 9 ;
+    ns1:state "Washington" ;
+    ns1:street "9212 Rosenbaum Lights" ;
+    ns1:zip_code "92406" .
+

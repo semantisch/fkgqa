@@ -1,0 +1,1 @@
+Weekly broadcast performance metrics for a television series episode, including its airing date, channel context, audience size, ratings, and chart placement.

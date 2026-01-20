@@ -1,0 +1,25 @@
+{
+  "kg": "flight_2",
+  "query_id": 95,
+  "question_version": 2,
+  "question": "Give the airport code and airport name corresonding to the city Anthony.",
+  "query": "select ?t1_airportcode ?t1_airportname where { ?t1 a :airports . ?t1 :airports\\#airportcode ?t1_airportcode . ?t1 :airports\\#airportname ?t1_airportname . ?t1 :airports\\#city ?t1_city . FILTER(?t1_city = 'Anthony') .        }",
+  "results": {
+    "vars": [
+      "t1_airportcode",
+      "t1_airportname"
+    ],
+    "rows": [
+      {
+        "t1_airportcode": {
+          "type": "literal",
+          "value": "ANY"
+        },
+        "t1_airportname": {
+          "type": "literal",
+          "value": "Anthony"
+        }
+      }
+    ]
+  }
+}

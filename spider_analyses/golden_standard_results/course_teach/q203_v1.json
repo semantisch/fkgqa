@@ -1,0 +1,70 @@
+{
+  "kg": "course_teach",
+  "query_id": 203,
+  "question_version": 1,
+  "question": "Show names of teachers and the number of courses they teach.",
+  "query": "select ?t1_name (count( *) as ?aggregation_all) where { ?t1 a :teacher . ?t13 a :course_arrange . ?t13 :course_arrange\\#ref-teacher_id ?t1 .  ?t1 :teacher\\#name ?t1_name .        } group by ?t1_name",
+  "results": {
+    "vars": [
+      "t1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gustaaf Deloor"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Vicente Carretero"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kearsley Brown"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Anne Walker"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lucy Wong"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

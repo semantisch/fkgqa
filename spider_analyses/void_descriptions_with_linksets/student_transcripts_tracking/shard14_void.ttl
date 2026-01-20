@@ -1,0 +1,170 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:student_transcripts_tracking:shard14.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 23 ;
+    void:distinctSubjects 4 ;
+    void:entities 4 ;
+    void:exampleResource <http://valuenet/ontop/addresses/address_id=8> ;
+    void:properties 9 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/courses#course_description> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#state_province_county> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#line_2> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#city> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#country> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#zip_postcode> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/courses#course_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#address_id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#line_1> ;
+            void:triples 3 ] ;
+    void:triples 23 ;
+    void:vocabulary <http://valuenet/ontop/addresses#>,
+        <http://valuenet/ontop/courses#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard9.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard3.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_description> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard13.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard4.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard9.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard5.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard7.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard11.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard10.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard2.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/courses#course_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard5.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard10.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/addresses#address_id> ;
+    void:objectsTarget <urn:void:student_transcripts_tracking:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:student_transcripts_tracking:shard14.ttl> ;
+    void:triples 3 .
+

@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 507,
+  "question_version": 2,
+  "question": "Count the number of dogs that went through a treatment.",
+  "query": "select distinct (count(distinct ?t1_dog_id) as ?aggregation_t1_dog_id_182 ) where { ?t1 a :treatments . ?t1 :treatments\\#dog_id ?t1_dog_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_dog_id_182"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_dog_id_182": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

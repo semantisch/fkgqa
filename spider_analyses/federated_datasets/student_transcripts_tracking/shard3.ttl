@@ -1,0 +1,11 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=11> ns1:address_id 11 ;
+    ns1:city "South Palma" ;
+    ns1:country "Bermuda" ;
+    ns1:line_1 "9283 Schulist Falls Apt. 037" ;
+    ns1:line_2 "Suite 239" ;
+    ns1:state_province_county "WestVirginia" ;
+    ns1:zip_postcode "400" .
+

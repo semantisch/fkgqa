@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 415,
+  "question_version": 1,
+  "question": "What are the country codes of countries where people use languages other than English?",
+  "query": "select distinct ?t1_countrycode where { ?t1 a :countrylanguage . ?t1 :countrylanguage\\#countrycode ?t1_countrycode . ?t1 :countrylanguage\\#language ?t1_language . FILTER(?t1_language != 'English') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 59,
+  "question_version": 2,
+  "question": "What is the number of makers of care in France?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :car_makers . ?t2 a :countries . ?t1 :car_makers\\#ref-country ?t2 .  ?t2 :countries\\#countryname ?t2_countryname . FILTER(?t2_countryname = 'france') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

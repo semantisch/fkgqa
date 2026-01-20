@@ -1,0 +1,20 @@
+{
+  "kg": "flight_2",
+  "query_id": 102,
+  "question_version": 1,
+  "question": "What is the airport name for airport 'AKO'?",
+  "query": "select ?t1_airportname where { ?t1 a :airports . ?t1 :airports\\#airportname ?t1_airportname . ?t1 :airports\\#airportcode ?t1_airportcode . FILTER(?t1_airportcode = 'AKO') .        }",
+  "results": {
+    "vars": [
+      "t1_airportname"
+    ],
+    "rows": [
+      {
+        "t1_airportname": {
+          "type": "literal",
+          "value": "Colorado Plains Regional Airport"
+        }
+      }
+    ]
+  }
+}

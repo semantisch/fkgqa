@@ -1,0 +1,41 @@
+@prefix ns1: <http://valuenet/ontop/templates#> .
+@prefix ns2: <http://valuenet/ontop/paragraphs#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=9> ns2:document_id 3 ;
+    ns2:paragraph_id 9 ;
+    ns2:paragraph_text "Somalia" ;
+    ns2:ref-document_id <http://valuenet/ontop/documents/document_id=3> .
+
+<http://valuenet/ontop/templates/template_id=14> ns1:date_effective_from "1975-10-20T02:28:58"^^xsd:dateTime ;
+    ns1:date_effective_to "1979-11-04T08:58:39"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=AD> ;
+    ns1:template_details "" ;
+    ns1:template_id 14 ;
+    ns1:template_type_code "AD" ;
+    ns1:version_number 7 .
+
+<http://valuenet/ontop/templates/template_id=19> ns1:date_effective_from "1999-06-21T11:10:30"^^xsd:dateTime ;
+    ns1:date_effective_to "1974-09-14T06:34:39"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=AD> ;
+    ns1:template_details "" ;
+    ns1:template_id 19 ;
+    ns1:template_type_code "AD" ;
+    ns1:version_number 7 .
+
+<http://valuenet/ontop/templates/template_id=25> ns1:date_effective_from "1979-10-20T21:23:20"^^xsd:dateTime ;
+    ns1:date_effective_to "2006-02-06T23:52:04"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns1:template_details "" ;
+    ns1:template_id 25 ;
+    ns1:template_type_code "PP" ;
+    ns1:version_number 5 .
+
+<http://valuenet/ontop/templates/template_id=4> ns1:date_effective_from "2002-03-02T14:39:49"^^xsd:dateTime ;
+    ns1:date_effective_to "2001-04-18T09:29:52"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns1:template_details "" ;
+    ns1:template_id 4 ;
+    ns1:template_type_code "BK" ;
+    ns1:version_number 4 .
+

@@ -1,0 +1,21 @@
+{
+  "kg": "voter_1",
+  "query_id": 364,
+  "question_version": 1,
+  "question": "What is last date created of votes from the state 'CA'?",
+  "query": "SELECT (max( ?T1_created) as ?aggregation_T1_created_28 ) WHERE { ?T1 a :votes . ?T1 :votes\\#created ?T1_created . ?T1 :votes\\#state ?T1_state . FILTER(?T1_state = 'CA') .        }",
+  "results": {
+    "vars": [
+      "aggregation_T1_created_28"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_created_28": {
+          "type": "literal",
+          "value": "2018-03-09T19:03:39",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

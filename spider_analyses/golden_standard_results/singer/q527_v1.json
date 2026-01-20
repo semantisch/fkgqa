@@ -1,0 +1,56 @@
+{
+  "kg": "singer",
+  "query_id": 527,
+  "question_version": 1,
+  "question": "List the name of singers whose citizenship is not 'France'.",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#citizenship ?t1_citizenship . FILTER(?t1_citizenship != 'France') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Alice Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Iris Fontbona"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jacqueline Mars"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gina Rinehart"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Susanne Klatten"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Abigail Johnson"
+        }
+      }
+    ]
+  }
+}

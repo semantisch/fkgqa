@@ -1,0 +1,74 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 283,
+  "question_version": 1,
+  "question": "Who are enrolled in 2 degree programs in one semester? List the first name, middle name and last name and the id.",
+  "query": "select ?t1_first_name ?t1_middle_name ?t1_last_name ?t1_student_id where { ?t1 a :students . ?t2 a :student_enrolment . ?t2 :student_enrolment\\#ref-student_id ?t1 .  ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#middle_name ?t1_middle_name . ?t1 :students\\#last_name ?t1_last_name . ?t1 :students\\#student_id ?t1_student_id . ?t1 :students\\#student_id ?t1_student_id . ?t3 a :degree_programs . ?t2 :student_enrolment\\#ref-degree_program_id ?t3 .  ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#middle_name ?t1_middle_name . ?t1 :students\\#last_name ?t1_last_name . ?t1 :students\\#student_id ?t1_student_id . ?t1 :students\\#student_id ?t1_student_id .        } group by ?t1_first_name ?t1_middle_name ?t1_last_name ?t1_student_id   having(count( *)  = 2)",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t1_middle_name",
+      "t1_last_name",
+      "t1_student_id"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jarvis"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Aaliyah"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Carroll"
+        },
+        "t1_student_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Reva"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Golda"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Osinski"
+        },
+        "t1_student_id": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jordy"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Osborne"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Rempel"
+        },
+        "t1_student_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

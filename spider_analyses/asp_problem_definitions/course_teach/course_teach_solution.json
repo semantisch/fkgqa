@@ -1,0 +1,97 @@
+{
+  "optimization": "3",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r11",
+        "r12"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "sem:http://valuenet/ontop/course_arrange",
+        "sem:http://valuenet/ontop/teacher"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r9",
+        "r11"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://valuenet/ontop/course_arrange#ref-teacher_id",
+        "sem:http://valuenet/ontop/course_arrange"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r11"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://valuenet/ontop/teacher#name",
+        "sem:http://valuenet/ontop/course_arrange"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r11"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/course_arrange"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r9",
+        "r12"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://valuenet/ontop/course_arrange#ref-teacher_id",
+        "sem:http://valuenet/ontop/teacher"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r12"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://valuenet/ontop/teacher#name",
+        "sem:http://valuenet/ontop/teacher"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r12"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/teacher",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/teacher"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

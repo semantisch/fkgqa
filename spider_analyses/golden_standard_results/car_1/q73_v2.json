@@ -1,0 +1,26 @@
+{
+  "kg": "car_1",
+  "query_id": 73,
+  "question_version": 2,
+  "question": "What model has the most different versions?",
+  "query": "select ?t1_model (count( *) as ?aggregation_all) where { ?t1 a :car_names . ?t1 :car_names\\#model ?t1_model .        } group by ?t1_model  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_model",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "ford"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "53",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

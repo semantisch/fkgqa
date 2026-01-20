@@ -1,0 +1,80 @@
+{
+  "kg": "tvshow",
+  "query_id": 339,
+  "question_version": 1,
+  "question": "find the package option of the tv channel that do not have any cartoon directed by Ben Jones.",
+  "query": "select ?t1_package_option where { ?t1 a :tv_channel . ?t1 :tv_channel\\#package_option ?t1_package_option . ?t1 :tv_channel\\#id ?t1_id .     Filter not exists {{select ?t22_channel where { ?t22 a :cartoon . ?t22 :cartoon\\#channel ?t22_channel . ?t22 :cartoon\\#directed_by ?t22_directed_by . FILTER(?t22_directed_by = 'Ben Jones') .        }    } FILTER (?t1_id in (?t22_channel))}  }",
+  "results": {
+    "vars": [
+      "t1_package_option"
+    ],
+    "rows": [
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "no ( FTV )"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia + Sky HD"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "no ( FTV )"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      },
+      {
+        "t1_package_option": {
+          "type": "literal",
+          "value": "Sky Famiglia"
+        }
+      }
+    ]
+  }
+}

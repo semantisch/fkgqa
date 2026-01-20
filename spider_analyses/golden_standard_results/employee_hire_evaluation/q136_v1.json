@@ -1,0 +1,142 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 136,
+  "question_version": 1,
+  "question": "Return the name, location and district of all shops in descending order of number of products.",
+  "query": "select ?t1_name ?t1_location ?t1_district where { ?t1 a :shop . ?t1 :shop\\#name ?t1_name . ?t1 :shop\\#location ?t1_location . ?t1 :shop\\#district ?t1_district . ?t1 :shop\\#number_products ?t1_number_products .        }  order by desc (?t1_number_products)",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_location",
+      "t1_district"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Lahti"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Lahti"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Lahden Stadion"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "HJK"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Helsinki"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Finnair Stadium"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Inter"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Turku"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Veritas Stadion"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Honka"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Espoo"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Tapiolan Urheilupuisto"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FF Jaro"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Jakobstad"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Jakobstads Centralplan"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC KooTeePee"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Kotka"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Arto Tolsa Areena"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Haka"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Valkeakoski"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Tehtaan kentt\u00e4"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "KuPS"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Kuopio"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Magnum Areena"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "IFK Mariehamn"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Mariehamn"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Wikl\u00f6f Holding Arena"
+        }
+      }
+    ]
+  }
+}

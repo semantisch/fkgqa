@@ -1,0 +1,70 @@
+{
+  "kg": "singer",
+  "query_id": 530,
+  "question_version": 1,
+  "question": "Show different citizenship of singers and the number of singers of each citizenship.",
+  "query": "select ?t1_citizenship (count( *) as ?aggregation_all) where { ?t1 a :singer . ?t1 :singer\\#citizenship ?t1_citizenship .        } group by ?t1_citizenship",
+  "results": {
+    "vars": [
+      "t1_citizenship",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "France"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Chile"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Australia"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Germany"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

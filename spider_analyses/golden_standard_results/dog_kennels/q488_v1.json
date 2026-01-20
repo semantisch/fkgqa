@@ -1,0 +1,121 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 488,
+  "question_version": 1,
+  "question": "Which professional did not operate any treatment on dogs? List the professional's id, role and email.",
+  "query": "SELECT distinct?col1?col2?col3 WHERE { { select (?t1_professional_id as ?col1) (?t1_role_code as ?col2) (?t1_email_address as ?col3) where { ?t1 a :professionals . ?t1 :professionals\\#professional_id ?t1_professional_id . ?t1 :professionals\\#role_code ?t1_role_code . ?t1 :professionals\\#email_address ?t1_email_address .   }}  MINUS {select (?t2_professional_id as ?col1) (?t2_role_code as ?col2) (?t2_email_address as ?col3) where { ?t2 a :professionals . ?t3 a :treatments . ?t3 :treatments\\#ref-professional_id ?t2 .  ?t2 :professionals\\#professional_id ?t2_professional_id . ?t2 :professionals\\#role_code ?t2_role_code . ?t2 :professionals\\#email_address ?t2_email_address . ?t2 :professionals\\#professional_id ?t2_professional_id .        }     } }",
+  "results": {
+    "vars": [
+      "col1",
+      "col2",
+      "col3"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "deanna.schuster@example.com"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "lucile.shanahan@example.org"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "uboehm@example.org"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "west.eula@example.net"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "jeichmann@example.com"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Veterenarian"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "marquardt.furman@example.org"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Veterenarian"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "delphine29@example.com"
+        }
+      }
+    ]
+  }
+}

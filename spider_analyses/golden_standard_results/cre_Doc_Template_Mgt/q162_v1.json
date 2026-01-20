@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 162,
+  "question_version": 1,
+  "question": "How many templates have template type code CV?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :templates . ?t1 :templates\\#template_type_code ?t1_template_type_code . FILTER(?t1_template_type_code = 'CV') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

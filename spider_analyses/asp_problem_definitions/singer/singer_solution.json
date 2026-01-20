@@ -1,0 +1,97 @@
+{
+  "optimization": "3",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r10"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/song"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r10"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/singer#name",
+        "sem:http://valuenet/ontop/song"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r7",
+        "r10"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/song#ref-singer_id",
+        "sem:http://valuenet/ontop/song"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r9"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/singer#name",
+        "sem:http://valuenet/ontop/singer"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r9"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/singer"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r7",
+        "r9"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/song#ref-singer_id",
+        "sem:http://valuenet/ontop/singer"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r9",
+        "r10"
+      ],
+      "optimization": "3",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "sem:http://valuenet/ontop/singer",
+        "sem:http://valuenet/ontop/song"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

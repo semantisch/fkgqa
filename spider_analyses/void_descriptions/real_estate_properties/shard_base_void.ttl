@@ -1,0 +1,121 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:real_estate_properties:shard_base.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/ref_feature_types> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 2 ;
+            void:properties 3 ;
+            void:propertyPartition [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/ref_feature_types#feature_type_code> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 2 ;
+                    void:property rdf:type ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/ref_feature_types#feature_type_name> ;
+                    void:triples 2 ] ;
+            void:triples 6 ],
+        [ void:class <http://valuenet/ontop/ref_property_types> ;
+            void:distinctObjects 11 ;
+            void:distinctSubjects 5 ;
+            void:properties 3 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 5 ;
+                    void:property rdf:type ;
+                    void:triples 5 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 5 ;
+                    void:property <http://valuenet/ontop/ref_property_types#property_type_description> ;
+                    void:triples 5 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 5 ;
+                    void:property <http://valuenet/ontop/ref_property_types#property_type_code> ;
+                    void:triples 5 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/other_property_features> ;
+            void:distinctObjects 41 ;
+            void:distinctSubjects 15 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 14 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/other_property_features#property_feature_description> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/other_property_features#feature_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/other_property_features#ref-feature_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 11 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/other_property_features#ref-property_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 11 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/other_property_features#property_id> ;
+                    void:triples 15 ] ;
+            void:triples 90 ] ;
+    void:classes 3 ;
+    void:distinctObjects 57 ;
+    void:distinctSubjects 22 ;
+    void:entities 22 ;
+    void:exampleResource <http://valuenet/ontop/ref_property_types/property_type_code=Other> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/other_property_features#ref-feature_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 22 ;
+            void:property rdf:type ;
+            void:triples 22 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/other_property_features#property_feature_description> ;
+            void:triples 15 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/other_property_features#ref-property_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 5 ;
+            void:property <http://valuenet/ontop/ref_property_types#property_type_code> ;
+            void:triples 5 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/ref_feature_types#feature_type_name> ;
+            void:triples 2 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 5 ;
+            void:property <http://valuenet/ontop/ref_property_types#property_type_description> ;
+            void:triples 5 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/other_property_features#feature_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/other_property_features#property_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/ref_feature_types#feature_type_code> ;
+            void:triples 2 ] ;
+    void:triples 111 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/other_property_features#>,
+        <http://valuenet/ontop/ref_feature_types#>,
+        <http://valuenet/ontop/ref_property_types#>,
+        rdf: .
+

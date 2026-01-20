@@ -1,0 +1,84 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 189,
+  "question_version": 1,
+  "question": "What is the document id with 1 to 2 paragraphs?",
+  "query": "select ?t1_document_id where { ?t1 a :paragraphs . ?t1 :paragraphs\\#document_id ?t1_document_id .        } group by ?t1_document_id   having(count( *)  >= 1)",
+  "results": {
+    "vars": [
+      "t1_document_id"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "50123",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "651512",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "33930",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "385906526",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "80",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3830",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "3540024",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

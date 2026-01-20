@@ -1,0 +1,26 @@
+{
+  "kg": "poker_player",
+  "query_id": 358,
+  "question_version": 2,
+  "question": "What are the names of people who do not play poker?",
+  "query": "select ?t1_name where { ?t1 a :people . ?t1 :people\\#name ?t1_name . ?t1 :people\\#people_id ?t1_people_id .     Filter not exists {{select ?t22_people_id where { ?t22 a :poker_player . ?t22 :poker_player\\#people_id ?t22_people_id .        }    } FILTER (?t1_people_id in (?t22_people_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Roman Bragin"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Sergey Grankin"
+        }
+      }
+    ]
+  }
+}

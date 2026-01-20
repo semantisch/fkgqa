@@ -1,0 +1,70 @@
+{
+  "kg": "network_1",
+  "query_id": 473,
+  "question_version": 2,
+  "question": "What are the ids of students who both have friends and are liked?",
+  "query": "select distinct ?t1_student_id where { ?t1 a :friend . ?t1 :friend\\#student_id ?t1_student_id . FILTER (?t1_student_id in (?t2_liked_id)) .   ?t2 a :likes . ?t2 :likes\\#liked_id ?t2_liked_id .              }",
+  "results": {
+    "vars": [
+      "t1_student_id"
+    ],
+    "rows": [
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1689",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1709",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1468",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1101",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1247",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1501",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1934",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_student_id": {
+          "type": "literal",
+          "value": "1304",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

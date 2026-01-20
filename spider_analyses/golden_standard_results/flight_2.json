@@ -1,0 +1,18 @@
+{
+  "kg": "flight_2",
+  "ttl": "dev_set_clean/materialized_triples/flight_2.ttl",
+  "triples": 10260,
+  "distinct_subjects": 1312,
+  "distinct_objects": 1212,
+  "classes": 3,
+  "properties": 17,
+  "class_partitions": 3,
+  "property_partitions": 17,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/airlines#",
+    "http://valuenet/ontop/airports#",
+    "http://valuenet/ontop/flights#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

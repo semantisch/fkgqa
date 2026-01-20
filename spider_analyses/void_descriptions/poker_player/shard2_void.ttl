@@ -1,0 +1,85 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:poker_player:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/poker_player> ;
+            void:distinctObjects 14 ;
+            void:distinctSubjects 2 ;
+            void:properties 8 ;
+            void:propertyPartition [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#money_rank> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#final_table_made> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 2 ;
+                    void:property rdf:type ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#earnings> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#people_id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#best_finish> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#poker_player_id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/poker_player#ref-people_id> ;
+                    void:triples 2 ] ;
+            void:triples 16 ] ;
+    void:classes 1 ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 5 ;
+    void:entities 5 ;
+    void:exampleResource <http://valuenet/ontop/poker_player/poker_player_id=1> ;
+    void:properties 8 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#earnings> ;
+            void:triples 2 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property rdf:type ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#people_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#final_table_made> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#best_finish> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#money_rank> ;
+            void:triples 2 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 5 ;
+            void:property <http://valuenet/ontop/poker_player#ref-people_id> ;
+            void:triples 5 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/poker_player#poker_player_id> ;
+            void:triples 2 ] ;
+    void:triples 19 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/poker_player#>,
+        rdf: .
+

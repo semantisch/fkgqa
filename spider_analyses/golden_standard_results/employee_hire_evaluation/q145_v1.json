@@ -1,0 +1,56 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 145,
+  "question_version": 1,
+  "question": "Give me all the information about hiring.",
+  "query": "SELECT * WHERE { ?T1 a :hiring .        }",
+  "results": {
+    "vars": [
+      "T1"
+    ],
+    "rows": [
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=1"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=2"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=3"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=4"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=5"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=6"
+        }
+      },
+      {
+        "T1": {
+          "type": "uri",
+          "value": "http://valuenet/ontop/hiring/employee_id=7"
+        }
+      }
+    ]
+  }
+}

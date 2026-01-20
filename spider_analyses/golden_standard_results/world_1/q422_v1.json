@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 422,
+  "question_version": 1,
+  "question": "Find the number of cities in each district whose population is greater than the average population of cities?",
+  "query": "select (count( *) as ?aggregation_all) ?t1_district where { ?t1 a :city . ?t1 :city\\#district ?t1_district . ?t1 :city\\#population ?t1_population . FILTER(?t1_population > ?aggregation_t22_population_64) .       {select (avg( ?t22_population) as ?aggregation_t22_population_64 ) where { ?t22 a :city . ?t22 :city\\#population ?t22_population .        }    } } group by ?t1_district",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

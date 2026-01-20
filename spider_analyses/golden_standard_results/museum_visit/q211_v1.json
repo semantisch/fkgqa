@@ -1,0 +1,21 @@
+{
+  "kg": "museum_visit",
+  "query_id": 211,
+  "question_version": 1,
+  "question": "Find the average number of staff working for the museums that were open before 2009.",
+  "query": "select (avg( ?t1_num_of_staff) as ?aggregation_t1_num_of_staff_169 ) where { ?t1 a :museum . ?t1 :museum\\#num_of_staff ?t1_num_of_staff . ?t1 :museum\\#open_year ?t1_open_year . FILTER(?t1_open_year < 2009) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_num_of_staff_169"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_num_of_staff_169": {
+          "type": "literal",
+          "value": "31.33333333333333333333333333",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

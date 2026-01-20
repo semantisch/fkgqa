@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 378,
+  "question_version": 2,
+  "question": "What is the continent name which Anguilla belongs to?",
+  "query": "select ?t1_continent where { ?t1 a :country . ?t1 :country\\#continent ?t1_continent . ?t1 :country\\#name ?t1_name . FILTER(?t1_name = 'Anguilla') .        }",
+  "results": {
+    "vars": [
+      "t1_continent"
+    ],
+    "rows": []
+  }
+}

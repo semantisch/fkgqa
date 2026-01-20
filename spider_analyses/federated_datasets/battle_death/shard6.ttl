@@ -1,0 +1,67 @@
+@prefix ns1: <http://valuenet/ontop/battle#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/battle/id=1> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Kaloyan" ;
+    ns1:date "14 April 1205" ;
+    ns1:id 1 ;
+    ns1:latin_commander "Baldwin I" ;
+    ns1:name "Battle of Adrianople" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=2> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Kaloyan" ;
+    ns1:date "June 1205" ;
+    ns1:id 2 ;
+    ns1:latin_commander "Unknown" ;
+    ns1:name "Battle of Serres" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=3> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Kaloyan" ;
+    ns1:date "31 January 1206" ;
+    ns1:id 3 ;
+    ns1:latin_commander "Thierry de Termond" ;
+    ns1:name "Battle of Rusion" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=4> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Kaloyan" ;
+    ns1:date "February 1206" ;
+    ns1:id 4 ;
+    ns1:latin_commander "Unknown" ;
+    ns1:name "Battle of Rodosto" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=5> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Unknown" ;
+    ns1:date "4 September 1207" ;
+    ns1:id 5 ;
+    ns1:latin_commander "Boniface of Montferrat" ;
+    ns1:name "Battle of Messinopolis" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=6> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Boril" ;
+    ns1:date "June 1205" ;
+    ns1:id 6 ;
+    ns1:latin_commander "Henry I" ;
+    ns1:name "Battle of Boruy" ;
+    ns1:result "Bulgarian victory" .
+
+<http://valuenet/ontop/battle/id=7> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Boril" ;
+    ns1:date "31 June 1208" ;
+    ns1:id 7 ;
+    ns1:latin_commander "Henry I" ;
+    ns1:name "Battle of Philippopolis" ;
+    ns1:result "Latin victory" .
+
+<http://valuenet/ontop/battle/id=8> a <http://valuenet/ontop/battle> ;
+    ns1:bulgarian_commander "Ivan Asen II" ;
+    ns1:date "1235" ;
+    ns1:id 8 ;
+    ns1:latin_commander "John of Brienne" ;
+    ns1:name "Siege of Constantinople" ;
+    ns1:result "Two Year Truce" .
+

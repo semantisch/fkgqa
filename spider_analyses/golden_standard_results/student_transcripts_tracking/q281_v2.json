@@ -1,0 +1,32 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 281,
+  "question_version": 2,
+  "question": "For each semester, what is the name and id of the one with the most students registered?",
+  "query": "SELECT ?T1_semester_name (count( *) as ?aggregation_all) ?T1_semester_id WHERE { ?T1 a :semesters . ?T3 a :student_enrolment . ?T3 :student_enrolment\\#ref-semester_id ?T1 .  ?T1 :semesters\\#semester_name ?T1_semester_name . ?T1 :semesters\\#semester_id ?T1_semester_id . ?T1 :semesters\\#semester_id ?T1_semester_id .        } GROUP BY ?T1_semester_name ?T1_semester_id  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_semester_name",
+      "aggregation_all",
+      "T1_semester_id"
+    ],
+    "rows": [
+      {
+        "T1_semester_name": {
+          "type": "literal",
+          "value": "summer 2010"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_semester_id": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 70,
+  "question_version": 2,
+  "question": "What is the average horsepower for all cars produced before 1980 ?",
+  "query": "select (avg( ?t1_horsepower) as ?aggregation_t1_horsepower_96 ) where { ?t1 a :cars_data . ?t1 :cars_data\\#horsepower ?t1_horsepower . ?t1 :cars_data\\#year ?t1_year . FILTER(?t1_year < 1980) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_horsepower_96"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_horsepower_96": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

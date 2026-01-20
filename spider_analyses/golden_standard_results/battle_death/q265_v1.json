@@ -1,0 +1,21 @@
+{
+  "kg": "battle_death",
+  "query_id": 265,
+  "question_version": 1,
+  "question": "How many different results are there for the battles?",
+  "query": "select distinct (count(distinct ?t1_result) as ?aggregation_t1_result_63 ) where { ?t1 a :battle . ?t1 :battle\\#result ?t1_result .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_result_63"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_result_63": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

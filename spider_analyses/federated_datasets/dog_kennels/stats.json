@@ -1,0 +1,56 @@
+{
+  "kg": "dog_kennels",
+  "input_ttl": "dev_set_clean/materialized_triples/dog_kennels.ttl",
+  "total_triples": 789,
+  "shards_total_triples": 789,
+  "shards": {
+    "1": {
+      "rule": "sem:http://valuenet/ontop/owners",
+      "triple_count": 169
+    },
+    "2": {
+      "rule": "sem:http://valuenet/ontop/professionals",
+      "triple_count": 180
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/dogs",
+      "triple_count": 240
+    },
+    "4": {
+      "rule": "sem:http://valuenet/ontop/treatments",
+      "triple_count": 150
+    },
+    "5": {
+      "rule": "horiz:http://valuenet/ontop/dogs",
+      "triple_count": 0
+    },
+    "6": {
+      "rule": "vert:http://valuenet/ontop/dogs#ref-breed_code",
+      "triple_count": 15
+    },
+    "7": {
+      "rule": "sem:http://valuenet/ontop/treatment_types",
+      "triple_count": 13
+    },
+    "8": {
+      "rule": "horiz:http://valuenet/ontop/professionals",
+      "triple_count": 0
+    },
+    "9": {
+      "rule": "horiz:http://valuenet/ontop/treatments",
+      "triple_count": 0
+    },
+    "10": {
+      "rule": "horiz:http://valuenet/ontop/owners",
+      "triple_count": 0
+    },
+    "11": {
+      "rule": "horiz:http://valuenet/ontop/charges",
+      "triple_count": 4
+    }
+  },
+  "base_shard": {
+    "triple_count": 18,
+    "path": "shard_base.ttl"
+  }
+}

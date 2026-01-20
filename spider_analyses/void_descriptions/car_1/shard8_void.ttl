@@ -1,0 +1,34 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard8.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 108 ;
+    void:distinctSubjects 40 ;
+    void:entities 40 ;
+    void:exampleResource <http://valuenet/ontop/car_names/makeid=188> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/continents#contid> ;
+            void:triples 1 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 39 ;
+            void:property <http://valuenet/ontop/car_names#ref-model> ;
+            void:triples 39 ],
+        [ void:distinctObjects 39 ;
+            void:distinctSubjects 39 ;
+            void:property <http://valuenet/ontop/car_names#makeid> ;
+            void:triples 39 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 39 ;
+            void:property <http://valuenet/ontop/car_names#model> ;
+            void:triples 39 ],
+        [ void:distinctObjects 38 ;
+            void:distinctSubjects 39 ;
+            void:property <http://valuenet/ontop/car_names#make> ;
+            void:triples 39 ] ;
+    void:triples 157 ;
+    void:vocabulary <http://valuenet/ontop/car_names#>,
+        <http://valuenet/ontop/continents#> .
+

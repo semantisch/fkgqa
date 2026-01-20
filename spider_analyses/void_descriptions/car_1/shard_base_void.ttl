@@ -1,0 +1,25 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard_base.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 59 ;
+    void:distinctSubjects 36 ;
+    void:entities 36 ;
+    void:exampleResource <http://valuenet/ontop/model_list/modelid=15> ;
+    void:properties 3 ;
+    void:propertyPartition [ void:distinctObjects 36 ;
+            void:distinctSubjects 36 ;
+            void:property <http://valuenet/ontop/model_list#modelid> ;
+            void:triples 36 ],
+        [ void:distinctObjects 23 ;
+            void:distinctSubjects 36 ;
+            void:property <http://valuenet/ontop/model_list#maker> ;
+            void:triples 36 ],
+        [ void:distinctObjects 23 ;
+            void:distinctSubjects 36 ;
+            void:property <http://valuenet/ontop/model_list#ref-maker> ;
+            void:triples 36 ] ;
+    void:triples 108 ;
+    void:vocabulary <http://valuenet/ontop/model_list#> .
+

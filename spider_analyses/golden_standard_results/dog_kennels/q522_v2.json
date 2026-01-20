@@ -1,0 +1,226 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 522,
+  "question_version": 2,
+  "question": "What are the email, cell phone and home phone of each professional?",
+  "query": "select ?t1_email_address ?t1_cell_number ?t1_home_phone where { ?t1 a :professionals . ?t1 :professionals\\#email_address ?t1_email_address . ?t1 :professionals\\#cell_number ?t1_cell_number . ?t1 :professionals\\#home_phone ?t1_home_phone .        }",
+  "results": {
+    "vars": [
+      "t1_email_address",
+      "t1_cell_number",
+      "t1_home_phone"
+    ],
+    "rows": [
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "deanna.schuster@example.com"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "(275)939-2435x80863"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": " + 71(6)2898266914"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "lucile.shanahan@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "889- 940- 2676 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": " + 02(1)0259033559"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "uboehm@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "(369)908-7311x065"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "325- 155- 0801x7005"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "goyette.roosevelt@example.net"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "328.842.3792 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "891.475.2256 "
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "jerrod.bahringer@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "461-801-2600 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "(230)338-3342x585"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "west.eula@example.net"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "609- 405- 2990 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "(920)304-4499x59146"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "cole.margarita@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "1-185-137-1945x409"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "971.048.3763x9404"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "jeichmann@example.com"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "1-258-285-4707x8020"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "1-138-287-3775 "
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "lourdes.lowe@example.net"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "00230569697"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "312.216.3352 "
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "jacynthe.mclaughlin@example.net"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "139- 321- 7313 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": " + 43(5)1132733868"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "lambert62@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "499- 434- 0215x1628"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "022.529.0550x1319"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "schneider.kathryne@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "962-983-8109x3509"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "320-508-6023 "
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "marquardt.furman@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "1-181-670-9466 "
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "246-951-0080x76716"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "delphine29@example.com"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "880-659-7577x736"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "346.594.3739 "
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "mekhi.little@example.org"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "011.193.9081x3186"
+        },
+        "t1_home_phone": {
+          "type": "literal",
+          "value": "1-609-566-2752x25197"
+        }
+      }
+    ]
+  }
+}

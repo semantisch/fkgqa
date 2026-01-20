@@ -1,0 +1,31 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/courses#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=12> ns1:address_id 12 ;
+    ns1:city "Prohaskafort" ;
+    ns1:country "Lesotho" ;
+    ns1:line_1 "979 Haag Shores Suite 656" ;
+    ns1:line_2 "Apt. 468" ;
+    ns1:state_province_county "SouthDakota" ;
+    ns1:zip_postcode "590" .
+
+<http://valuenet/ontop/addresses/address_id=3> ns1:address_id 3 ;
+    ns1:city "Goodwinhaven" ;
+    ns1:country "Saudi Arabia" ;
+    ns1:line_1 "67942 Carlotta Ferry Apt. 686" ;
+    ns1:line_2 "Apt. 583" ;
+    ns1:state_province_county "Kansas" ;
+    ns1:zip_postcode "541" .
+
+<http://valuenet/ontop/addresses/address_id=8> ns1:address_id 8 ;
+    ns1:city "Mariliehaven" ;
+    ns1:country "Croatia" ;
+    ns1:line_1 "202 Hessel Views Apt. 468" ;
+    ns1:line_2 "Apt. 305" ;
+    ns1:state_province_county "Idaho" ;
+    ns1:zip_postcode "638" .
+
+<http://valuenet/ontop/courses/course_id=11> ns2:course_description "w" ;
+    ns2:course_id 11 .
+

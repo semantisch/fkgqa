@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 429,
+  "question_version": 2,
+  "question": "Give the names of countries that are in Europe and have a population equal to 80000.",
+  "query": "select ?t1_name where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#continent ?t1_continent . ?t1 :country\\#population ?t1_population . FILTER(?t1_continent = 'Europe' && ?t1_population = 80000) .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

@@ -1,0 +1,13 @@
+{
+  "kg": "flight_2",
+  "query_id": 122,
+  "question_version": 1,
+  "question": "Find all airlines that have fewer than 200 flights.",
+  "query": "SELECT ?T1_airline WHERE { ?T1 a :airlines . ?T2 a :flights . ?T1 :airlines\\#ref-uid ?T2 .  ?T1 :airlines\\#airline ?T1_airline . ?T1 :airlines\\#uid ?T1_uid .        } GROUP BY ?T1_airline   HAVING(count( *)  < 200)",
+  "results": {
+    "vars": [
+      "T1_airline"
+    ],
+    "rows": []
+  }
+}

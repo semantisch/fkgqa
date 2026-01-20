@@ -1,0 +1,1 @@
+Student academic record tracking data covering course information, transcript records, and related mailing address details.

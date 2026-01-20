@@ -1,0 +1,27 @@
+{
+  "kg": "museum_visit",
+  "query_id": 212,
+  "question_version": 1,
+  "question": "What are the opening year and staff number of the museum named Plaza Museum?",
+  "query": "select ?t1_num_of_staff ?t1_open_year where { ?t1 a :museum . ?t1 :museum\\#num_of_staff ?t1_num_of_staff . ?t1 :museum\\#open_year ?t1_open_year . ?t1 :museum\\#name ?t1_name . FILTER(?t1_name = 'Plaza Museum') .        }",
+  "results": {
+    "vars": [
+      "t1_num_of_staff",
+      "t1_open_year"
+    ],
+    "rows": [
+      {
+        "t1_num_of_staff": {
+          "type": "literal",
+          "value": "62",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_open_year": {
+          "type": "literal",
+          "value": "2000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kg": "tvshow",
+  "query_id": 310,
+  "question_version": 2,
+  "question": "What are the names of all cartoons directed by Ben Jones?",
+  "query": "select ?t1_title where { ?t1 a :cartoon . ?t1 :cartoon\\#title ?t1_title . ?t1 :cartoon\\#directed_by ?t1_directed_by . FILTER(?t1_directed_by = 'Ben Jones') .        }",
+  "results": {
+    "vars": [
+      "t1_title"
+    ],
+    "rows": [
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Rise of the Blue Beetle!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Day of the Dark Knight!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Dawn of the Dead Man!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Eyes of Despero!"
+        }
+      }
+    ]
+  }
+}

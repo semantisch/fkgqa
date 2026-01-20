@@ -1,0 +1,37 @@
+{
+  "kg": "poker_player",
+  "query_id": 353,
+  "question_version": 2,
+  "question": "How many people are there of each nationality?",
+  "query": "select ?t1_nationality (count( *) as ?aggregation_all) where { ?t1 a :people . ?t1 :people\\#nationality ?t1_nationality .        } group by ?t1_nationality",
+  "results": {
+    "vars": [
+      "t1_nationality",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_nationality": {
+          "type": "literal",
+          "value": "Russia"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_nationality": {
+          "type": "literal",
+          "value": "Bulgaria"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

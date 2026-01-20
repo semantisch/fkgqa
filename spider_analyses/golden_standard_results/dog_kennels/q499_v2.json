@@ -1,0 +1,226 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 499,
+  "question_version": 2,
+  "question": "What are each owner's first name, last name, and the size of their dog?",
+  "query": "select ?t1_first_name ?t1_last_name ?t2_size_code where { ?t1 a :owners . ?t2 a :dogs . ?t2 :dogs\\#ref-owner_id ?t1 .  ?t1 :owners\\#first_name ?t1_first_name . ?t1 :owners\\#last_name ?t1_last_name . ?t2 :dogs\\#size_code ?t2_size_code .        }",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t1_last_name",
+      "t2_size_code"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Nora"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Haley"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Melisa"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "DuBuque"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jaclyn"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Stoltenberg"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jaclyn"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Stoltenberg"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Johann"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Fisher"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Kade"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Rippin"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Emelie"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Mertz"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rolando"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Prohaska"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "SML"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Lorenz"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Nicolas"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Gay"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Feil"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Orlando"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Price"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Cindy"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Schmitt"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Funk"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Funk"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "SML"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Funk"
+        },
+        "t2_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      }
+    ]
+  }
+}

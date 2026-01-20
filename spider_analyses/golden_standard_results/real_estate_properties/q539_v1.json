@@ -1,0 +1,21 @@
+{
+  "kg": "real_estate_properties",
+  "query_id": 539,
+  "question_version": 1,
+  "question": "How many available features are there in total?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :other_available_features .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 410,
+  "question_version": 2,
+  "question": "Which countries have greater area than that of any country in Europe?",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :country . ?T1 :country\\#name ?T1_name . ?T1 :country\\#surfacearea ?T1_surfacearea . FILTER(?T1_surfacearea > ?aggregation_T22_surfacearea_183) .       { SELECT (min( ?T22_surfacearea) as ?aggregation_T22_surfacearea_183 ) WHERE { ?T22 a :country . ?T22 :country\\#surfacearea ?T22_surfacearea . ?T22 :country\\#continent ?T22_continent . FILTER(?T22_continent = 'Europe') .        }    } }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

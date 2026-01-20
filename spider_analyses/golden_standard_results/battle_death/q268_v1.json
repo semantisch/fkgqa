@@ -1,0 +1,58 @@
+{
+  "kg": "battle_death",
+  "query_id": 268,
+  "question_version": 1,
+  "question": "Show names, results and bulgarian commanders of the battles with no ships lost in the 'English Channel'.",
+  "query": "SELECT distinct?col1?col2?col3 WHERE { { select (?t1_name as ?col1) (?t1_result as ?col2) (?t1_bulgarian_commander as ?col3) where { ?t1 a :battle . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#result ?t1_result . ?t1 :battle\\#bulgarian_commander ?t1_bulgarian_commander .   }}  MINUS {select (?t2_name as ?col1) (?t2_result as ?col2) (?t2_bulgarian_commander as ?col3) where { ?t2 a :battle . ?t3 a :ship . ?t3 :ship\\#ref-lost_in_battle ?t2 .  ?t2 :battle\\#name ?t2_name . ?t2 :battle\\#result ?t2_result . ?t2 :battle\\#bulgarian_commander ?t2_bulgarian_commander . ?t3 :ship\\#location ?t3_location . FILTER(?t3_location = 'English Channel') .        }     } }",
+  "results": {
+    "vars": [
+      "col1",
+      "col2",
+      "col3"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Battle of Adrianople"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "Kaloyan"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Battle of Serres"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "Kaloyan"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Battle of Rusion"
+        },
+        "col2": {
+          "type": "literal",
+          "value": "Bulgarian victory"
+        },
+        "col3": {
+          "type": "literal",
+          "value": "Kaloyan"
+        }
+      }
+    ]
+  }
+}

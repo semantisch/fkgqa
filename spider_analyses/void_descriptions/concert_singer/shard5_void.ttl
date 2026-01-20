@@ -1,0 +1,37 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:concert_singer:shard5.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 1 ;
+    void:entities 1 ;
+    void:exampleResource <http://valuenet/ontop/concert/concert_id=3> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#ref-stadium_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#theme> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#stadium_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#year> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#concert_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#concert_id> ;
+            void:triples 1 ] ;
+    void:triples 6 ;
+    void:vocabulary <http://valuenet/ontop/concert#> .
+

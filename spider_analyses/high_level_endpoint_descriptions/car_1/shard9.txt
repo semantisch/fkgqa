@@ -1,0 +1,1 @@
+A reference-style catalog of automobile makes and models with associated geographic origin information.

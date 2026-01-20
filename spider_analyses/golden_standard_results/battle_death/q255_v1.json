@@ -1,0 +1,85 @@
+{
+  "kg": "battle_death",
+  "query_id": 255,
+  "question_version": 1,
+  "question": "List the name and tonnage ordered by in descending alphaetical order for the names.",
+  "query": "select ?t1_name ?t1_tonnage where { ?t1 a :ship . ?t1 :ship\\#name ?t1_name . ?t1 :ship\\#tonnage ?t1_tonnage . ?t1 :ship\\#name ?t1_name .        }  order by desc (?t1_name)",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_tonnage"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Three Brothers"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "t"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mary"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "t"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lettice"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "t"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "HMS Avon"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "391"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "HMS Atalanta"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "225"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bon Accord"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "t"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bacchus"
+        },
+        "t1_tonnage": {
+          "type": "literal",
+          "value": "t"
+        }
+      }
+    ]
+  }
+}

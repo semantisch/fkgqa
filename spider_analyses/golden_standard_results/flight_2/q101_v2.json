@@ -1,0 +1,25 @@
+{
+  "kg": "flight_2",
+  "query_id": 101,
+  "question_version": 2,
+  "question": "Give the city and country for the Alton airport.",
+  "query": "select ?t1_city ?t1_country where { ?t1 a :airports . ?t1 :airports\\#city ?t1_city . ?t1 :airports\\#country ?t1_country . ?t1 :airports\\#airportname ?t1_airportname . FILTER(?t1_airportname = 'Alton') .        }",
+  "results": {
+    "vars": [
+      "t1_city",
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_city": {
+          "type": "literal",
+          "value": "Alton"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "United States"
+        }
+      }
+    ]
+  }
+}

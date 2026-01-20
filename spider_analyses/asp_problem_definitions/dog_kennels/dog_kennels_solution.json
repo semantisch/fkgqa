@@ -1,0 +1,470 @@
+{
+  "optimization": "11",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r26",
+        "r32",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/dogs#ref-breed_code",
+        "sem:http://valuenet/ontop/treatment_types",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r27",
+        "r32",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/breeds",
+        "sem:http://valuenet/ontop/treatment_types",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r25",
+        "r32",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_name",
+        "sem:http://valuenet/ontop/treatment_types",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r24",
+        "r32",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_code",
+        "sem:http://valuenet/ontop/treatment_types",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r24",
+        "r29",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_code",
+        "vert:http://valuenet/ontop/treatment_types#treatment_type_description",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r25",
+        "r29",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_name",
+        "vert:http://valuenet/ontop/treatment_types#treatment_type_description",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r26",
+        "r29",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/dogs#ref-breed_code",
+        "vert:http://valuenet/ontop/treatment_types#treatment_type_description",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r24",
+        "r30",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_code",
+        "vert:http://valuenet/ontop/treatments#cost_of_treatment",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r25",
+        "r30",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_name",
+        "vert:http://valuenet/ontop/treatments#cost_of_treatment",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r26",
+        "r30",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/dogs#ref-breed_code",
+        "vert:http://valuenet/ontop/treatments#cost_of_treatment",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r27",
+        "r29",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/breeds",
+        "vert:http://valuenet/ontop/treatment_types#treatment_type_description",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r27",
+        "r30",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/breeds",
+        "vert:http://valuenet/ontop/treatments#cost_of_treatment",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r27",
+        "r31",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/breeds",
+        "vert:http://valuenet/ontop/treatments#ref-treatment_type_code",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r25",
+        "r31",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_name",
+        "vert:http://valuenet/ontop/treatments#ref-treatment_type_code",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r26",
+        "r31",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/dogs#ref-breed_code",
+        "vert:http://valuenet/ontop/treatments#ref-treatment_type_code",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r5",
+        "r9",
+        "r10",
+        "r16",
+        "r24",
+        "r31",
+        "r39",
+        "r41",
+        "r46",
+        "r51"
+      ],
+      "optimization": "11",
+      "selected_rule_labels": [
+        "sem:http://valuenet/ontop/owners",
+        "sem:http://valuenet/ontop/professionals",
+        "sem:http://valuenet/ontop/dogs",
+        "sem:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/dogs",
+        "vert:http://valuenet/ontop/breeds#breed_code",
+        "vert:http://valuenet/ontop/treatments#ref-treatment_type_code",
+        "horiz:http://valuenet/ontop/professionals",
+        "horiz:http://valuenet/ontop/treatments",
+        "horiz:http://valuenet/ontop/owners",
+        "horiz:http://valuenet/ontop/charges"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

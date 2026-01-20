@@ -1,0 +1,81 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 495,
+  "question_version": 1,
+  "question": "Which professionals have done at least two types of treatments? List the professional id and cell phone.",
+  "query": "select ?t1_professional_id ?t1_cell_number where { ?t1 a :professionals . ?t2 a :treatments . ?t2 :treatments\\#ref-professional_id ?t1 .  ?t1 :professionals\\#professional_id ?t1_professional_id . ?t1 :professionals\\#cell_number ?t1_cell_number . ?t1 :professionals\\#professional_id ?t1_professional_id . ?t3 a :treatment_types . ?t2 :treatments\\#ref-treatment_type_code ?t3 .  ?t1 :professionals\\#professional_id ?t1_professional_id . ?t1 :professionals\\#cell_number ?t1_cell_number . ?t1 :professionals\\#professional_id ?t1_professional_id .        } group by ?t1_professional_id ?t1_cell_number   having(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "t1_professional_id",
+      "t1_cell_number"
+    ],
+    "rows": [
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "328.842.3792 "
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "461-801-2600 "
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "1-185-137-1945x409"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "00230569697"
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "139- 321- 7313 "
+        }
+      },
+      {
+        "t1_professional_id": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_cell_number": {
+          "type": "literal",
+          "value": "962-983-8109x3509"
+        }
+      }
+    ]
+  }
+}

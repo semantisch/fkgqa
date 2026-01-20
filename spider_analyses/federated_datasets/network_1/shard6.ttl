@@ -1,0 +1,23 @@
+@prefix ns1: <http://valuenet/ontop/likes#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/likes/student_id=1025;liked_id=1101> ns1:student_id 1025 .
+
+<http://valuenet/ontop/likes/student_id=1247;liked_id=1468> ns1:student_id 1247 .
+
+<http://valuenet/ontop/likes/student_id=1316;liked_id=1304> ns1:student_id 1316 .
+
+<http://valuenet/ontop/likes/student_id=1501;liked_id=1934> ns1:student_id 1501 .
+
+<http://valuenet/ontop/likes/student_id=1641;liked_id=1468> ns1:student_id 1641 .
+
+<http://valuenet/ontop/likes/student_id=1689;liked_id=1709> ns1:student_id 1689 .
+
+<http://valuenet/ontop/likes/student_id=1709;liked_id=1689> ns1:student_id 1709 .
+
+<http://valuenet/ontop/likes/student_id=1782;liked_id=1709> ns1:student_id 1782 .
+
+<http://valuenet/ontop/likes/student_id=1911;liked_id=1247> ns1:student_id 1911 .
+
+<http://valuenet/ontop/likes/student_id=1934;liked_id=1501> ns1:student_id 1934 .
+

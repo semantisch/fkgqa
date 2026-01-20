@@ -1,0 +1,20 @@
+{
+  "kg": "poker_player",
+  "query_id": 349,
+  "question_version": 1,
+  "question": "What is the birth date of the poker player with the lowest earnings?",
+  "query": "select ?t1_birth_date where { ?t1 a :people . ?t2 a :poker_player . ?t2 :poker_player\\#ref-people_id ?t1 .  ?t1 :people\\#birth_date ?t1_birth_date . ?t2 :poker_player\\#earnings ?t2_earnings .        }   order by asc (?t2_earnings) limit 1",
+  "results": {
+    "vars": [
+      "t1_birth_date"
+    ],
+    "rows": [
+      {
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "August 8, 1986"
+        }
+      }
+    ]
+  }
+}

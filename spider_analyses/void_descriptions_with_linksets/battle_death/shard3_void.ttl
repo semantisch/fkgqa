@@ -1,0 +1,221 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:battle_death:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/death> ;
+            void:distinctObjects 17 ;
+            void:distinctSubjects 6 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 6 ;
+                    void:property rdf:type ;
+                    void:triples 6 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/death#note> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/death#injured> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 6 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/death#killed> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 6 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/death#id> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+                    void:triples 6 ] ;
+            void:triples 36 ] ;
+    void:classes 1 ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 6 ;
+    void:entities 6 ;
+    void:exampleResource <http://valuenet/ontop/death/id=13> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 6 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/death#id> ;
+            void:triples 6 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/death#killed> ;
+            void:triples 6 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 6 ;
+            void:property rdf:type ;
+            void:triples 6 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/death#note> ;
+            void:triples 6 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/death#injured> ;
+            void:triples 6 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/death#caused_by_ship_id> ;
+            void:triples 6 ] ;
+    void:triples 36 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/death#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:battle_death:shard2.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/death#caused_by_ship_id> ;
+    void:objectsTarget <urn:void:battle_death:shard2.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/death#killed> ;
+    void:objectsTarget <urn:void:battle_death:shard1.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/death#killed> ;
+    void:objectsTarget <urn:void:battle_death:shard2.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 5 ;
+    void:linkPredicate <http://valuenet/ontop/death#injured> ;
+    void:objectsTarget <urn:void:battle_death:shard1.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 5 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/death#id> ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/death#injured> ;
+    void:objectsTarget <urn:void:battle_death:shard2.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/death#caused_by_ship_id> ;
+    void:objectsTarget <urn:void:battle_death:shard1.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/death#caused_by_ship_id> ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/death#caused_by_ship_id> ;
+    void:objectsTarget <urn:void:battle_death:shard6.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/death#injured> ;
+    void:objectsTarget <urn:void:battle_death:shard6.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/death#id> ;
+    void:objectsTarget <urn:void:battle_death:shard2.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/death#killed> ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/death#injured> ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/death#id> ;
+    void:objectsTarget <urn:void:battle_death:shard6.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/death#killed> ;
+    void:objectsTarget <urn:void:battle_death:shard6.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:battle_death:shard1.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/death#note> ;
+    void:objectsTarget <urn:void:battle_death:shard5.ttl> ;
+    void:subjectsTarget <urn:void:battle_death:shard3.ttl> ;
+    void:triples 4 .
+

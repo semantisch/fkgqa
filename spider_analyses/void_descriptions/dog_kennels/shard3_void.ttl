@@ -1,0 +1,149 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:dog_kennels:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/dogs> ;
+            void:distinctObjects 128 ;
+            void:distinctSubjects 15 ;
+            void:properties 16 ;
+            void:propertyPartition [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#weight> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#date_arrived> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#dog_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#ref-owner_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#size_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#date_departed> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#date_adopted> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#gender> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#owner_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#age> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#abandoned_yn> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#ref-size_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#breed_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/dogs#date_of_birth> ;
+                    void:triples 15 ] ;
+            void:triples 240 ] ;
+    void:classes 1 ;
+    void:distinctObjects 128 ;
+    void:distinctSubjects 15 ;
+    void:entities 15 ;
+    void:exampleResource <http://valuenet/ontop/dogs/dog_id=3> ;
+    void:properties 16 ;
+    void:propertyPartition [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#date_departed> ;
+            void:triples 15 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#owner_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#date_of_birth> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#dog_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#size_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#abandoned_yn> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#gender> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#date_arrived> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#breed_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#weight> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#date_adopted> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property rdf:type ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#age> ;
+            void:triples 15 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#ref-owner_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/dogs#ref-size_code> ;
+            void:triples 15 ] ;
+    void:triples 240 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/dogs#>,
+        rdf: .
+

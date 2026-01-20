@@ -1,0 +1,69 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:course_teach:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/course_arrange> ;
+            void:distinctObjects 19 ;
+            void:distinctSubjects 6 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/course_arrange#course_id> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/course_arrange#ref-teacher_id> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/course_arrange#grade> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/course_arrange#ref-course_id> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 5 ;
+                    void:distinctSubjects 6 ;
+                    void:property <http://valuenet/ontop/course_arrange#teacher_id> ;
+                    void:triples 6 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 6 ;
+                    void:property rdf:type ;
+                    void:triples 6 ] ;
+            void:triples 36 ] ;
+    void:classes 1 ;
+    void:distinctObjects 19 ;
+    void:distinctSubjects 6 ;
+    void:entities 6 ;
+    void:exampleResource <http://valuenet/ontop/course_arrange/course_id=2;teacher_id=5;grade=1> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/course_arrange#grade> ;
+            void:triples 6 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/course_arrange#ref-teacher_id> ;
+            void:triples 6 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/course_arrange#teacher_id> ;
+            void:triples 6 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/course_arrange#ref-course_id> ;
+            void:triples 6 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 6 ;
+            void:property rdf:type ;
+            void:triples 6 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 6 ;
+            void:property <http://valuenet/ontop/course_arrange#course_id> ;
+            void:triples 6 ] ;
+    void:triples 36 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/course_arrange#>,
+        rdf: .
+

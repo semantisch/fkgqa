@@ -1,0 +1,8 @@
+@prefix ns1: <http://valuenet/ontop/employee#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/employee/employee_id=4> ns1:age 30 ;
+    ns1:city "Bristol" ;
+    ns1:employee_id 4 ;
+    ns1:name "Jason Hobson" .
+

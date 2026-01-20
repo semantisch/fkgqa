@@ -1,0 +1,13 @@
+{
+  "kg": "pets_1",
+  "query_id": 32,
+  "question_version": 1,
+  "question": "What are the students' first names who have both cats and dogs as pets?",
+  "query": "select distinct ?t1_fname where { ?t1 a :student . ?t2 a :has_pet . ?t2 :has_pet\\#ref-stuid ?t1 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pettype ?t3_pettype . ?t3 a :pets . ?t2 :has_pet\\#ref-petid ?t3 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pettype ?t3_pettype . FILTER(?t3_pettype = 'cat') . FILTER (?t1_fname in (?t4_fname)) .   ?t4 a :student . ?t5 a :has_pet . ?t5 :has_pet\\#ref-stuid ?t4 .  ?t4 :student\\#fname ?t4_fname . ?t4 :student\\#stuid ?t4_stuid . ?t6 :pets\\#pettype ?t6_pettype . ?t6 a :pets . ?t5 :has_pet\\#ref-petid ?t6 .  ?t4 :student\\#fname ?t4_fname . ?t4 :student\\#stuid ?t4_stuid . ?t6 :pets\\#pettype ?t6_pettype .  FILTER(?t6_pettype = 'dog') .             }",
+  "results": {
+    "vars": [
+      "t1_fname"
+    ],
+    "rows": []
+  }
+}

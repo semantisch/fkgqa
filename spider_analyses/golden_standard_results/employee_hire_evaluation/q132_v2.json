@@ -1,0 +1,20 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 132,
+  "question_version": 2,
+  "question": "Find the cities that have more than one employee under age 30.",
+  "query": "select ?t1_city where { ?t1 a :employee . ?t1 :employee\\#city ?t1_city . ?t1 :employee\\#age ?t1_age . FILTER(?t1_age < 30) .        } group by ?t1_city   having(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "t1_city"
+    ],
+    "rows": [
+      {
+        "t1_city": {
+          "type": "literal",
+          "value": "Bath"
+        }
+      }
+    ]
+  }
+}

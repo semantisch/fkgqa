@@ -1,0 +1,13 @@
+{
+  "kg": "tvshow",
+  "query_id": 337,
+  "question_version": 1,
+  "question": "find id of the tv channels that from the countries where have more than two tv channels.",
+  "query": "SELECT ?T1_id WHERE { ?T1 a :tv_channel . ?T1 :tv_channel\\#id ?T1_id .        } GROUP BY ?T1_id   HAVING(count( *)  > 2)",
+  "results": {
+    "vars": [
+      "T1_id"
+    ],
+    "rows": []
+  }
+}

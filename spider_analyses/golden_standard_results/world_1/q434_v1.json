@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 434,
+  "question_version": 1,
+  "question": "What are the codes of countries where Spanish is spoken by the largest percentage of people?",
+  "query": "SELECT ?T1_countrycode (max( ?T1_percentage) as ?aggregation_T1_percentage_165 ) WHERE { ?T1 a :countrylanguage . ?T1 :countrylanguage\\#countrycode ?T1_countrycode . ?T1 :countrylanguage\\#percentage ?T1_percentage . ?T1 :countrylanguage\\#language ?T1_language . FILTER(?T1_language = 'Spanish') .        } GROUP BY ?T1_countrycode",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

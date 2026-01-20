@@ -1,0 +1,37 @@
+{
+  "kg": "car_1",
+  "query_id": 77,
+  "question_version": 2,
+  "question": "What are the names and ids of all makers with more than 3 models?",
+  "query": "select ?t1_fullname ?t1_id where { ?t1 a :car_makers . ?t2 a :model_list . ?t2 :model_list\\#ref-maker ?t1 .  ?t1 :car_makers\\#fullname ?t1_fullname . ?t1 :car_makers\\#id ?t1_id . ?t1 :car_makers\\#id ?t1_id .        } group by ?t1_fullname ?t1_id   having(count( *)  > 3)",
+  "results": {
+    "vars": [
+      "t1_fullname",
+      "t1_id"
+    ],
+    "rows": [
+      {
+        "t1_fullname": {
+          "type": "literal",
+          "value": "General Motors"
+        },
+        "t1_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_fullname": {
+          "type": "literal",
+          "value": "Chrysler"
+        },
+        "t1_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

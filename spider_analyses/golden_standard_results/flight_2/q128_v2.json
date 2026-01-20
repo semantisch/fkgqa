@@ -1,0 +1,13 @@
+{
+  "kg": "flight_2",
+  "query_id": 128,
+  "question_version": 2,
+  "question": "Which airports do not have departing or arriving flights?",
+  "query": "select ?t1_airportname where { ?t1 a :airports . ?t1 :airports\\#airportname ?t1_airportname . ?t1 :airports\\#airportcode ?t1_airportcode .     Filter not exists {{select ?t22_sourceairport where { ?t22 a :flights . ?t22 :flights\\#sourceairport ?t22_sourceairport .        }    } FILTER (?t1_airportcode in (?t22_sourceairport))}  }",
+  "results": {
+    "vars": [
+      "t1_airportname"
+    ],
+    "rows": []
+  }
+}

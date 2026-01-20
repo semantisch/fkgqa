@@ -1,0 +1,50 @@
+{
+  "kg": "concert_singer",
+  "query_id": 17,
+  "question_version": 2,
+  "question": "What are the names of all stadiums that did not have a concert in 2014?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_name as ?col1) where { ?t1 a :stadium . ?t1 :stadium\\#name ?t1_name .   }}  MINUS {select (?t2_name as ?col1) where { ?t2 a :stadium . ?t3 a :concert . ?t3 :concert\\#ref-stadium_id ?t2 .  ?t2 :stadium\\#name ?t2_name . ?t3 :concert\\#year ?t3_year . FILTER(?t3_year = '2014') .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Bayview Stadium"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Hampden Park"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Forthbank Stadium"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Gayfield Park"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Recreation Park"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Balmoor"
+        }
+      }
+    ]
+  }
+}

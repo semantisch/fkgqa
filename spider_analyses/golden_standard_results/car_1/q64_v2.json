@@ -1,0 +1,103 @@
+{
+  "kg": "car_1",
+  "query_id": 64,
+  "question_version": 2,
+  "question": "What are the names and ids of all countries with at least one car maker?",
+  "query": "select ?t1_countryname ?t1_countryid where { ?t1 a :countries . ?t2 a :car_makers . ?t2 :car_makers\\#ref-country ?t1 .  ?t1 :countries\\#countryname ?t1_countryname . ?t1 :countries\\#countryid ?t1_countryid . ?t1 :countries\\#countryid ?t1_countryid .        } group by ?t1_countryname ?t1_countryid   having(count( *)  >= 1)",
+  "results": {
+    "vars": [
+      "t1_countryname",
+      "t1_countryid"
+    ],
+    "rows": [
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "usa"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "germany"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "france"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "japan"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "italy"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "sweden"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "uk"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "korea"
+        },
+        "t1_countryid": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

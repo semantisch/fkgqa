@@ -1,0 +1,19 @@
+{
+  "kg": "employee_hire_evaluation",
+  "ttl": "dev_set_clean/materialized_triples/employee_hire_evaluation.ttl",
+  "triples": 192,
+  "distinct_subjects": 32,
+  "distinct_objects": 113,
+  "classes": 4,
+  "properties": 21,
+  "class_partitions": 4,
+  "property_partitions": 21,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/employee#",
+    "http://valuenet/ontop/evaluation#",
+    "http://valuenet/ontop/hiring#",
+    "http://valuenet/ontop/shop#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

@@ -1,0 +1,1 @@
+Basic employee demographic and location information used in a hiring evaluation context.

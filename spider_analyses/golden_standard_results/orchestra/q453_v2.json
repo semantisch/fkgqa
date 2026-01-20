@@ -1,0 +1,21 @@
+{
+  "kg": "orchestra",
+  "query_id": 453,
+  "question_version": 2,
+  "question": "Count the number of orchestras that have CD or DVD as their record format.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :orchestra . ?t1 :orchestra\\#major_record_format ?t1_major_record_format . ?t1 :orchestra\\#major_record_format ?t1_major_record_format . FILTER(?t1_major_record_format = 'CD' || ?t1_major_record_format = 'DVD') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

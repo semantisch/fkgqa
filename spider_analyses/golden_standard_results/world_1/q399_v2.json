@@ -1,0 +1,15 @@
+{
+  "kg": "world_1",
+  "query_id": 399,
+  "question_version": 2,
+  "question": "How many continents speak Chinese?",
+  "query": "select distinct (count(distinct ?t1_continent) as ?aggregation_t1_continent_63 ) where { ?t1 a :country . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t1 .  ?t1 :country\\#continent ?t1_continent . ?t2 :countrylanguage\\#language ?t2_language . FILTER(?t2_language = 'Chinese') .        }",
+  "results": {
+    "vars": [
+      "?aggregation_t1_continent_63"
+    ],
+    "rows": [
+      {}
+    ]
+  }
+}

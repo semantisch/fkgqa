@@ -1,0 +1,59 @@
+@prefix ns1: <http://valuenet/ontop/degree_programs#> .
+@prefix ns2: <http://valuenet/ontop/addresses#> .
+@prefix ns3: <http://valuenet/ontop/courses#> .
+@prefix ns4: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=10> ns2:address_id 10 ;
+    ns2:city "Rutherfordtown" ;
+    ns2:country "Kyrgyz Republic" ;
+    ns2:line_1 "7081 Eda Center" ;
+    ns2:line_2 "Suite 830" ;
+    ns2:state_province_county "Delaware" ;
+    ns2:zip_postcode "839" .
+
+<http://valuenet/ontop/addresses/address_id=15> ns2:address_id 15 ;
+    ns2:city "Port Oceane" ;
+    ns2:country "Norfolk Island" ;
+    ns2:line_1 "74046 Metz Walk Apt. 113" ;
+    ns2:line_2 "Suite 674" ;
+    ns2:state_province_county "Wyoming" ;
+    ns2:zip_postcode "669" .
+
+<http://valuenet/ontop/courses/course_id=12> ns3:course_description "q" ;
+    ns3:course_id 12 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=1> ns1:department_id 13 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=10> ns1:department_id 8 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=11> ns1:department_id 14 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=12> ns1:department_id 4 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=13> ns1:department_id 7 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=14> ns1:department_id 2 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=15> ns1:department_id 12 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=2> ns1:department_id 2 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=3> ns1:department_id 13 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=4> ns1:department_id 8 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=5> ns1:department_id 11 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=6> ns1:department_id 8 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=7> ns1:department_id 14 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=8> ns1:department_id 15 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=9> ns1:department_id 3 .
+
+<http://valuenet/ontop/transcripts/transcript_id=1> ns4:transcript_id 1 .
+
+<http://valuenet/ontop/transcripts/transcript_id=10> ns4:transcript_id 10 .
+

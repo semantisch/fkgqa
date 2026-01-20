@@ -1,0 +1,158 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r13",
+        "r14",
+        "r16",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "sem:http://valuenet/ontop/visit",
+        "sem:http://valuenet/ontop/visitor",
+        "vert:http://valuenet/ontop/visit#ref-museum_id",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r13",
+        "r14",
+        "r15",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "sem:http://valuenet/ontop/visit",
+        "sem:http://valuenet/ontop/visitor",
+        "vert:http://valuenet/ontop/visit#museum_id",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r7",
+        "r9",
+        "r13",
+        "r14",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "vert:http://valuenet/ontop/museum#name",
+        "horiz:http://valuenet/ontop/museum",
+        "sem:http://valuenet/ontop/visit",
+        "sem:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r13",
+        "r14",
+        "r17",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "sem:http://valuenet/ontop/visit",
+        "sem:http://valuenet/ontop/visitor",
+        "sem:http://valuenet/ontop/museum",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r11",
+        "r13",
+        "r16",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "vert:http://valuenet/ontop/visit#ref-visitor_id",
+        "sem:http://valuenet/ontop/visit",
+        "vert:http://valuenet/ontop/visit#ref-museum_id",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r11",
+        "r13",
+        "r15",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "vert:http://valuenet/ontop/visit#ref-visitor_id",
+        "sem:http://valuenet/ontop/visit",
+        "vert:http://valuenet/ontop/visit#museum_id",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r7",
+        "r9",
+        "r11",
+        "r13",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "vert:http://valuenet/ontop/museum#name",
+        "horiz:http://valuenet/ontop/museum",
+        "vert:http://valuenet/ontop/visit#ref-visitor_id",
+        "sem:http://valuenet/ontop/visit",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r9",
+        "r11",
+        "r13",
+        "r17",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/visitor",
+        "horiz:http://valuenet/ontop/museum",
+        "vert:http://valuenet/ontop/visit#ref-visitor_id",
+        "sem:http://valuenet/ontop/visit",
+        "sem:http://valuenet/ontop/museum",
+        "horiz:http://valuenet/ontop/visit"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

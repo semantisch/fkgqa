@@ -1,0 +1,54 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:employee_hire_evaluation:shard7.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 22 ;
+    void:distinctSubjects 4 ;
+    void:entities 4 ;
+    void:exampleResource <http://valuenet/ontop/employee/employee_id=6> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#location> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#age> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#number_products> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#district> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#employee_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#city> ;
+            void:triples 1 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#manager_name> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#shop_id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/shop#name> ;
+            void:triples 3 ] ;
+    void:triples 22 ;
+    void:vocabulary <http://valuenet/ontop/employee#>,
+        <http://valuenet/ontop/shop#> .
+

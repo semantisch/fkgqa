@@ -1,0 +1,411 @@
+{
+  "kg": "pets_1",
+  "query_id": 33,
+  "question_version": 1,
+  "question": "Find the major and age of students who do not have a cat pet.",
+  "query": "select ?t1_major ?t1_age where { ?t1 a :student . ?t1 :student\\#major ?t1_major . ?t1 :student\\#age ?t1_age . ?t1 :student\\#stuid ?t1_stuid .     Filter not exists {{select ?t22_stuid where { ?t22 a :student . ?t23 a :has_pet . ?t23 :has_pet\\#ref-stuid ?t22 .  ?t22 :student\\#stuid ?t22_stuid . ?t22 :student\\#stuid ?t22_stuid . ?t24 :pets\\#pettype ?t24_pettype . ?t24 a :pets . ?t23 :has_pet\\#ref-petid ?t24 .  ?t22 :student\\#stuid ?t22_stuid . ?t22 :student\\#stuid ?t22_stuid . ?t24 :pets\\#pettype ?t24_pettype . FILTER(?t24_pettype = 'cat') .        }    } FILTER (?t1_stuid in (?t22_stuid))}  }",
+  "results": {
+    "vars": [
+      "t1_major",
+      "t1_age"
+    ],
+    "rows": [
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "26",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "17",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "16",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "17",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "27",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "600",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "540",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "17",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "540",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "520",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "550",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "100",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "17",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "550",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "550",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "550",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "550",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "50",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_major": {
+          "type": "literal",
+          "value": "50",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "26",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

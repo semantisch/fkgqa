@@ -1,0 +1,2707 @@
+@prefix ns1: <http://valuenet/ontop/airports#> .
+@prefix ns2: <http://valuenet/ontop/airlines#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/airlines/uid=1> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=10> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=11> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=12> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=2> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=3> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=4> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=5> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=6> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=7> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=8> a <http://valuenet/ontop/airlines> .
+
+<http://valuenet/ontop/airlines/uid=9> a <http://valuenet/ontop/airlines> ;
+    ns2:abbreviation "Frontier" ;
+    ns2:airline "Frontier Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 9 .
+
+<http://valuenet/ontop/airports/airportcode=AAF> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ABI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ABL> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ABQ> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ABQ" ;
+    ns1:airportname "Albuquerque International" ;
+    ns1:city "Albuquerque" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ABR> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ABY> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ACV> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ADG> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ADK> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ADK" ;
+    ns1:airportname "Adak Island Ns" ;
+    ns1:city "Adak Island" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ADM> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ADM" ;
+    ns1:airportname "Ardmore Municipal Arpt" ;
+    ns1:city "Ardmore" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ADR> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ADT> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ADT" ;
+    ns1:airportname "Ada" ;
+    ns1:city "Ada" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AED> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AEL> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AET> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AEX> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AFO> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AGN> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AHD> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AHF> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AHH> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AHN> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AHT> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "AHT" ;
+    ns1:airportname "Amchitka" ;
+    ns1:city "Amchitka" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AIA> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AIB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AID> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AIK> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AIV> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AKC> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AKI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AKK> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AKO> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AKP> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALE> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALM> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALN> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ALN" ;
+    ns1:airportname "Alton" ;
+    ns1:city "Alton" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ALS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALX> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ALZ> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AMA> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AMN> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "AMN" ;
+    ns1:airportname "Gratiot Community" ;
+    ns1:city "Alma" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AMW> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "AMW" ;
+    ns1:airportname "Ames" ;
+    ns1:city "Ames" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANA> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANC> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AND> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANN> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ANN" ;
+    ns1:airportname "Annette Island" ;
+    ns1:city "Annette Island" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANP> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANQ> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANV> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANW> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ANY> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AOS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=APG> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=APN> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=APV> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AQY> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ARB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ARC> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ARX> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ARX" ;
+    ns1:airportname "Asbury Park" ;
+    ns1:city "Neptune" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ASE> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "ASE" ;
+    ns1:airportname "Aspen" ;
+    ns1:city "Aspen" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AST> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ASX> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ASY> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ATE> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ATO> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ATS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ATW> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AUK> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AXB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AXG> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AXN> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AXS> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "AXS" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Altus" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AXX> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=AYZ> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "AYZ" ;
+    ns1:airportname "Zahns" ;
+    ns1:city "Amityville" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=CAK> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=CVO> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=DYS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=EDF> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=ESF> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=HMN> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=JLH> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=KKI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=KQA> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=LTS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=MMI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=MRI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=NAB> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=NDV> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=NGZ> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=OTS> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=QAW> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=RFK> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=RLI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=TDW> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "TDW" ;
+    ns1:airportname "Tradewind" ;
+    ns1:city "Amarillo" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=VJI> a <http://valuenet/ontop/airports> .
+
+<http://valuenet/ontop/airports/airportcode=WKK> a <http://valuenet/ontop/airports> ;
+    ns1:airportcode "WKK" ;
+    ns1:airportname "Aleknagik" ;
+    ns1:city "Aleknagik" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1000> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1001> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1040> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1041> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1070> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1071> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1116> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1117> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1128> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1129> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1136> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1137> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1144> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1145> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1172> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1173> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1182> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1183> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1210> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1211> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1256> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1257> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1298> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1299> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1314> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1315> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1330> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1331> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1356> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1357> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1390> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1391> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1426> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1427> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=144> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=145> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1476> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=1477> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=174> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=175> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=218> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=219> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=224> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=225> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=264> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=265> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=310> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=311> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=336> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=337> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=352> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=353> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=382> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=383> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=408> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=409> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=430> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=431> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=468> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=469> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=512> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=513> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=54> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=55> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=562> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=563> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=6> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=600> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=601> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=602> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=603> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=646> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=647> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=650> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=651> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=66> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=67> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=7> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=700> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=701> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=736> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=737> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=784> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=785> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=820> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=821> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=826> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=827> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=858> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=859> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=890> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=891> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=928> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=929> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=934> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=935> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=98> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=982> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=983> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=10;flightno=99> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1012> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1013> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1022> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1023> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1060> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1061> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1078> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1079> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=110> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=111> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1112> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1113> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1136> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1137> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1178> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=1179> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=134> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=135> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=14> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=142> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=143> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=15> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=158> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=159> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=200> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=201> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=204> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=205> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=240> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=241> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=284> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=285> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=296> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=297> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=302> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=303> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=330> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=331> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=378> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=379> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=400> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=401> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=436> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=437> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=470> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=471> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=504> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=505> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=512> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=513> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=524> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=525> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=566> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=567> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=570> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=571> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=574> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=575> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=58> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=59> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=590> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=591> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=594> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=595> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=636> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=637> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=640> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=641> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=666> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=667> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=704> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=705> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=730> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=731> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=740> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=741> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=772> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=773> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=774> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=775> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=80> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=81> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=824> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=825> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=834> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=835> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=842> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=843> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=876> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=877> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=88> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=89> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=904> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=905> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=908> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=909> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=954> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=955> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=986> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=11;flightno=987> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1004> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1005> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1022> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1023> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1056> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1057> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1106> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1107> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1120> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1121> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1126> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1127> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1172> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1173> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=120> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1204> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1205> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=121> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1230> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1231> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1244> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1245> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1252> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1253> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1254> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1255> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1280> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1281> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1300> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1301> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1334> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1335> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1364> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1365> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1376> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=1377> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=156> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=157> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=206> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=207> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=208> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=209> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=234> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=235> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=264> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=265> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=284> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=285> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=312> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=313> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=326> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=327> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=368> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=369> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=402> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=403> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=42> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=424> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=425> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=43> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=450> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=451> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=490> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=491> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=540> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=541> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=584> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=585> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=614> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=615> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=650> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=651> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=690> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=691> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=728> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=729> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=748> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=749> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=766> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=767> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=778> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=779> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=80> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=81> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=820> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=821> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=834> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=835> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=850> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=851> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=890> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=891> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=924> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=925> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=946> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=947> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=956> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=957> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=970> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=12;flightno=971> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1000> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1001> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1026> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1027> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1062> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1063> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1068> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1069> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=108> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=109> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1100> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1101> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1144> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1145> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1166> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1167> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1168> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1169> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1192> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1193> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1208> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1209> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1216> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1217> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1250> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1251> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1274> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1275> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1284> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1285> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1328> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=1329> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=142> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=143> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=148> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=149> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=198> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=199> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=226> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=227> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=276> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=277> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=28> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=29> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=308> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=309> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=326> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=327> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=370> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=371> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=414> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=415> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=424> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=425> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=44> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=45> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=470> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=471> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=520> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=521> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=54> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=55> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=556> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=557> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=560> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=561> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=604> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=605> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=608> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=609> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=626> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=627> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=658> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=659> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=708> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=709> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=744> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=745> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=754> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=755> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=786> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=787> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=810> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=811> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=828> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=829> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=878> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=879> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=888> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=889> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=90> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=900> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=901> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=91> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=924> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=925> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=946> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=947> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=996> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=1;flightno=997> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1020> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1021> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1064> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1065> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1068> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1069> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1076> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1077> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1120> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1121> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1158> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1159> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1188> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1189> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1230> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1231> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=124> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1242> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1243> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=125> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1266> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1267> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1286> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1287> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1330> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1331> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1360> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1361> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1374> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1375> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1376> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=1377> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=14> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=142> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=143> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=15> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=18> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=19> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=192> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=193> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=240> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=241> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=278> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=279> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=322> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=323> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=330> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=331> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=356> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=357> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=358> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=359> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=384> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=385> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=426> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=427> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=466> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=467> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=484> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=485> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=488> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=489> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=526> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=527> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=550> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=551> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=600> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=601> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=64> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=644> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=645> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=65> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=670> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=671> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=672> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=673> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=692> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=693> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=728> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=729> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=746> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=747> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=790> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=791> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=830> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=831> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=840> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=841> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=88> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=886> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=887> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=89> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=902> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=903> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=920> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=921> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=950> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=951> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=988> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=2;flightno=989> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=100> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1000> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1001> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=101> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1010> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1011> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1040> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1041> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1070> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1071> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1094> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1095> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1140> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1141> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=118> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1186> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1187> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=119> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1190> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1191> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1226> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1227> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=126> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=127> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1270> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1271> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1274> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=1275> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=130> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=131> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=162> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=163> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=194> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=195> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=2> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=206> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=207> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=240> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=241> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=244> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=245> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=26> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=268> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=269> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=27> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=284> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=285> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=3> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=300> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=301> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=334> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=335> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=36> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=364> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=365> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=37> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=396> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=397> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=432> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=433> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=438> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=439> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=460> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=461> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=498> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=499> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=528> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=529> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=548> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=549> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=588> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=589> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=626> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=627> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=656> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=657> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=670> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=671> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=694> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=695> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=710> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=711> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=734> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=735> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=782> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=783> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=826> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=827> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=84> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=85> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=862> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=863> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=904> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=905> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=922> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=923> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=962> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=963> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=970> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=3;flightno=971> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=10> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1036> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1037> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1064> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1065> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=11> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1100> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1101> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1118> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1119> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1138> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1139> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1162> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1163> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1172> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1173> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1206> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1207> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1224> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=1225> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=136> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=137> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=166> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=167> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=168> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=169> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=200> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=201> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=226> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=227> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=260> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=261> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=264> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=265> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=296> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=297> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=32> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=33> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=34> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=340> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=341> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=35> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=358> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=359> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=378> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=379> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=384> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=385> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=430> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=431> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=436> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=437> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=478> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=479> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=510> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=511> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=544> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=545> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=546> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=547> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=558> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=559> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=56> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=564> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=565> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=57> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=582> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=583> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=604> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=605> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=62> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=624> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=625> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=626> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=627> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=63> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=666> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=667> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=716> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=717> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=742> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=743> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=750> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=751> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=784> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=785> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=832> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=833> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=838> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=839> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=870> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=871> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=902> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=903> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=94> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=946> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=947> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=95> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=990> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=4;flightno=991> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1010> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1011> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=104> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=105> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1054> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1055> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1088> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1089> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1128> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1129> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1178> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1179> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1204> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1205> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1248> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1249> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1276> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1277> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1324> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1325> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1334> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=1335> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=134> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=135> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=148> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=149> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=194> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=195> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=22> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=23> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=234> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=235> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=238> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=239> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=242> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=243> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=244> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=245> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=264> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=265> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=300> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=301> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=318> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=319> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=350> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=351> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=360> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=361> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=386> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=387> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=412> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=413> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=432> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=433> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=468> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=469> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=484> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=485> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=504> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=505> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=546> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=547> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=592> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=593> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=602> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=603> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=616> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=617> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=62> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=63> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=648> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=649> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=66> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=67> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=688> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=689> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=726> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=727> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=752> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=753> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=76> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=77> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=798> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=799> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=808> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=809> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=816> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=817> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=866> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=867> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=894> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=895> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=902> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=903> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=918> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=919> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=926> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=927> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=964> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=5;flightno=965> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1012> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1013> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1020> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1021> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1070> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1071> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1114> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1115> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=112> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=113> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1132> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1133> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1144> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1145> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1154> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1155> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1194> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=1195> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=162> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=163> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=174> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=175> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=178> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=179> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=210> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=211> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=250> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=251> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=252> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=253> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=28> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=29> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=302> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=303> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=346> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=347> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=368> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=369> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=370> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=371> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=372> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=373> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=4> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=400> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=401> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=424> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=425> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=442> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=443> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=478> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=479> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=5> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=50> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=51> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=516> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=517> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=534> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=535> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=568> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=569> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=610> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=611> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=620> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=621> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=658> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=659> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=670> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=671> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=70> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=704> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=705> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=708> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=709> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=71> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=716> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=717> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=740> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=741> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=754> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=755> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=762> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=763> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=810> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=811> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=812> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=813> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=814> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=815> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=82> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=83> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=862> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=863> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=906> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=907> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=932> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=933> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=950> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=951> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=970> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=6;flightno=971> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1030> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1031> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1070> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1071> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1080> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1081> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1096> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1097> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1118> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1119> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1126> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1127> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1138> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=1139> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=114> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=115> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=118> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=119> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=120> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=121> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=122> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=123> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=152> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=153> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=188> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=189> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=230> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=231> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=250> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=251> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=294> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=295> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=312> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=313> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=316> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=317> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=336> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=337> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=370> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=371> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=398> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=399> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=408> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=409> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=44> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=45> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=454> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=455> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=484> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=485> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=492> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=493> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=542> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=543> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=560> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=561> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=570> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=571> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=58> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=59> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=614> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=615> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=662> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=663> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=670> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=671> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=68> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=69> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=714> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=715> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=720> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=721> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=722> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=723> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=736> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=737> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=754> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=755> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=76> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=77> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=792> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=793> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=812> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=813> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=818> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=819> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=844> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=845> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=854> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=855> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=856> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=857> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=898> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=899> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=942> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=943> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=948> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=949> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=980> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=7;flightno=981> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1038> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1039> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1050> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1051> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1086> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1087> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1096> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1097> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1138> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1139> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1182> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1183> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1232> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1233> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1278> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1279> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1280> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1281> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1308> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1309> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=132> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=133> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1346> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1347> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1348> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1349> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1376> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1377> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1418> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1419> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1420> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1421> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1468> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1469> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1490> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1491> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1534> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=1535> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=170> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=171> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=174> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=175> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=210> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=211> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=246> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=247> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=292> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=293> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=336> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=337> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=372> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=373> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=42> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=420> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=421> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=43> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=468> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=469> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=512> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=513> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=536> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=537> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=542> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=543> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=576> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=577> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=588> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=589> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=604> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=605> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=640> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=641> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=652> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=653> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=670> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=671> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=714> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=715> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=726> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=727> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=736> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=737> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=752> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=753> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=792> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=793> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=832> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=833> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=836> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=837> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=872> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=873> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=88> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=89> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=908> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=909> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=956> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=957> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=994> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=8;flightno=995> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1006> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1007> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1026> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1027> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1044> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1045> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1060> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1061> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1090> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1091> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1114> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1115> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1150> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1151> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1188> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1189> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=12> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=120> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=121> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1228> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1229> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1260> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1261> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1286> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=1287> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=13> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=158> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=159> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=178> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=179> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=224> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=225> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=230> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=231> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=270> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=271> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=278> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=279> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=312> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=313> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=342> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=343> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=384> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=385> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=390> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=391> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=422> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=423> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=468> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=469> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=486> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=487> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=536> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=537> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=580> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=581> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=616> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=617> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=62> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=622> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=623> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=628> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=629> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=63> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=634> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=635> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=646> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=647> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=654> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=655> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=680> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=681> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=692> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=693> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=722> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=723> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=746> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=747> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=748> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=749> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=78> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=780> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=781> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=79> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=828> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=829> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=84> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=85> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=876> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=877> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=882> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=883> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=892> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=893> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=894> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=895> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=942> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=943> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=968> a <http://valuenet/ontop/flights> .
+
+<http://valuenet/ontop/flights/airline=9;flightno=969> a <http://valuenet/ontop/flights> .
+

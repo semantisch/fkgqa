@@ -1,0 +1,63 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r4",
+        "r10",
+        "r12",
+        "r16",
+        "r22",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/country",
+        "vert:http://valuenet/ontop/city#ref-countrycode",
+        "sem:http://valuenet/ontop/country",
+        "sem:http://valuenet/ontop/countrylanguage",
+        "horiz:http://valuenet/ontop/city",
+        "horiz:http://valuenet/ontop/countrylanguage"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r11",
+        "r12",
+        "r16",
+        "r22",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/country",
+        "sem:http://valuenet/ontop/city",
+        "sem:http://valuenet/ontop/country",
+        "sem:http://valuenet/ontop/countrylanguage",
+        "horiz:http://valuenet/ontop/city",
+        "horiz:http://valuenet/ontop/countrylanguage"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r4",
+        "r9",
+        "r12",
+        "r16",
+        "r22",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/country",
+        "vert:http://valuenet/ontop/city#name",
+        "sem:http://valuenet/ontop/country",
+        "sem:http://valuenet/ontop/countrylanguage",
+        "horiz:http://valuenet/ontop/city",
+        "horiz:http://valuenet/ontop/countrylanguage"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

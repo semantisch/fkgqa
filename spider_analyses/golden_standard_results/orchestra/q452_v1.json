@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 452,
+  "question_version": 1,
+  "question": "Show the record companies shared by orchestras founded before 2003 and after 2003.",
+  "query": "select distinct ?t1_record_company where { ?t1 a :orchestra . ?t1 :orchestra\\#record_company ?t1_record_company . ?t1 :orchestra\\#year_of_founded ?t1_year_of_founded . FILTER(?t1_year_of_founded < 2003) . FILTER (?t1_record_company in (?t2_record_company)) .   ?t2 a :orchestra . ?t2 :orchestra\\#record_company ?t2_record_company . ?t2 :orchestra\\#year_of_founded ?t2_year_of_founded .  FILTER(?t2_year_of_founded > 2003) .             }",
+  "results": {
+    "vars": [
+      "t1_record_company"
+    ],
+    "rows": []
+  }
+}

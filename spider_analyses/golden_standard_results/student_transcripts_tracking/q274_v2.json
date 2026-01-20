@@ -1,0 +1,32 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 274,
+  "question_version": 2,
+  "question": "What is the name and id of the department with the most number of degrees ?",
+  "query": "SELECT ?T1_department_name (count( *) as ?aggregation_all) ?T2_department_id WHERE { ?T1 a :departments . ?T2 a :degree_programs . ?T2 :degree_programs\\#ref-department_id ?T1 .  ?T1 :departments\\#department_name ?T1_department_name . ?T2 :degree_programs\\#department_id ?T2_department_id .        } GROUP BY ?T1_department_name ?T2_department_id  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_department_name",
+      "aggregation_all",
+      "T2_department_id"
+    ],
+    "rows": [
+      {
+        "T1_department_name": {
+          "type": "literal",
+          "value": "statistics"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_department_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

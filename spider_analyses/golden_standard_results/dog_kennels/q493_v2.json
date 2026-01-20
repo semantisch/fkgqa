@@ -1,0 +1,20 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 493,
+  "question_version": 2,
+  "question": "Give me the description of the treatment type whose total cost is the lowest.",
+  "query": "select ?t1_treatment_type_description where { ?t1 a :treatment_types . ?t2 a :treatments . ?t2 :treatments\\#ref-treatment_type_code ?t1 .  ?t1 :treatment_types\\#treatment_type_description ?t1_treatment_type_description . ?t2 :treatments\\#cost_of_treatment ?t2_cost_of_treatment .        } group by ?t1_treatment_type_description  order by asc (sum( ?t2_cost_of_treatment) ) limit 1",
+  "results": {
+    "vars": [
+      "t1_treatment_type_description"
+    ],
+    "rows": [
+      {
+        "t1_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      }
+    ]
+  }
+}

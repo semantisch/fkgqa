@@ -1,0 +1,11 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:orchestra:shard5.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 0 ;
+    void:distinctSubjects 0 ;
+    void:entities 0 ;
+    void:properties 0 ;
+    void:triples 0 .
+

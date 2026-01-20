@@ -1,0 +1,80 @@
+{
+  "kg": "tvshow",
+  "query_id": 338,
+  "question_version": 1,
+  "question": "find the id of tv channels that do not play any cartoon directed by Ben Jones.",
+  "query": "SELECT distinct?col1 WHERE { { SELECT (?T1_id as ?col1) WHERE { ?T1 a :tv_channel . ?T1 :tv_channel\\#id ?T1_id .   }}  MINUS {SELECT (?T2_channel as ?col1) WHERE { ?T2 a :cartoon . ?T2 :cartoon\\#channel ?T2_channel . ?T2 :cartoon\\#directed_by ?T2_directed_by . FILTER(?T2_directed_by = 'Ben Jones') .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "701"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "703"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "705"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "706"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "708"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "709"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "713"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "714"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "715"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "717"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "719"
+        }
+      }
+    ]
+  }
+}

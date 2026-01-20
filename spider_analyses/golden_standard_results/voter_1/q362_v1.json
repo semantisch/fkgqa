@@ -1,0 +1,76 @@
+{
+  "kg": "voter_1",
+  "query_id": 362,
+  "question_version": 1,
+  "question": "List the vote ids, phone numbers and states of all votes.",
+  "query": "SELECT ?T1_vote_id ?T1_phone_number ?T1_state WHERE { ?T1 a :votes . ?T1 :votes\\#vote_id ?T1_vote_id . ?T1 :votes\\#phone_number ?T1_phone_number . ?T1 :votes\\#state ?T1_state .        }",
+  "results": {
+    "vars": [
+      "T1_vote_id",
+      "T1_phone_number",
+      "T1_state"
+    ],
+    "rows": [
+      {
+        "T1_vote_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_phone_number": {
+          "type": "literal",
+          "value": "6209222712"
+        },
+        "T1_state": {
+          "type": "literal",
+          "value": "CA"
+        }
+      },
+      {
+        "T1_vote_id": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_phone_number": {
+          "type": "literal",
+          "value": "7148407040"
+        },
+        "T1_state": {
+          "type": "literal",
+          "value": "NY"
+        }
+      },
+      {
+        "T1_vote_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_phone_number": {
+          "type": "literal",
+          "value": "7182887233"
+        },
+        "T1_state": {
+          "type": "literal",
+          "value": "NY"
+        }
+      },
+      {
+        "T1_vote_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_phone_number": {
+          "type": "literal",
+          "value": "5112677315"
+        },
+        "T1_state": {
+          "type": "literal",
+          "value": "NJ"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Student-related administrative information capturing mailing addresses alongside basic course catalog details.

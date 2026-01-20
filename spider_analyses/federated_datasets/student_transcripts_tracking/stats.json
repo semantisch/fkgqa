@@ -1,0 +1,68 @@
+{
+  "kg": "student_transcripts_tracking",
+  "input_ttl": "dev_set_clean/materialized_triples/student_transcripts_tracking.ttl",
+  "total_triples": 1035,
+  "shards_total_triples": 1035,
+  "shards": {
+    "1": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 190
+    },
+    "2": {
+      "rule": "horiz:http://valuenet/ontop/addresses",
+      "triple_count": 18
+    },
+    "3": {
+      "rule": "horiz:http://valuenet/ontop/courses",
+      "triple_count": 7
+    },
+    "4": {
+      "rule": "vert:http://valuenet/ontop/courses#course_name",
+      "triple_count": 17
+    },
+    "5": {
+      "rule": "vert:http://valuenet/ontop/degree_programs#department_id",
+      "triple_count": 33
+    },
+    "6": {
+      "rule": "vert:http://valuenet/ontop/departments#department_name",
+      "triple_count": 19
+    },
+    "7": {
+      "rule": "vert:http://valuenet/ontop/degree_programs#degree_summary_name",
+      "triple_count": 26
+    },
+    "8": {
+      "rule": "vert:http://valuenet/ontop/sections#section_name",
+      "triple_count": 17
+    },
+    "9": {
+      "rule": "vert:http://valuenet/ontop/semesters#semester_id",
+      "triple_count": 33
+    },
+    "10": {
+      "rule": "sem:http://valuenet/ontop/students",
+      "triple_count": 212
+    },
+    "11": {
+      "rule": "vert:http://valuenet/ontop/transcripts#transcript_date",
+      "triple_count": 16
+    },
+    "12": {
+      "rule": "horiz:http://valuenet/ontop/students",
+      "triple_count": 9
+    },
+    "13": {
+      "rule": "horiz:http://valuenet/ontop/transcripts",
+      "triple_count": 10
+    },
+    "14": {
+      "rule": "horiz:http://valuenet/ontop/transcript_contents",
+      "triple_count": 23
+    }
+  },
+  "base_shard": {
+    "triple_count": 405,
+    "path": "shard_base.ttl"
+  }
+}

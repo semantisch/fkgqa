@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 71,
+  "question_version": 2,
+  "question": "What is the average edispl for all volvos?",
+  "query": "select (avg( ?t1_edispl) as ?aggregation_t1_edispl_65 ) where { ?t1 a :cars_data . ?t2 a :car_names . ?t1 :cars_data\\#ref-id ?t2 .  ?t1 :cars_data\\#edispl ?t1_edispl . ?t2 :car_names\\#model ?t2_model . FILTER(?t2_model = 'volvo') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_edispl_65"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_edispl_65": {
+          "type": "literal",
+          "value": "133.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

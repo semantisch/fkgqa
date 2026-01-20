@@ -1,0 +1,53 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:course_teach:shard_base.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/course> ;
+            void:distinctObjects 31 ;
+            void:distinctSubjects 10 ;
+            void:properties 4 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 10 ;
+                    void:property rdf:type ;
+                    void:triples 10 ],
+                [ void:distinctObjects 10 ;
+                    void:distinctSubjects 10 ;
+                    void:property <http://valuenet/ontop/course#course_id> ;
+                    void:triples 10 ],
+                [ void:distinctObjects 10 ;
+                    void:distinctSubjects 10 ;
+                    void:property <http://valuenet/ontop/course#course> ;
+                    void:triples 10 ],
+                [ void:distinctObjects 10 ;
+                    void:distinctSubjects 10 ;
+                    void:property <http://valuenet/ontop/course#staring_date> ;
+                    void:triples 10 ] ;
+            void:triples 40 ] ;
+    void:classes 1 ;
+    void:distinctObjects 31 ;
+    void:distinctSubjects 10 ;
+    void:entities 10 ;
+    void:exampleResource <http://valuenet/ontop/course/course_id=7> ;
+    void:properties 4 ;
+    void:propertyPartition [ void:distinctObjects 10 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/course#course_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 10 ;
+            void:property rdf:type ;
+            void:triples 10 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/course#staring_date> ;
+            void:triples 10 ],
+        [ void:distinctObjects 10 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/course#course> ;
+            void:triples 10 ] ;
+    void:triples 40 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/course#>,
+        rdf: .
+

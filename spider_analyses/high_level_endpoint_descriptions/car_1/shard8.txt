@@ -1,0 +1,1 @@
+A catalog of automobile makes and model variants with links to a standardized model reference and a minimal geographic tagging component.

@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 390,
+  "question_version": 2,
+  "question": "What is the number of distinct languages used around the world?",
+  "query": "select distinct (count(distinct ?t1_language) as ?aggregation_t1_language_142 ) where { ?t1 a :countrylanguage . ?t1 :countrylanguage\\#language ?t1_language .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_language_142"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_language_142": {
+          "type": "literal",
+          "value": "457",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kg": "poker_player",
+  "ttl": "dev_set_clean/materialized_triples/poker_player.ttl",
+  "triples": 82,
+  "distinct_subjects": 12,
+  "distinct_objects": 55,
+  "classes": 2,
+  "properties": 13,
+  "class_partitions": 2,
+  "property_partitions": 13,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/people#",
+    "http://valuenet/ontop/poker_player#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

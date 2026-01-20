@@ -1,0 +1,32 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 182,
+  "question_version": 2,
+  "question": "What are the paragraph texts for the document with the name 'Customer reviews'?",
+  "query": "select ?t1_paragraph_text where { ?t1 a :paragraphs . ?t2 a :documents . ?t1 :paragraphs\\#ref-document_id ?t2 .  ?t1 :paragraphs\\#paragraph_text ?t1_paragraph_text . ?t2 :documents\\#document_name ?t2_document_name . FILTER(?t2_document_name = 'Customer reviews') .        }",
+  "results": {
+    "vars": [
+      "t1_paragraph_text"
+    ],
+    "rows": [
+      {
+        "t1_paragraph_text": {
+          "type": "literal",
+          "value": "Korea"
+        }
+      },
+      {
+        "t1_paragraph_text": {
+          "type": "literal",
+          "value": "Ukraine"
+        }
+      },
+      {
+        "t1_paragraph_text": {
+          "type": "literal",
+          "value": "Korea"
+        }
+      }
+    ]
+  }
+}

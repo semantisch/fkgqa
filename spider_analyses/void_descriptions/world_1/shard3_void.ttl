@@ -1,0 +1,199 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:world_1:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/country> ;
+            void:distinctObjects 2526 ;
+            void:distinctSubjects 239 ;
+            void:properties 16 ;
+            void:propertyPartition [ void:distinctObjects 178 ;
+                    void:distinctSubjects 178 ;
+                    void:property <http://valuenet/ontop/country#gnpold> ;
+                    void:triples 178 ],
+                [ void:distinctObjects 232 ;
+                    void:distinctSubjects 232 ;
+                    void:property <http://valuenet/ontop/country#capital> ;
+                    void:triples 232 ],
+                [ void:distinctObjects 25 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#region> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 179 ;
+                    void:distinctSubjects 238 ;
+                    void:property <http://valuenet/ontop/country#headofstate> ;
+                    void:triples 238 ],
+                [ void:distinctObjects 239 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#name> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 239 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#localname> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 239 ;
+                    void:property rdf:type ;
+                    void:triples 239 ],
+                [ void:distinctObjects 35 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#governmentform> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 160 ;
+                    void:distinctSubjects 222 ;
+                    void:property <http://valuenet/ontop/country#lifeexpectancy> ;
+                    void:triples 222 ],
+                [ void:distinctObjects 226 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#population> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 214 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#gnp> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 7 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#continent> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 88 ;
+                    void:distinctSubjects 192 ;
+                    void:property <http://valuenet/ontop/country#indepyear> ;
+                    void:triples 192 ],
+                [ void:distinctObjects 239 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#code2> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 239 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#code> ;
+                    void:triples 239 ],
+                [ void:distinctObjects 238 ;
+                    void:distinctSubjects 239 ;
+                    void:property <http://valuenet/ontop/country#surfacearea> ;
+                    void:triples 239 ] ;
+            void:triples 3691 ],
+        [ void:class <http://valuenet/ontop/city> ;
+            void:distinctObjects 2431 ;
+            void:distinctSubjects 644 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 644 ;
+                    void:distinctSubjects 644 ;
+                    void:property <http://valuenet/ontop/city#id> ;
+                    void:triples 644 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 644 ;
+                    void:property rdf:type ;
+                    void:triples 644 ],
+                [ void:distinctObjects 396 ;
+                    void:distinctSubjects 644 ;
+                    void:property <http://valuenet/ontop/city#district> ;
+                    void:triples 644 ],
+                [ void:distinctObjects 639 ;
+                    void:distinctSubjects 644 ;
+                    void:property <http://valuenet/ontop/city#population> ;
+                    void:triples 644 ],
+                [ void:distinctObjects 111 ;
+                    void:distinctSubjects 644 ;
+                    void:property <http://valuenet/ontop/city#countrycode> ;
+                    void:triples 644 ],
+                [ void:distinctObjects 640 ;
+                    void:distinctSubjects 644 ;
+                    void:property <http://valuenet/ontop/city#name> ;
+                    void:triples 644 ] ;
+            void:triples 3864 ] ;
+    void:classes 2 ;
+    void:distinctObjects 4787 ;
+    void:distinctSubjects 883 ;
+    void:entities 883 ;
+    void:exampleResource <http://valuenet/ontop/city/id=3327> ;
+    void:properties 21 ;
+    void:propertyPartition [ void:distinctObjects 239 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#code2> ;
+            void:triples 239 ],
+        [ void:distinctObjects 639 ;
+            void:distinctSubjects 644 ;
+            void:property <http://valuenet/ontop/city#population> ;
+            void:triples 644 ],
+        [ void:distinctObjects 160 ;
+            void:distinctSubjects 222 ;
+            void:property <http://valuenet/ontop/country#lifeexpectancy> ;
+            void:triples 222 ],
+        [ void:distinctObjects 25 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#region> ;
+            void:triples 239 ],
+        [ void:distinctObjects 640 ;
+            void:distinctSubjects 644 ;
+            void:property <http://valuenet/ontop/city#name> ;
+            void:triples 644 ],
+        [ void:distinctObjects 178 ;
+            void:distinctSubjects 178 ;
+            void:property <http://valuenet/ontop/country#gnpold> ;
+            void:triples 178 ],
+        [ void:distinctObjects 239 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#code> ;
+            void:triples 239 ],
+        [ void:distinctObjects 111 ;
+            void:distinctSubjects 644 ;
+            void:property <http://valuenet/ontop/city#countrycode> ;
+            void:triples 644 ],
+        [ void:distinctObjects 226 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#population> ;
+            void:triples 239 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#continent> ;
+            void:triples 239 ],
+        [ void:distinctObjects 88 ;
+            void:distinctSubjects 192 ;
+            void:property <http://valuenet/ontop/country#indepyear> ;
+            void:triples 192 ],
+        [ void:distinctObjects 239 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#localname> ;
+            void:triples 239 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 883 ;
+            void:property rdf:type ;
+            void:triples 883 ],
+        [ void:distinctObjects 35 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#governmentform> ;
+            void:triples 239 ],
+        [ void:distinctObjects 232 ;
+            void:distinctSubjects 232 ;
+            void:property <http://valuenet/ontop/country#capital> ;
+            void:triples 232 ],
+        [ void:distinctObjects 396 ;
+            void:distinctSubjects 644 ;
+            void:property <http://valuenet/ontop/city#district> ;
+            void:triples 644 ],
+        [ void:distinctObjects 238 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#surfacearea> ;
+            void:triples 239 ],
+        [ void:distinctObjects 179 ;
+            void:distinctSubjects 238 ;
+            void:property <http://valuenet/ontop/country#headofstate> ;
+            void:triples 238 ],
+        [ void:distinctObjects 644 ;
+            void:distinctSubjects 644 ;
+            void:property <http://valuenet/ontop/city#id> ;
+            void:triples 644 ],
+        [ void:distinctObjects 239 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#name> ;
+            void:triples 239 ],
+        [ void:distinctObjects 214 ;
+            void:distinctSubjects 239 ;
+            void:property <http://valuenet/ontop/country#gnp> ;
+            void:triples 239 ] ;
+    void:triples 7555 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/city#>,
+        <http://valuenet/ontop/country#>,
+        rdf: .
+

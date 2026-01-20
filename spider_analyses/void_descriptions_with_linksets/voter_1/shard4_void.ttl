@@ -1,0 +1,69 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:voter_1:shard4.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 92 ;
+    void:distinctSubjects 63 ;
+    void:entities 63 ;
+    void:exampleResource <http://valuenet/ontop/area_code_state/area_code=318> ;
+    void:properties 2 ;
+    void:propertyPartition [ void:distinctObjects 29 ;
+            void:distinctSubjects 63 ;
+            void:property <http://valuenet/ontop/area_code_state#state> ;
+            void:triples 63 ],
+        [ void:distinctObjects 63 ;
+            void:distinctSubjects 63 ;
+            void:property <http://valuenet/ontop/area_code_state#area_code> ;
+            void:triples 63 ] ;
+    void:triples 126 ;
+    void:vocabulary <http://valuenet/ontop/area_code_state#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 16 ;
+    void:distinctSubjects 44 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#state> ;
+    void:objectsTarget <urn:void:voter_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 44 .
+
+[] a void:Linkset ;
+    void:distinctObjects 18 ;
+    void:distinctSubjects 47 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#state> ;
+    void:objectsTarget <urn:void:voter_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 47 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 44 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#state> ;
+    void:objectsTarget <urn:void:voter_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 44 .
+
+[] a void:Linkset ;
+    void:distinctObjects 19 ;
+    void:distinctSubjects 45 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#state> ;
+    void:objectsTarget <urn:void:voter_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 45 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#area_code> ;
+    void:objectsTarget <urn:void:voter_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 13 ;
+    void:linkPredicate <http://valuenet/ontop/area_code_state#state> ;
+    void:objectsTarget <urn:void:voter_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:voter_1:shard4.ttl> ;
+    void:triples 13 .
+

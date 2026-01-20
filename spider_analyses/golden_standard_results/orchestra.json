@@ -1,0 +1,12 @@
+{
+  "kg": "orchestra",
+  "ttl": "dev_set_clean/materialized_triples/orchestra.ttl",
+  "triples": 0,
+  "distinct_subjects": 0,
+  "distinct_objects": 0,
+  "classes": 0,
+  "properties": 0,
+  "class_partitions": 0,
+  "property_partitions": 0,
+  "vocabularies": []
+}

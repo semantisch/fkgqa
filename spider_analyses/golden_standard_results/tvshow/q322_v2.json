@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 322,
+  "question_version": 2,
+  "question": "What is the title of all the cartools that are on the TV Channel with the series name 'Sky Radio'?",
+  "query": "select ?t1_title where { ?t1 a :cartoon . ?t2 a :tv_channel . ?t1 :cartoon\\#ref-channel ?t2 .  ?t1 :cartoon\\#title ?t1_title . ?t2 :tv_channel\\#series_name ?t2_series_name . FILTER(?t2_series_name = 'Sky Radio') .        }",
+  "results": {
+    "vars": [
+      "t1_title"
+    ],
+    "rows": [
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Rise of the Blue Beetle!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Return of the Fearsome Fangs!"
+        }
+      }
+    ]
+  }
+}

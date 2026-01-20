@@ -1,0 +1,59 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 170,
+  "question_version": 2,
+  "question": "What are the different template type codes, and how many documents use each type?",
+  "query": "select ?t1_template_type_code (count( *) as ?aggregation_all) where { ?t1 a :templates . ?t2 a :documents . ?t2 :documents\\#ref-template_id ?t1 .  ?t1 :templates\\#template_type_code ?t1_template_type_code .        } group by ?t1_template_type_code",
+  "results": {
+    "vars": [
+      "t1_template_type_code",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

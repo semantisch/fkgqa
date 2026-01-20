@@ -1,0 +1,32 @@
+{
+  "kg": "concert_singer",
+  "query_id": 13,
+  "question_version": 1,
+  "question": "Show the stadium name and capacity with most number of concerts in year 2014 or after.",
+  "query": "select ?t1_name (count( *) as ?aggregation_all) ?t1_capacity where { ?t1 a :stadium . ?t2 a :concert . ?t2 :concert\\#ref-stadium_id ?t1 .  ?t1 :stadium\\#name ?t1_name . ?t1 :stadium\\#capacity ?t1_capacity . ?t2 :concert\\#year ?t2_year . FILTER(?t2_year >= '2014') .        } group by ?t1_name ?t1_capacity  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_name",
+      "aggregation_all",
+      "t1_capacity"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Somerset Park"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_capacity": {
+          "type": "literal",
+          "value": "11998",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

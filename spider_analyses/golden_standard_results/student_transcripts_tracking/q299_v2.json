@@ -1,0 +1,14 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 299,
+  "question_version": 2,
+  "question": "What is the earliest date of a transcript release, and what details can you tell me?",
+  "query": "SELECT ?T1_transcript_date ?T1_other_details WHERE { ?T1 a :transcripts . ?T1 :transcripts\\#transcript_date ?T1_transcript_date . ?T1 :transcripts\\#other_details ?T1_other_details . ?T1 :transcripts\\#transcript_date ?T1_transcript_date .        }   ORDER BY ASC (?T1_transcript_date) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_transcript_date",
+      "T1_other_details"
+    ],
+    "rows": []
+  }
+}

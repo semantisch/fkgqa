@@ -1,0 +1,17 @@
+{
+  "kg": "singer",
+  "ttl": "dev_set_clean/materialized_triples/singer.ttl",
+  "triples": 104,
+  "distinct_subjects": 16,
+  "distinct_objects": 63,
+  "classes": 2,
+  "properties": 12,
+  "class_partitions": 2,
+  "property_partitions": 12,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/singer#",
+    "http://valuenet/ontop/song#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

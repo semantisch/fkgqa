@@ -1,0 +1,61 @@
+@prefix ns1: <http://valuenet/ontop/singer_in_concert#> .
+@prefix ns2: <http://valuenet/ontop/concert#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=2> ns1:concert_id 1 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=1> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=2> ;
+    ns1:singer_id 2 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=3> ns1:concert_id 1 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=1> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=3> ;
+    ns1:singer_id 3 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=5> ns1:concert_id 1 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=1> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=5> ;
+    ns1:singer_id 5 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=2;singer_id=3> ns1:concert_id 2 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=2> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=3> ;
+    ns1:singer_id 3 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=2;singer_id=6> ns1:concert_id 2 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=2> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=6> ;
+    ns1:singer_id 6 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=3;singer_id=5> ns1:concert_id 3 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=3> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=5> ;
+    ns1:singer_id 5 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=4;singer_id=4> ns1:concert_id 4 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=4> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=4> ;
+    ns1:singer_id 4 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=5;singer_id=3> ns1:concert_id 5 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=5> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=3> ;
+    ns1:singer_id 3 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=5;singer_id=6> ns1:concert_id 5 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=5> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=6> ;
+    ns1:singer_id 6 .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=6;singer_id=2> ns1:concert_id 6 ;
+    ns1:ref-concert_id <http://valuenet/ontop/concert/concert_id=6> ;
+    ns1:ref-singer_id <http://valuenet/ontop/singer/singer_id=2> ;
+    ns1:singer_id 2 .
+
+<http://valuenet/ontop/concert/concert_id=1> ns2:concert_id 1 ;
+    ns2:concert_name "Auditions" ;
+    ns2:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=1> ;
+    ns2:stadium_id 1 ;
+    ns2:theme "Free choice" ;
+    ns2:year "2014" .
+

@@ -1,0 +1,26 @@
+{
+  "kg": "concert_singer",
+  "query_id": 14,
+  "question_version": 2,
+  "question": "What is the year that had the most concerts?",
+  "query": "select ?t1_year (count( *) as ?aggregation_all) where { ?t1 a :concert . ?t1 :concert\\#year ?t1_year .        } group by ?t1_year  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_year",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "2014"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

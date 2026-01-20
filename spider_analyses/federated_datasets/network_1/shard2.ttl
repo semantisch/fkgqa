@@ -1,0 +1,93 @@
+
+<http://valuenet/ontop/friend/student_id=1101;friend_id=1641> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1247;friend_id=1501> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1247;friend_id=1911> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1304;friend_id=1661> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1316;friend_id=1934> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1381;friend_id=1247> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1468;friend_id=1101> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1468;friend_id=1641> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1501;friend_id=1934> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1510;friend_id=1381> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1510;friend_id=1689> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1661;friend_id=1025> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1689;friend_id=1709> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1689;friend_id=1782> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1709;friend_id=1247> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1304> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1316> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1468> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1911;friend_id=1501> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/friend/student_id=1934;friend_id=1304> a <http://valuenet/ontop/friend> .
+
+<http://valuenet/ontop/highschooler/id=1025> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1101> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1247> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1304> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1316> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1381> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1468> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1501> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1510> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1641> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1661> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1689> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1709> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1782> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1911> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/highschooler/id=1934> a <http://valuenet/ontop/highschooler> .
+
+<http://valuenet/ontop/likes/student_id=1025;liked_id=1101> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1247;liked_id=1468> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1316;liked_id=1304> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1501;liked_id=1934> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1641;liked_id=1468> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1689;liked_id=1709> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1709;liked_id=1689> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1782;liked_id=1709> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1911;liked_id=1247> a <http://valuenet/ontop/likes> .
+
+<http://valuenet/ontop/likes/student_id=1934;liked_id=1501> a <http://valuenet/ontop/likes> .
+

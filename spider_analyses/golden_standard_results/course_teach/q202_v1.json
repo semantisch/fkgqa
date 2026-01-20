@@ -1,0 +1,26 @@
+{
+  "kg": "course_teach",
+  "query_id": 202,
+  "question_version": 1,
+  "question": "Show the name of the teacher for the math course.",
+  "query": "select ?t1_name where { ?t1 a :teacher . ?t3 a :course_arrange . ?t3 :course_arrange\\#ref-teacher_id ?t1 .  ?t1 :teacher\\#name ?t1_name . ?t2 :course\\#course_id ?t2_course_id . ?t2 :course\\#course ?t2_course . ?t2 a :course . ?t3 :course_arrange\\#ref-course_id ?t2 .  ?t1 :teacher\\#name ?t1_name . ?t2 :course\\#course_id ?t2_course_id . ?t2 :course\\#course ?t2_course . FILTER(?t2_course = 'Math') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Vicente Carretero"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kearsley Brown"
+        }
+      }
+    ]
+  }
+}

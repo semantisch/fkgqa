@@ -1,0 +1,44 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 140,
+  "question_version": 2,
+  "question": "What are the names of the employees who never received any evaluation?",
+  "query": "select ?t1_name where { ?t1 a :employee . ?t1 :employee\\#name ?t1_name . ?t1 :employee\\#employee_id ?t1_employee_id .     Filter not exists {{select ?t22_employee_id where { ?t22 a :evaluation . ?t22 :evaluation\\#employee_id ?t22_employee_id .        }    } FILTER (?t1_employee_id in (?t22_employee_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mark Regan"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tim Payne"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Andrew Sheridan"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Phil Vickery"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Steve Borthwick"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/courses#> .
+@prefix ns3: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=13> ns1:address_id 13 ;
+    ns1:city "New Clemensburgh" ;
+    ns1:country "Samoa" ;
+    ns1:line_1 "492 Wilkinson Route" ;
+    ns1:line_2 "Suite 865" ;
+    ns1:state_province_county "Florida" ;
+    ns1:zip_postcode "386" .
+
+<http://valuenet/ontop/courses/course_id=4> ns2:course_description "k" ;
+    ns2:course_id 4 .
+
+<http://valuenet/ontop/transcripts/transcript_id=11> ns3:transcript_id 11 .
+

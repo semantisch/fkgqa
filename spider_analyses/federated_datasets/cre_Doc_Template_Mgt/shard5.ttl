@@ -1,0 +1,48 @@
+@prefix ns1: <http://valuenet/ontop/paragraphs#> .
+@prefix ns2: <http://valuenet/ontop/templates#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=1104059> ns1:document_id 3830 ;
+    ns1:paragraph_id 1104059 ;
+    ns1:paragraph_text "Senegal" ;
+    ns1:ref-document_id <http://valuenet/ontop/documents/document_id=3830> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=280120913> ns1:document_id 2394 ;
+    ns1:paragraph_id 280120913 ;
+    ns1:paragraph_text "Ukraine" ;
+    ns1:ref-document_id <http://valuenet/ontop/documents/document_id=2394> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=3708> ns1:document_id 33930 ;
+    ns1:paragraph_id 3708 ;
+    ns1:paragraph_text "UK" ;
+    ns1:ref-document_id <http://valuenet/ontop/documents/document_id=33930> .
+
+<http://valuenet/ontop/paragraphs/paragraph_id=946335436> ns1:document_id 3540024 ;
+    ns1:paragraph_id 946335436 ;
+    ns1:paragraph_text "Papua New Guinea" ;
+    ns1:ref-document_id <http://valuenet/ontop/documents/document_id=3540024> .
+
+<http://valuenet/ontop/templates/template_id=20> ns2:date_effective_from "1986-11-14T12:20:18"^^xsd:dateTime ;
+    ns2:date_effective_to "2008-08-08T18:36:43"^^xsd:dateTime ;
+    ns2:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns2:template_details "" ;
+    ns2:template_id 20 ;
+    ns2:template_type_code "BK" ;
+    ns2:version_number 6 .
+
+<http://valuenet/ontop/templates/template_id=23> ns2:date_effective_from "1979-12-24T10:28:16"^^xsd:dateTime ;
+    ns2:date_effective_to "2000-10-22T11:57:12"^^xsd:dateTime ;
+    ns2:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns2:template_details "" ;
+    ns2:template_id 23 ;
+    ns2:template_type_code "BK" ;
+    ns2:version_number 2 .
+
+<http://valuenet/ontop/templates/template_id=7> ns2:date_effective_from "1993-10-07T02:33:04"^^xsd:dateTime ;
+    ns2:date_effective_to "1975-07-16T04:52:10"^^xsd:dateTime ;
+    ns2:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PPT> ;
+    ns2:template_details "" ;
+    ns2:template_id 7 ;
+    ns2:template_type_code "PPT" ;
+    ns2:version_number 8 .
+

@@ -1,0 +1,1 @@
+Student enrollment records capturing personal contact details and registration timelines along with basic course metadata.

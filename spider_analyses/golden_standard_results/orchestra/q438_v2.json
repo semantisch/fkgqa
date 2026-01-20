@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 438,
+  "question_version": 2,
+  "question": "Return the record companies of orchestras, sorted descending by the years in which they were founded.",
+  "query": "select ?t1_record_company where { ?t1 a :orchestra . ?t1 :orchestra\\#record_company ?t1_record_company . ?t1 :orchestra\\#year_of_founded ?t1_year_of_founded .        }  order by desc (?t1_year_of_founded)",
+  "results": {
+    "vars": [
+      "t1_record_company"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 107,
+  "question_version": 1,
+  "question": "How many flights depart from City 'Aberdeen' and have destination City 'Ashley'?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :flights . ?t2 a :airports . ?t1 :flights\\#ref-destairport ?t2 .  ?t2 :airports\\#city ?t2_city . ?t2 :airports\\#city ?t2_city . FILTER(?t2_city = 'Ashley' && ?t2_city = 'Aberdeen') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

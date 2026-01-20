@@ -1,0 +1,15 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 517,
+  "question_version": 2,
+  "question": "What are the dog name, age and weight of the dogs that were abandoned? Note that 1 stands for yes, and 0 stands for no in the tables.",
+  "query": "SELECT ?T1_name ?T1_age ?T1_weight WHERE { ?T1 a :dogs . ?T1 :dogs\\#name ?T1_name . ?T1 :dogs\\#age ?T1_age . ?T1 :dogs\\#weight ?T1_weight . ?T1 :dogs\\#abandoned_yn ?T1_abandoned_yn . FILTER(?T1_abandoned_yn = '1') .        }",
+  "results": {
+    "vars": [
+      "T1_name",
+      "T1_age",
+      "T1_weight"
+    ],
+    "rows": []
+  }
+}

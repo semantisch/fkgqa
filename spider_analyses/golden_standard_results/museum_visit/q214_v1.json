@@ -1,0 +1,64 @@
+{
+  "kg": "museum_visit",
+  "query_id": 214,
+  "question_version": 1,
+  "question": "find the id, name and age for visitors who visited some museums more than once.",
+  "query": "select ?t1_id ?t1_name ?t1_age where { ?t1 a :visitor . ?t2 a :visit . ?t2 :visit\\#ref-visitor_id ?t1 .  ?t1 :visitor\\#id ?t1_id . ?t1 :visitor\\#name ?t1_name . ?t1 :visitor\\#age ?t1_age . ?t1 :visitor\\#id ?t1_id .        } group by ?t1_id ?t1_name ?t1_age   having(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "t1_id",
+      "t1_name",
+      "t1_age"
+    ],
+    "rows": [
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Arjen Robben"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "27",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Fernando Gago"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "36",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Rafael van der Vaart"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

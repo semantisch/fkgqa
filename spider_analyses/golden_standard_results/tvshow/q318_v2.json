@@ -1,0 +1,21 @@
+{
+  "kg": "tvshow",
+  "query_id": 318,
+  "question_version": 2,
+  "question": "How many TV Channels use the English language?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :tv_channel . ?t1 :tv_channel\\#language ?t1_language . FILTER(?t1_language = 'English') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

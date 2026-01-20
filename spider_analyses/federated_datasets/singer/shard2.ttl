@@ -1,0 +1,50 @@
+@prefix ns1: <http://valuenet/ontop/singer#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer/singer_id=1> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=2> a <http://valuenet/ontop/singer> ;
+    ns1:birth_year 1.948e+03 ;
+    ns1:citizenship "United States" ;
+    ns1:name "Christy Walton" ;
+    ns1:net_worth_millions 2.88e+01 ;
+    ns1:singer_id 2 .
+
+<http://valuenet/ontop/singer/singer_id=3> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=4> a <http://valuenet/ontop/singer> ;
+    ns1:birth_year 1.942e+03 ;
+    ns1:citizenship "Chile" ;
+    ns1:name "Iris Fontbona" ;
+    ns1:net_worth_millions 1.74e+01 ;
+    ns1:singer_id 4 .
+
+<http://valuenet/ontop/singer/singer_id=5> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=6> a <http://valuenet/ontop/singer> ;
+    ns1:birth_year 1.953e+03 ;
+    ns1:citizenship "Australia" ;
+    ns1:name "Gina Rinehart" ;
+    ns1:net_worth_millions 1.7e+01 ;
+    ns1:singer_id 6 .
+
+<http://valuenet/ontop/singer/singer_id=7> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=8> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/song/song_id=1> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=2> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=3> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=4> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=5> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=6> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=7> a <http://valuenet/ontop/song> .
+
+<http://valuenet/ontop/song/song_id=8> a <http://valuenet/ontop/song> .
+

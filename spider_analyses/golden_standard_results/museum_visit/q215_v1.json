@@ -1,0 +1,32 @@
+{
+  "kg": "museum_visit",
+  "query_id": 215,
+  "question_version": 1,
+  "question": "What are the id and name of the museum visited most times?",
+  "query": "SELECT ?T1_museum_id (count( *) as ?aggregation_all) ?T2_name WHERE { ?T1 a :visit . ?T2 a :museum . ?T1 :visit\\#ref-museum_id ?T2 .  ?T1 :visit\\#museum_id ?T1_museum_id . ?T2 :museum\\#name ?T2_name .        } GROUP BY ?T1_museum_id ?T2_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_museum_id",
+      "aggregation_all",
+      "T2_name"
+    ],
+    "rows": [
+      {
+        "T1_museum_id": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_name": {
+          "type": "literal",
+          "value": "Capital Plaza Museum"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 177,
+  "question_version": 2,
+  "question": "Return the ids corresponding to templates with the description 'Presentation'.",
+  "query": "select ?t1_template_id where { ?t1 a :templates . ?t2 a :reference_template_types . ?t1 :templates\\#ref-template_type_code ?t2 .  ?t1 :templates\\#template_id ?t1_template_id . ?t2 :reference_template_types\\#template_type_description ?t2_template_type_description . FILTER(?t2_template_type_description = 'Presentation') .        }",
+  "results": {
+    "vars": [
+      "t1_template_id"
+    ],
+    "rows": []
+  }
+}

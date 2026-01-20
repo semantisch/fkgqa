@@ -1,0 +1,32 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 142,
+  "question_version": 1,
+  "question": "Find the name of the shops that do not hire any employee.",
+  "query": "select ?t1_name where { ?t1 a :shop . ?t1 :shop\\#name ?t1_name . ?t1 :shop\\#shop_id ?t1_shop_id .     Filter not exists {{select ?t22_shop_id where { ?t22 a :hiring . ?t22 :hiring\\#shop_id ?t22_shop_id .        }    } FILTER (?t1_shop_id in (?t22_shop_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Honka"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "KuPS"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "IFK Mariehamn"
+        }
+      }
+    ]
+  }
+}

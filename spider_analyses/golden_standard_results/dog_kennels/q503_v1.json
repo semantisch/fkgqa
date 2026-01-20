@@ -1,0 +1,123 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 503,
+  "question_version": 1,
+  "question": "What are the arriving date and the departing date of the dogs who have gone through a treatment?",
+  "query": "select distinct ?t1_date_arrived ?t1_date_departed where { ?t1 a :dogs . ?t2 a :treatments . ?t2 :treatments\\#ref-dog_id ?t1 .  ?t1 :dogs\\#date_arrived ?t1_date_arrived . ?t1 :dogs\\#date_departed ?t1_date_departed . ?t1 :dogs\\#dog_id ?t1_dog_id .        }",
+  "results": {
+    "vars": [
+      "t1_date_arrived",
+      "t1_date_departed"
+    ],
+    "rows": [
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-09-08T20:10:13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T06:58:44",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-12-22T05:02:02",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T02:11:32",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-04-20T00:58:55",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-24T19:12:22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-05-06T08:03:52",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T06:29:10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-12-29T06:08:26",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T04:42:14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-10-24T04:45:13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T14:15:41",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2018-01-02T03:15:29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-25T05:07:47",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-06-18T19:45:38",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-24T23:48:59",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      },
+      {
+        "t1_date_arrived": {
+          "type": "literal",
+          "value": "2017-12-29T23:24:13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t1_date_departed": {
+          "type": "literal",
+          "value": "2018-03-24T19:36:59",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

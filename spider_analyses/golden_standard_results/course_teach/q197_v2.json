@@ -1,0 +1,92 @@
+{
+  "kg": "course_teach",
+  "query_id": 197,
+  "question_version": 2,
+  "question": "For each hometown, how many teachers are there?",
+  "query": "select ?t1_hometown (count( *) as ?aggregation_all) where { ?t1 a :teacher . ?t1 :teacher\\#hometown ?t1_hometown .        } group by ?t1_hometown",
+  "results": {
+    "vars": [
+      "t1_hometown",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Blackrod Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Bolton County Borough"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Farnworth Municipal Borough"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Horwich Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Kearsley Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Little Lever Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Turton Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

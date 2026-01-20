@@ -1,0 +1,192 @@
+@prefix ns1: <http://valuenet/ontop/area_code_state#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/area_code_state/area_code=201> ns1:area_code 201 ;
+    ns1:state "NJ" .
+
+<http://valuenet/ontop/area_code_state/area_code=203> ns1:area_code 203 ;
+    ns1:state "CT" .
+
+<http://valuenet/ontop/area_code_state/area_code=209> ns1:area_code 209 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=210> ns1:area_code 210 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=212> ns1:area_code 212 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=213> ns1:area_code 213 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=224> ns1:area_code 224 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=225> ns1:area_code 225 ;
+    ns1:state "LA" .
+
+<http://valuenet/ontop/area_code_state/area_code=231> ns1:area_code 231 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=240> ns1:area_code 240 ;
+    ns1:state "MD" .
+
+<http://valuenet/ontop/area_code_state/area_code=260> ns1:area_code 260 ;
+    ns1:state "IN" .
+
+<http://valuenet/ontop/area_code_state/area_code=270> ns1:area_code 270 ;
+    ns1:state "KY" .
+
+<http://valuenet/ontop/area_code_state/area_code=276> ns1:area_code 276 ;
+    ns1:state "VA" .
+
+<http://valuenet/ontop/area_code_state/area_code=278> ns1:area_code 278 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=303> ns1:area_code 303 ;
+    ns1:state "CO" .
+
+<http://valuenet/ontop/area_code_state/area_code=304> ns1:area_code 304 ;
+    ns1:state "WV" .
+
+<http://valuenet/ontop/area_code_state/area_code=307> ns1:area_code 307 ;
+    ns1:state "WY" .
+
+<http://valuenet/ontop/area_code_state/area_code=308> ns1:area_code 308 ;
+    ns1:state "NE" .
+
+<http://valuenet/ontop/area_code_state/area_code=312> ns1:area_code 312 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=315> ns1:area_code 315 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=318> ns1:area_code 318 ;
+    ns1:state "LA" .
+
+<http://valuenet/ontop/area_code_state/area_code=325> ns1:area_code 325 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=336> ns1:area_code 336 ;
+    ns1:state "NC" .
+
+<http://valuenet/ontop/area_code_state/area_code=352> ns1:area_code 352 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=361> ns1:area_code 361 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=385> ns1:area_code 385 ;
+    ns1:state "UT" .
+
+<http://valuenet/ontop/area_code_state/area_code=386> ns1:area_code 386 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=410> ns1:area_code 410 ;
+    ns1:state "MD" .
+
+<http://valuenet/ontop/area_code_state/area_code=417> ns1:area_code 417 ;
+    ns1:state "MO" .
+
+<http://valuenet/ontop/area_code_state/area_code=434> ns1:area_code 434 ;
+    ns1:state "VA" .
+
+<http://valuenet/ontop/area_code_state/area_code=435> ns1:area_code 435 ;
+    ns1:state "UT" .
+
+<http://valuenet/ontop/area_code_state/area_code=440> ns1:area_code 440 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=464> ns1:area_code 464 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=470> ns1:area_code 470 ;
+    ns1:state "GA" .
+
+<http://valuenet/ontop/area_code_state/area_code=503> ns1:area_code 503 ;
+    ns1:state "OR" .
+
+<http://valuenet/ontop/area_code_state/area_code=505> ns1:area_code 505 ;
+    ns1:state "NM" .
+
+<http://valuenet/ontop/area_code_state/area_code=512> ns1:area_code 512 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=515> ns1:area_code 515 ;
+    ns1:state "IA" .
+
+<http://valuenet/ontop/area_code_state/area_code=567> ns1:area_code 567 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=605> ns1:area_code 605 ;
+    ns1:state "SD" .
+
+<http://valuenet/ontop/area_code_state/area_code=607> ns1:area_code 607 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=615> ns1:area_code 615 ;
+    ns1:state "TN" .
+
+<http://valuenet/ontop/area_code_state/area_code=631> ns1:area_code 631 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=650> ns1:area_code 650 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=682> ns1:area_code 682 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=712> ns1:area_code 712 ;
+    ns1:state "IA" .
+
+<http://valuenet/ontop/area_code_state/area_code=720> ns1:area_code 720 ;
+    ns1:state "CO" .
+
+<http://valuenet/ontop/area_code_state/area_code=727> ns1:area_code 727 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=760> ns1:area_code 760 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=769> ns1:area_code 769 ;
+    ns1:state "MS" .
+
+<http://valuenet/ontop/area_code_state/area_code=779> ns1:area_code 779 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=806> ns1:area_code 806 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=808> ns1:area_code 808 ;
+    ns1:state "HI" .
+
+<http://valuenet/ontop/area_code_state/area_code=815> ns1:area_code 815 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=859> ns1:area_code 859 ;
+    ns1:state "KY" .
+
+<http://valuenet/ontop/area_code_state/area_code=860> ns1:area_code 860 ;
+    ns1:state "CT" .
+
+<http://valuenet/ontop/area_code_state/area_code=908> ns1:area_code 908 ;
+    ns1:state "NJ" .
+
+<http://valuenet/ontop/area_code_state/area_code=914> ns1:area_code 914 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=916> ns1:area_code 916 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=917> ns1:area_code 917 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=919> ns1:area_code 919 ;
+    ns1:state "NC" .
+
+<http://valuenet/ontop/area_code_state/area_code=936> ns1:area_code 936 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=947> ns1:area_code 947 ;
+    ns1:state "MI" .
+

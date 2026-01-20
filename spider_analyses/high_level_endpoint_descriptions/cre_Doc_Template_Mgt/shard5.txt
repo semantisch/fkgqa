@@ -1,0 +1,1 @@
+Document template management metadata with versioning and effective-date ranges alongside brief document text fragments.

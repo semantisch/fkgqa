@@ -1,0 +1,165 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 270,
+  "question_version": 1,
+  "question": "what are all the addresses including line 1 and line 2?",
+  "query": "select ?t1_line_1 ?t1_line_2 where { ?t1 a :addresses . ?t1 :addresses\\#line_1 ?t1_line_1 . ?t1 :addresses\\#line_2 ?t1_line_2 .        }",
+  "results": {
+    "vars": [
+      "t1_line_1",
+      "t1_line_2"
+    ],
+    "rows": [
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "2294 Grant Square Apt. 235"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 370"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "3999 Aufderhar Ways Suite 593"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 388"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "67942 Carlotta Ferry Apt. 686"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 583"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "0144 Lamar Plaza Apt. 346"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 703"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "858 Peggie Bypass Suite 212"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 335"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "16998 Mraz Lodge"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 689"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "193 Marlin Brook"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 406"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "202 Hessel Views Apt. 468"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 305"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "0643 Muller Vista"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 383"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "7081 Eda Center"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 830"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "9283 Schulist Falls Apt. 037"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 239"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "979 Haag Shores Suite 656"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Apt. 468"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "492 Wilkinson Route"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 865"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "186 Evan Motorway Apt. 409"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 079"
+        }
+      },
+      {
+        "t1_line_1": {
+          "type": "literal",
+          "value": "74046 Metz Walk Apt. 113"
+        },
+        "t1_line_2": {
+          "type": "literal",
+          "value": "Suite 674"
+        }
+      }
+    ]
+  }
+}

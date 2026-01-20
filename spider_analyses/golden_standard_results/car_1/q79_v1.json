@@ -1,0 +1,105 @@
+{
+  "kg": "car_1",
+  "query_id": 79,
+  "question_version": 1,
+  "question": "In which years cars were produced weighing no less than 3000 and no more than 4000 ?",
+  "query": "select distinct ?t1_year where { ?t1 a :cars_data . ?t1 :cars_data\\#year ?t1_year . ?t1 :cars_data\\#weight ?t1_weight . ?t1 :cars_data\\#weight ?t1_weight . FILTER(?t1_weight > 3000 && ?t1_weight < 4000) .        }",
+  "results": {
+    "vars": [
+      "t1_year"
+    ],
+    "rows": [
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1971",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1972",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1973",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1974",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1975",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1976",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1977",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1978",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1979",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1980",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1981",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_year": {
+          "type": "literal",
+          "value": "1982",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

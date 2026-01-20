@@ -1,0 +1,21 @@
+{
+  "kg": "network_1",
+  "query_id": 481,
+  "question_version": 2,
+  "question": "What is the average grade of students who have friends?",
+  "query": "SELECT (avg(?T1_grade) as ?avg) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade . ?T1 :highschooler\\#id ?T1_id .FILTER(?T1_id in (?T22_student_id)) . {SELECT DISTINCT ?T22_student_id WHERE { ?T22 a :friend . ?T23 a :highschooler . ?T22 :friend\\#ref-friend_id ?T23 .  ?T22 :friend\\#student_id ?T22_student_id .        }    }  }",
+  "results": {
+    "vars": [
+      "avg"
+    ],
+    "rows": [
+      {
+        "avg": {
+          "type": "literal",
+          "value": "10.42857142857142857142857143",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

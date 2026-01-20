@@ -1,0 +1,17 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:network_1:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 20 ;
+    void:entities 20 ;
+    void:exampleResource <http://valuenet/ontop/friend/student_id=1468;friend_id=1101> ;
+    void:properties 1 ;
+    void:propertyPartition [ void:distinctObjects 14 ;
+            void:distinctSubjects 20 ;
+            void:property <http://valuenet/ontop/friend#student_id> ;
+            void:triples 20 ] ;
+    void:triples 20 ;
+    void:vocabulary <http://valuenet/ontop/friend#> .
+

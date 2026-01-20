@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 305,
+  "question_version": 1,
+  "question": "How many different addresses do the students currently live?",
+  "query": "select distinct (count(distinct ?t1_current_address_id) as ?aggregation_t1_current_address_id_150 ) where { ?t1 a :students . ?t1 :students\\#current_address_id ?t1_current_address_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_current_address_id_150"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_current_address_id_150": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "kg": "tvshow",
+  "query_id": 336,
+  "question_version": 2,
+  "question": "What is the pixel aspect ratio and country of origin for all TV channels that do not use English?",
+  "query": "select ?t1_pixel_aspect_ratio_par ?t1_country where { ?t1 a :tv_channel . ?t1 :tv_channel\\#pixel_aspect_ratio_par ?t1_pixel_aspect_ratio_par . ?t1 :tv_channel\\#country ?t1_country . ?t1 :tv_channel\\#language ?t1_language . FILTER(?t1_language != 'English') .        }",
+  "results": {
+    "vars": [
+      "t1_pixel_aspect_ratio_par",
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3 / 16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3 / 16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3 / 16:9"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_pixel_aspect_ratio_par": {
+          "type": "literal",
+          "value": "4:3"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      }
+    ]
+  }
+}

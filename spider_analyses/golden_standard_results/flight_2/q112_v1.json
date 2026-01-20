@@ -1,0 +1,26 @@
+{
+  "kg": "flight_2",
+  "query_id": 112,
+  "question_version": 1,
+  "question": "Which city has most number of arriving flights?",
+  "query": "SELECT ?T1_city (count( *) as ?aggregation_all) WHERE { ?T1 a :airports . ?T3 a :flights . ?T3 :flights\\#ref-destairport ?T1 .  ?T1 :airports\\#city ?T1_city . ?T1 :airports\\#airportcode ?T1_airportcode .        } GROUP BY ?T1_city  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_city",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_city": {
+          "type": "literal",
+          "value": "Albany"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "57",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

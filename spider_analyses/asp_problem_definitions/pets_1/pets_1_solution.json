@@ -1,0 +1,51 @@
+{
+  "optimization": "4",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r3",
+        "r8",
+        "r9",
+        "r16"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/pets",
+        "sem:http://valuenet/ontop/has_pet",
+        "sem:http://valuenet/ontop/student",
+        "horiz:http://valuenet/ontop/student"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r6",
+        "r8",
+        "r16"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/pets",
+        "vert:http://valuenet/ontop/has_pet#ref-stuid",
+        "sem:http://valuenet/ontop/has_pet",
+        "horiz:http://valuenet/ontop/student"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r3",
+        "r6",
+        "r9",
+        "r16"
+      ],
+      "optimization": "4",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/pets",
+        "vert:http://valuenet/ontop/has_pet#ref-stuid",
+        "sem:http://valuenet/ontop/student",
+        "horiz:http://valuenet/ontop/student"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

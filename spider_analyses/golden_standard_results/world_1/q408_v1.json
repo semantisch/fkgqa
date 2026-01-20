@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 408,
+  "question_version": 1,
+  "question": "What is the official language spoken in the country whose head of state is Beatrix?",
+  "query": "select ?t1_language where { ?t1 a :countrylanguage . ?t2 a :country . ?t1 :countrylanguage\\#ref-countrycode ?t2 .  ?t1 :countrylanguage\\#language ?t1_language . ?t2 :country\\#headofstate ?t2_headofstate . ?t1 :countrylanguage\\#isofficial ?t1_isofficial . FILTER(?t2_headofstate = 'Beatrix' && ?t1_isofficial = 'T') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

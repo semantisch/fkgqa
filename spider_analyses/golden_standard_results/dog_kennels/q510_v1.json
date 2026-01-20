@@ -1,0 +1,44 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 510,
+  "question_version": 1,
+  "question": "Which owners live in the state whose name contains the substring 'North'? List his first name, last name and email.",
+  "query": "select ?t1_first_name ?t1_last_name ?t1_email_address where { ?t1 a :owners . ?t1 :owners\\#first_name ?t1_first_name . ?t1 :owners\\#last_name ?t1_last_name . ?t1 :owners\\#email_address ?t1_email_address . ?t1 :owners\\#state ?t1_state . FILTER(contains (?t1_state, 'North')) .        }",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t1_last_name",
+      "t1_email_address"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Johann"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Fisher"
+        },
+        "t1_email_address": {
+          "type": "literal",
+          "value": "zboncak.madonna@example.net"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Cindy"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Schmitt"
+        },
+        "t1_email_address": {
+          "type": "literal",
+          "value": "wpfeffer@example.net"
+        }
+      }
+    ]
+  }
+}

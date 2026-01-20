@@ -1,0 +1,32 @@
+{
+  "kg": "voter_1",
+  "query_id": 368,
+  "question_version": 1,
+  "question": "Of all the contestants who got voted, what is the contestant number and name of the contestant who got least votes?",
+  "query": "SELECT ?T1_contestant_number (count( *) as ?aggregation_all) ?T1_contestant_name WHERE { ?T1 a :contestants . ?T3 a :votes . ?T3 :votes\\#ref-contestant_number ?T1 .  ?T1 :contestants\\#contestant_number ?T1_contestant_number . ?T1 :contestants\\#contestant_name ?T1_contestant_name . ?T1 :contestants\\#contestant_number ?T1_contestant_number .        } GROUP BY ?T1_contestant_number ?T1_contestant_name  ORDER BY ASC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_contestant_number",
+      "aggregation_all",
+      "T1_contestant_name"
+    ],
+    "rows": [
+      {
+        "T1_contestant_number": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Tabatha Gehling"
+        }
+      }
+    ]
+  }
+}

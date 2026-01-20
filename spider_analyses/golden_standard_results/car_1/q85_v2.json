@@ -1,0 +1,20 @@
+{
+  "kg": "car_1",
+  "query_id": 85,
+  "question_version": 2,
+  "question": "For all of the 4 cylinder cars, which model has the most horsepower?",
+  "query": "select ?t1_model where { ?t1 a :car_names . ?t2 a :cars_data . ?t2 :cars_data\\#ref-id ?t1 .  ?t1 :car_names\\#model ?t1_model . ?t2 :cars_data\\#horsepower ?t2_horsepower . ?t2 :cars_data\\#cylinders ?t2_cylinders . FILTER(?t2_cylinders = 4) .        }   order by desc (?t2_horsepower) limit 1",
+  "results": {
+    "vars": [
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "volvo"
+        }
+      }
+    ]
+  }
+}

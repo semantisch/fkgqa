@@ -1,0 +1,14 @@
+@prefix ns1: <http://valuenet/ontop/tv_series#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/tv_series/id=8> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "November 12, 2007" ;
+    ns1:channel "707" ;
+    ns1:id 8e+00 ;
+    ns1:rating "4.0" ;
+    ns1:rating_share "2.4/6" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=707> ;
+    ns1:share 7e+00 ;
+    ns1:viewers_m "6.09" ;
+    ns1:weekly_rank 7e+01 .
+

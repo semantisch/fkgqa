@@ -1,0 +1,1 @@
+Postal address information capturing location and mailing details for an individual record.

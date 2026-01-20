@@ -1,0 +1,1 @@
+A dataset about automobile makes and models alongside basic geographic context for countries and their continental grouping.

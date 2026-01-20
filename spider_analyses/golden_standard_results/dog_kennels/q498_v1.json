@@ -1,0 +1,180 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 498,
+  "question_version": 1,
+  "question": "List the cost of each treatment and the corresponding treatment type description.",
+  "query": "select ?t1_cost_of_treatment ?t2_treatment_type_description where { ?t1 a :treatments . ?t2 a :treatment_types . ?t1 :treatments\\#ref-treatment_type_code ?t2 .  ?t1 :treatments\\#cost_of_treatment ?t1_cost_of_treatment . ?t2 :treatment_types\\#treatment_type_description ?t2_treatment_type_description .        }",
+  "results": {
+    "vars": [
+      "t1_cost_of_treatment",
+      "t2_treatment_type_description"
+    ],
+    "rows": [
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "567.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "147.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Vaccination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "429.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Physical examination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "266.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Vaccination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "668.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Vaccination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "313.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Physical examination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "852.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Physical examination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "407.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Physical examination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "139.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "681.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "428.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Physical examination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "945.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Vaccination"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "349.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "656.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Take for a Walk"
+        }
+      },
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "514.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "t2_treatment_type_description": {
+          "type": "literal",
+          "value": "Vaccination"
+        }
+      }
+    ]
+  }
+}

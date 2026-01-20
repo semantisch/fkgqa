@@ -1,0 +1,1 @@
+Management information about document templates, including their types, versioning, and periods of validity.

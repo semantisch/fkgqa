@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 48,
+  "question_version": 2,
+  "question": "How many countries exist?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :countries .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

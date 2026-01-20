@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 178,
+  "question_version": 1,
+  "question": "How many paragraphs in total?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :paragraphs .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

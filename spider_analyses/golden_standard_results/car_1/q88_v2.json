@@ -1,0 +1,170 @@
+{
+  "kg": "car_1",
+  "query_id": 88,
+  "question_version": 2,
+  "question": "What are the different models wthat are lighter than 3500 but were not built by the Ford Motor Company?",
+  "query": "select distinct ?t1_model where { ?t1 a :model_list . ?t2 a :car_names . ?t2 :car_names\\#ref-model ?t1 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :cars_data\\#weight ?t3_weight . ?t4 :car_makers\\#fullname ?t4_fullname . ?t3 a :cars_data . ?t3 :cars_data\\#ref-id ?t2 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :cars_data\\#weight ?t3_weight . ?t4 :car_makers\\#fullname ?t4_fullname . ?t4 a :car_makers . ?t1 :model_list\\#ref-maker ?t4 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :cars_data\\#weight ?t3_weight . ?t4 :car_makers\\#fullname ?t4_fullname . FILTER(?t3_weight < 3500 && ?t4_fullname != 'Ford Motor Company') .        }",
+  "results": {
+    "vars": [
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "amc"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "audi"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "bmw"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "buick"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chevrolet"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "citroen"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "datsun"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "dodge"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "fiat"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "honda"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mazda"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mercedes-benz"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "nissan"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "oldsmobile"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "opel"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "peugeot"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "plymouth"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "pontiac"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "renault"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "saab"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "subaru"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "toyota"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "triumph"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "volkswagen"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "volvo"
+        }
+      }
+    ]
+  }
+}

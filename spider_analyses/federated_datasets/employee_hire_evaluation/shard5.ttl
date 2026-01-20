@@ -1,0 +1,41 @@
+@prefix ns1: <http://valuenet/ontop/employee#> .
+@prefix ns2: <http://valuenet/ontop/evaluation#> .
+@prefix ns3: <http://valuenet/ontop/shop#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/employee/employee_id=7> ns1:age 29 ;
+    ns1:city "Bath" ;
+    ns1:employee_id 7 ;
+    ns1:name "Matt Stevens" .
+
+<http://valuenet/ontop/employee/employee_id=9> ns1:age 32 ;
+    ns1:city "Bath" ;
+    ns1:employee_id 9 ;
+    ns1:name "Steve Borthwick" .
+
+<http://valuenet/ontop/evaluation/employee_id=10;year_awarded=2016> ns2:bonus 4e+03 .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2011> ns2:bonus 3e+03 .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2016> ns2:bonus 2.9e+03 .
+
+<http://valuenet/ontop/evaluation/employee_id=2;year_awarded=2015> ns2:bonus 3.2e+03 .
+
+<http://valuenet/ontop/evaluation/employee_id=4;year_awarded=2017> ns2:bonus 3.2e+03 .
+
+<http://valuenet/ontop/evaluation/employee_id=7;year_awarded=2018> ns2:bonus 3.2e+03 .
+
+<http://valuenet/ontop/shop/shop_id=3> ns3:district "Tapiolan Urheilupuisto" ;
+    ns3:location "Espoo" ;
+    ns3:manager_name "Mika Lehkosuo" ;
+    ns3:name "FC Honka" ;
+    ns3:number_products 6000 ;
+    ns3:shop_id 3 .
+
+<http://valuenet/ontop/shop/shop_id=8> ns3:district "Lahden Stadion" ;
+    ns3:location "Lahti" ;
+    ns3:manager_name "Ilkka Mäkelä" ;
+    ns3:name "FC Lahti" ;
+    ns3:number_products 15000 ;
+    ns3:shop_id 8 .
+

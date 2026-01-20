@@ -1,0 +1,50 @@
+{
+  "kg": "concert_singer",
+  "query_id": 21,
+  "question_version": 2,
+  "question": "What are the names of the singers who performed in a concert in 2014?",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t2 a :singer_in_concert . ?t2 :singer_in_concert\\#ref-singer_id ?t1 .  ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#singer_id ?t1_singer_id . ?t3 :concert\\#year ?t3_year . ?t3 a :concert . ?t2 :singer_in_concert\\#ref-concert_id ?t3 .  ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#singer_id ?t1_singer_id . ?t3 :concert\\#year ?t3_year . FILTER(?t3_year = '2014') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Timbaland"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Justin Brown"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Justin Brown"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Rose White"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "John Nizinik"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tribal King"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 400,
+  "question_version": 1,
+  "question": "What are the regions that use English or Dutch?",
+  "query": "select distinct ?t1_region where { ?t1 a :country . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t1 .  ?t1 :country\\#region ?t1_region . ?t2 :countrylanguage\\#language ?t2_language . ?t2 :countrylanguage\\#language ?t2_language . FILTER(?t2_language = 'English' || ?t2_language = 'Dutch') .        }",
+  "results": {
+    "vars": [
+      "?t1_region"
+    ],
+    "rows": []
+  }
+}

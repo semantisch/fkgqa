@@ -1,0 +1,21 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 144,
+  "question_version": 2,
+  "question": "Find the total amount of bonus given in all the evaluations.",
+  "query": "select (sum( ?t1_bonus) as ?aggregation_t1_bonus_61 ) where { ?t1 a :evaluation . ?t1 :evaluation\\#bonus ?t1_bonus .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_bonus_61"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_bonus_61": {
+          "type": "literal",
+          "value": "19500.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

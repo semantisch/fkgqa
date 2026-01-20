@@ -1,0 +1,81 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:concert_singer:shard_base.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 44 ;
+    void:distinctSubjects 9 ;
+    void:entities 9 ;
+    void:exampleResource <http://valuenet/ontop/stadium/stadium_id=5> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#lowest> ;
+            void:triples 9 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#highest> ;
+            void:triples 9 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#average> ;
+            void:triples 9 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#stadium_id> ;
+            void:triples 9 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 9 ;
+            void:property <http://valuenet/ontop/stadium#location> ;
+            void:triples 9 ] ;
+    void:triples 45 ;
+    void:vocabulary <http://valuenet/ontop/stadium#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 6 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 6 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/stadium#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard5.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:triples 2 .
+

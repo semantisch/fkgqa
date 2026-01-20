@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 293,
+  "question_version": 1,
+  "question": "What is the phone number of the man with the first name Timmothy and the last name Ward?",
+  "query": "select ?t1_cell_mobile_number where { ?t1 a :students . ?t1 :students\\#cell_mobile_number ?t1_cell_mobile_number . ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#last_name ?t1_last_name . FILTER(?t1_first_name = 'Timmothy' && ?t1_last_name = 'Ward') .        }",
+  "results": {
+    "vars": [
+      "t1_cell_mobile_number"
+    ],
+    "rows": [
+      {
+        "t1_cell_mobile_number": {
+          "type": "literal",
+          "value": "(096)889-8954x524"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "kg": "tvshow",
+  "input_ttl": "dev_set_clean/materialized_triples/tvshow.ttl",
+  "total_triples": 390,
+  "shards_total_triples": 390,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/cartoon",
+      "triple_count": 30
+    },
+    "2": {
+      "rule": "horiz:http://valuenet/ontop/tv_channel",
+      "triple_count": 40
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/cartoon",
+      "triple_count": 108
+    },
+    "4": {
+      "rule": "sem:http://valuenet/ontop/tv_channel",
+      "triple_count": 170
+    },
+    "5": {
+      "rule": "vert:http://valuenet/ontop/tv_series#episode",
+      "triple_count": 32
+    },
+    "6": {
+      "rule": "horiz:http://valuenet/ontop/tv_series",
+      "triple_count": 10
+    }
+  },
+  "base_shard": {
+    "triple_count": 0,
+    "path": "shard_base.ttl"
+  }
+}

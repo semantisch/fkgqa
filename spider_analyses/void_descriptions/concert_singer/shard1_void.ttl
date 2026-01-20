@@ -1,0 +1,41 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:concert_singer:shard1.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 2 ;
+    void:entities 2 ;
+    void:exampleResource <http://valuenet/ontop/singer/singer_id=5> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#country> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#name> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#is_male> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#age> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#singer_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#song_release_year> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#song_name> ;
+            void:triples 2 ] ;
+    void:triples 14 ;
+    void:vocabulary <http://valuenet/ontop/singer#> .
+

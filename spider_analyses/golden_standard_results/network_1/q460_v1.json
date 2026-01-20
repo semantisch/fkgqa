@@ -1,0 +1,21 @@
+{
+  "kg": "network_1",
+  "query_id": 460,
+  "question_version": 1,
+  "question": "Show the ID of the high schooler named Kyle.",
+  "query": "SELECT ?T1_id WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#id ?T1_id . ?T1 :highschooler\\#name ?T1_name . FILTER(?T1_name = 'Kyle') .        }",
+  "results": {
+    "vars": [
+      "T1_id"
+    ],
+    "rows": [
+      {
+        "T1_id": {
+          "type": "literal",
+          "value": "1934",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

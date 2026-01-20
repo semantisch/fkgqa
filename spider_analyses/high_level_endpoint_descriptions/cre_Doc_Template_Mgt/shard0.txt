@@ -1,0 +1,1 @@
+A controlled vocabulary of document template categories used to classify different kinds of documents.

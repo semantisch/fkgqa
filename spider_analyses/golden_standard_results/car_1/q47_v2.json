@@ -1,0 +1,96 @@
+{
+  "kg": "car_1",
+  "query_id": 47,
+  "question_version": 2,
+  "question": "For each continent, list its id, name, and how many countries it has?",
+  "query": "select ?t1_contid ?t1_continent (count( *) as ?aggregation_all) where { ?t1 a :continents . ?t2 a :countries . ?t2 :countries\\#ref-continent ?t1 .  ?t1 :continents\\#contid ?t1_contid . ?t1 :continents\\#continent ?t1_continent .        } group by ?t1_contid ?t1_continent",
+  "results": {
+    "vars": [
+      "t1_contid",
+      "t1_continent",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_contid": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_continent": {
+          "type": "literal",
+          "value": "america"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_contid": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_continent": {
+          "type": "literal",
+          "value": "europe"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_contid": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_continent": {
+          "type": "literal",
+          "value": "asia"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_contid": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_continent": {
+          "type": "literal",
+          "value": "africa"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_contid": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_continent": {
+          "type": "literal",
+          "value": "australia"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

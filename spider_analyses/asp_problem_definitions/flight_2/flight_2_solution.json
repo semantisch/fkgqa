@@ -1,0 +1,23 @@
+{
+  "optimization": "5",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r3",
+        "r4",
+        "r9",
+        "r10",
+        "r16"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/airlines",
+        "horiz:http://valuenet/ontop/airports",
+        "horiz:http://valuenet/ontop/flights",
+        "sem:http://valuenet/ontop/flights"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

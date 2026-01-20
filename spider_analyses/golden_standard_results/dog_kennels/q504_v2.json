@@ -1,0 +1,32 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 504,
+  "question_version": 2,
+  "question": "Who owns the youngest dog? Give me his or her last name.",
+  "query": "select ?t1_last_name where { ?t1 a :owners . ?t2 a :dogs . ?t2 :dogs\\#ref-owner_id ?t1 .  ?t1 :owners\\#last_name ?t1_last_name . ?t2 :dogs\\#age ?t2_age . FILTER(?t2_age = ?aggregation_t23_age_85) .       {select (max( ?t23_age) as ?aggregation_t23_age_85 ) where { ?t23 a :dogs . ?t23 :dogs\\#age ?t23_age .        }    } }",
+  "results": {
+    "vars": [
+      "t1_last_name"
+    ],
+    "rows": [
+      {
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Fisher"
+        }
+      },
+      {
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Rippin"
+        }
+      },
+      {
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Feil"
+        }
+      }
+    ]
+  }
+}

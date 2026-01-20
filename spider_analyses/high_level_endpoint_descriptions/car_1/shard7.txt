@@ -1,0 +1,1 @@
+Automotive reference data describing vehicle makes and models alongside related geographic context.

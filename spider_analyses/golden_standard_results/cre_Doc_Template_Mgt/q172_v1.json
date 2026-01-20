@@ -1,0 +1,20 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 172,
+  "question_version": 1,
+  "question": "Show all template type codes that are not used by any document.",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_template_type_code as ?col1) where { ?t1 a :templates . ?t1 :templates\\#template_type_code ?t1_template_type_code .   }}  MINUS {select (?t2_template_type_code as ?col1) where { ?t2 a :templates . ?t3 a :documents . ?t3 :documents\\#ref-template_id ?t2 .  ?t2 :templates\\#template_type_code ?t2_template_type_code . ?t2 :templates\\#template_id ?t2_template_id .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "CV"
+        }
+      }
+    ]
+  }
+}

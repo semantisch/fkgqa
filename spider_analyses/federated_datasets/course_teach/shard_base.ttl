@@ -1,0 +1,53 @@
+@prefix ns1: <http://valuenet/ontop/course#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/course/course_id=1> a <http://valuenet/ontop/course> ;
+    ns1:course "Language Arts" ;
+    ns1:course_id 1 ;
+    ns1:staring_date "5 May" .
+
+<http://valuenet/ontop/course/course_id=10> a <http://valuenet/ontop/course> ;
+    ns1:course "Music" ;
+    ns1:course_id 10 ;
+    ns1:staring_date "17 May" .
+
+<http://valuenet/ontop/course/course_id=2> a <http://valuenet/ontop/course> ;
+    ns1:course "Math" ;
+    ns1:course_id 2 ;
+    ns1:staring_date "6 May" .
+
+<http://valuenet/ontop/course/course_id=3> a <http://valuenet/ontop/course> ;
+    ns1:course "Science" ;
+    ns1:course_id 3 ;
+    ns1:staring_date "7 May" .
+
+<http://valuenet/ontop/course/course_id=4> a <http://valuenet/ontop/course> ;
+    ns1:course "History" ;
+    ns1:course_id 4 ;
+    ns1:staring_date "9 May" .
+
+<http://valuenet/ontop/course/course_id=5> a <http://valuenet/ontop/course> ;
+    ns1:course "Bible" ;
+    ns1:course_id 5 ;
+    ns1:staring_date "10 May" .
+
+<http://valuenet/ontop/course/course_id=6> a <http://valuenet/ontop/course> ;
+    ns1:course "Geography" ;
+    ns1:course_id 6 ;
+    ns1:staring_date "11 May" .
+
+<http://valuenet/ontop/course/course_id=7> a <http://valuenet/ontop/course> ;
+    ns1:course "Sports" ;
+    ns1:course_id 7 ;
+    ns1:staring_date "13 May" .
+
+<http://valuenet/ontop/course/course_id=8> a <http://valuenet/ontop/course> ;
+    ns1:course "French" ;
+    ns1:course_id 8 ;
+    ns1:staring_date "14 May" .
+
+<http://valuenet/ontop/course/course_id=9> a <http://valuenet/ontop/course> ;
+    ns1:course "Health" ;
+    ns1:course_id 9 ;
+    ns1:staring_date "15 May" .
+

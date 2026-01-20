@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 65,
+  "question_version": 2,
+  "question": "What is the number of cars with a horsepower greater than 150?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :cars_data . ?t1 :cars_data\\#horsepower ?t1_horsepower . FILTER(?t1_horsepower > 150) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "406",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

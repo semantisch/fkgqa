@@ -1,0 +1,21 @@
+{
+  "kg": "museum_visit",
+  "query_id": 221,
+  "question_version": 1,
+  "question": "Find the number of visitors who did not visit any museum opened after 2010.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :visitor . ?t1 :visitor\\#id ?t1_id .     Filter not exists {{select ?t22_visitor_id where { ?t22 a :visit . ?t23 a :museum . ?t22 :visit\\#ref-museum_id ?t23 .  ?t22 :visit\\#visitor_id ?t22_visitor_id . ?t23 :museum\\#open_year ?t23_open_year . FILTER(?t23_open_year > '2010') .        }    } FILTER (?t1_id in (?t22_visitor_id))}  }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

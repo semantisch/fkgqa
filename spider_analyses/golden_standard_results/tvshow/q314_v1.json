@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 314,
+  "question_version": 1,
+  "question": "Which country has the most of TV Channels? List the country and number of TV Channels it has.",
+  "query": "select ?t1_country (count( *) as ?aggregation_all) where { ?t1 a :tv_channel . ?t1 :tv_channel\\#country ?t1_country .        } group by ?t1_country  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_country",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

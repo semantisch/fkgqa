@@ -1,0 +1,22 @@
+{
+  "r1": "vert:http://valuenet/ontop/airlines#airline",
+  "r2": "vert:http://valuenet/ontop/airlines#country",
+  "r3": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r4": "horiz:http://valuenet/ontop/airlines",
+  "r5": "vert:http://valuenet/ontop/airlines#abbreviation",
+  "r6": "vert:http://valuenet/ontop/airports#airportcode",
+  "r7": "vert:http://valuenet/ontop/airports#airportname",
+  "r8": "vert:http://valuenet/ontop/airports#city",
+  "r9": "horiz:http://valuenet/ontop/airports",
+  "r10": "horiz:http://valuenet/ontop/flights",
+  "r11": "vert:http://valuenet/ontop/airports#country",
+  "r12": "vert:http://valuenet/ontop/flights#sourceairport",
+  "r13": "vert:http://valuenet/ontop/flights#destairport",
+  "r14": "vert:http://valuenet/ontop/flights#ref-destairport",
+  "r15": "sem:http://valuenet/ontop/airports",
+  "r16": "sem:http://valuenet/ontop/flights",
+  "r17": "vert:http://valuenet/ontop/airlines#ref-uid",
+  "r18": "sem:http://valuenet/ontop/airlines",
+  "r19": "vert:http://valuenet/ontop/airlines#uid",
+  "r20": "vert:http://valuenet/ontop/flights#flightno"
+}

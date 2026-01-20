@@ -1,0 +1,21 @@
+@prefix ns1: <http://valuenet/ontop/evaluation#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/evaluation/employee_id=10;year_awarded=2016> ns1:employee_id 10 ;
+    ns1:year_awarded "2016" .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2011> ns1:employee_id 1 ;
+    ns1:year_awarded "2011" .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2016> ns1:employee_id 1 ;
+    ns1:year_awarded "2016" .
+
+<http://valuenet/ontop/evaluation/employee_id=2;year_awarded=2015> ns1:employee_id 2 ;
+    ns1:year_awarded "2015" .
+
+<http://valuenet/ontop/evaluation/employee_id=4;year_awarded=2017> ns1:employee_id 4 ;
+    ns1:year_awarded "2017" .
+
+<http://valuenet/ontop/evaluation/employee_id=7;year_awarded=2018> ns1:employee_id 7 ;
+    ns1:year_awarded "2018" .
+

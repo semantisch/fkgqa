@@ -1,0 +1,50 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 288,
+  "question_version": 1,
+  "question": "Which semesters do not have any student enrolled? List the semester name.",
+  "query": "select ?t1_semester_name where { ?t1 a :semesters . ?t1 :semesters\\#semester_name ?t1_semester_name . ?t1 :semesters\\#semester_id ?t1_semester_id .     Filter not exists {{select ?t22_semester_id where { ?t22 a :student_enrolment . ?t22 :student_enrolment\\#semester_id ?t22_semester_id .        }    } FILTER (?t1_semester_id in (?t22_semester_id))}  }",
+  "results": {
+    "vars": [
+      "t1_semester_name"
+    ],
+    "rows": [
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "fall 2010"
+        }
+      },
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "spring 2013"
+        }
+      },
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "spring 2014"
+        }
+      },
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "spring 2016"
+        }
+      },
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "spring 2017"
+        }
+      },
+      {
+        "t1_semester_name": {
+          "type": "literal",
+          "value": "winter 2018"
+        }
+      }
+    ]
+  }
+}

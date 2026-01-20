@@ -1,0 +1,135 @@
+{
+  "kg": "flight_2",
+  "query_id": 94,
+  "question_version": 1,
+  "question": "List all airline names and their abbreviations in 'USA'.",
+  "query": "select ?t1_airline ?t1_abbreviation where { ?t1 a :airlines . ?t1 :airlines\\#airline ?t1_airline . ?t1 :airlines\\#abbreviation ?t1_abbreviation . ?t1 :airlines\\#country ?t1_country . FILTER(?t1_country = 'USA') .        }",
+  "results": {
+    "vars": [
+      "t1_airline",
+      "t1_abbreviation"
+    ],
+    "rows": [
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "United Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "UAL"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "US Airways"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "USAir"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Delta Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Delta"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Southwest Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Southwest"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "American Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "American"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Northwest Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Northwest"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Continental Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Continental"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "JetBlue Airways"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "JetBlue"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Frontier Airlines"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Frontier"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "AirTran Airways"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "AirTran"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Allegiant Air"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Allegiant"
+        }
+      },
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "Virgin America"
+        },
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "Virgin"
+        }
+      }
+    ]
+  }
+}

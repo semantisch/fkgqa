@@ -1,0 +1,43 @@
+@prefix ns1: <http://valuenet/ontop/friend#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/friend/student_id=1101;friend_id=1641> ns1:student_id 1101 .
+
+<http://valuenet/ontop/friend/student_id=1247;friend_id=1501> ns1:student_id 1247 .
+
+<http://valuenet/ontop/friend/student_id=1247;friend_id=1911> ns1:student_id 1247 .
+
+<http://valuenet/ontop/friend/student_id=1304;friend_id=1661> ns1:student_id 1304 .
+
+<http://valuenet/ontop/friend/student_id=1316;friend_id=1934> ns1:student_id 1316 .
+
+<http://valuenet/ontop/friend/student_id=1381;friend_id=1247> ns1:student_id 1381 .
+
+<http://valuenet/ontop/friend/student_id=1468;friend_id=1101> ns1:student_id 1468 .
+
+<http://valuenet/ontop/friend/student_id=1468;friend_id=1641> ns1:student_id 1468 .
+
+<http://valuenet/ontop/friend/student_id=1501;friend_id=1934> ns1:student_id 1501 .
+
+<http://valuenet/ontop/friend/student_id=1510;friend_id=1381> ns1:student_id 1510 .
+
+<http://valuenet/ontop/friend/student_id=1510;friend_id=1689> ns1:student_id 1510 .
+
+<http://valuenet/ontop/friend/student_id=1661;friend_id=1025> ns1:student_id 1661 .
+
+<http://valuenet/ontop/friend/student_id=1689;friend_id=1709> ns1:student_id 1689 .
+
+<http://valuenet/ontop/friend/student_id=1689;friend_id=1782> ns1:student_id 1689 .
+
+<http://valuenet/ontop/friend/student_id=1709;friend_id=1247> ns1:student_id 1709 .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1304> ns1:student_id 1782 .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1316> ns1:student_id 1782 .
+
+<http://valuenet/ontop/friend/student_id=1782;friend_id=1468> ns1:student_id 1782 .
+
+<http://valuenet/ontop/friend/student_id=1911;friend_id=1501> ns1:student_id 1911 .
+
+<http://valuenet/ontop/friend/student_id=1934;friend_id=1304> ns1:student_id 1934 .
+

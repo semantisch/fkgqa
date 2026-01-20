@@ -1,0 +1,1 @@
+Academic records data covering students’ course enrollments and transcript tracking across terms and programs, with associated institutional and contact information.

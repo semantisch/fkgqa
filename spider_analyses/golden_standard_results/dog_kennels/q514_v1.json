@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 514,
+  "question_version": 1,
+  "question": "Tell me the number of dogs that have not received any treatment .",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE {     ?T1 a :dogs .     ?T1 :dogs\\#dog_id ?T1_dog_id .            FILTER NOT EXISTS{{            SELECT ?T22_dog_id WHERE {                 ?T22 a :treatments .                 ?T22 :treatments\\#dog_id ?T22_dog_id .                    }}         FILTER(?T1_dog_id in (?T22_dog_id)) . }}",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

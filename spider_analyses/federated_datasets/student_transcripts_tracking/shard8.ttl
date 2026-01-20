@@ -1,0 +1,38 @@
+@prefix ns1: <http://valuenet/ontop/sections#> .
+@prefix ns2: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/sections/section_id=1> ns1:section_name "a" .
+
+<http://valuenet/ontop/sections/section_id=10> ns1:section_name "k" .
+
+<http://valuenet/ontop/sections/section_id=11> ns1:section_name "l" .
+
+<http://valuenet/ontop/sections/section_id=12> ns1:section_name "o" .
+
+<http://valuenet/ontop/sections/section_id=13> ns1:section_name "p" .
+
+<http://valuenet/ontop/sections/section_id=14> ns1:section_name "u" .
+
+<http://valuenet/ontop/sections/section_id=15> ns1:section_name "y" .
+
+<http://valuenet/ontop/sections/section_id=2> ns1:section_name "b" .
+
+<http://valuenet/ontop/sections/section_id=3> ns1:section_name "c" .
+
+<http://valuenet/ontop/sections/section_id=4> ns1:section_name "d" .
+
+<http://valuenet/ontop/sections/section_id=5> ns1:section_name "e" .
+
+<http://valuenet/ontop/sections/section_id=6> ns1:section_name "f" .
+
+<http://valuenet/ontop/sections/section_id=7> ns1:section_name "g" .
+
+<http://valuenet/ontop/sections/section_id=8> ns1:section_name "h" .
+
+<http://valuenet/ontop/sections/section_id=9> ns1:section_name "j" .
+
+<http://valuenet/ontop/transcripts/transcript_id=14> ns2:transcript_id 14 .
+
+<http://valuenet/ontop/transcripts/transcript_id=9> ns2:transcript_id 9 .
+

@@ -1,0 +1,16 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=5> ns1:address_id 5 ;
+    ns1:city "Michelleburgh" ;
+    ns1:country "Haiti" ;
+    ns1:line_1 "858 Peggie Bypass Suite 212" ;
+    ns1:line_2 "Apt. 335" ;
+    ns1:state_province_county "Hawaii" ;
+    ns1:zip_postcode "446" .
+
+<http://valuenet/ontop/transcripts/transcript_id=15> ns2:transcript_id 15 .
+
+<http://valuenet/ontop/transcripts/transcript_id=7> ns2:transcript_id 7 .
+

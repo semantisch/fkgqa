@@ -1,0 +1,21 @@
+@prefix ns1: <http://valuenet/ontop/singer#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer/singer_id=1> ns1:birth_year 1.944e+03 ;
+    ns1:citizenship "France" ;
+    ns1:name "Liliane Bettencourt" ;
+    ns1:net_worth_millions 3e+01 ;
+    ns1:singer_id 1 .
+
+<http://valuenet/ontop/singer/singer_id=5> ns1:birth_year 1.94e+03 ;
+    ns1:citizenship "United States" ;
+    ns1:name "Jacqueline Mars" ;
+    ns1:net_worth_millions 1.78e+01 ;
+    ns1:singer_id 5 .
+
+<http://valuenet/ontop/singer/singer_id=8> ns1:birth_year 1.961e+03 ;
+    ns1:citizenship "United States" ;
+    ns1:name "Abigail Johnson" ;
+    ns1:net_worth_millions 1.27e+01 ;
+    ns1:singer_id 8 .
+

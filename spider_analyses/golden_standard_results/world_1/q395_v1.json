@@ -1,0 +1,26 @@
+{
+  "kg": "world_1",
+  "query_id": 395,
+  "question_version": 1,
+  "question": "Which continent has the most diverse languages?",
+  "query": "SELECT ?T1_continent (count( *) as ?aggregation_all) WHERE { ?T1 a :country . ?T2 a :countrylanguage . ?T2 :countrylanguage\\#ref-countrycode ?T1 .  ?T1 :country\\#continent ?T1_continent . ?T1 :country\\#code ?T1_code .        } GROUP BY ?T1_continent  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_continent",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_continent": {
+          "type": "literal",
+          "value": "Africa"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "310",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

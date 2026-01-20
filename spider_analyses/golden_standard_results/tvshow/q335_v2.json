@@ -1,0 +1,25 @@
+{
+  "kg": "tvshow",
+  "query_id": 335,
+  "question_version": 2,
+  "question": "What is the series name and country of all TV channels that are playing cartoons directed by Ben Jones and cartoons directed by Michael Chang?",
+  "query": "select distinct ?t1_series_name ?t1_country where { ?t1 a :tv_channel . ?t2 a :cartoon . ?t2 :cartoon\\#ref-channel ?t1 .  ?t1 :tv_channel\\#series_name ?t1_series_name . ?t1 :tv_channel\\#country ?t1_country . ?t2 :cartoon\\#directed_by ?t2_directed_by . FILTER(?t2_directed_by = 'Michael Chang') . FILTER (?t1_series_name in (?t3_series_name)) . FILTER (?t1_country in (?t3_country)) .   ?t3 a :tv_channel . ?t4 a :cartoon . ?t4 :cartoon\\#ref-channel ?t3 .  ?t3 :tv_channel\\#series_name ?t3_series_name . ?t3 :tv_channel\\#country ?t3_country . ?t4 :cartoon\\#directed_by ?t4_directed_by .  FILTER(?t4_directed_by = 'Ben Jones') .             }",
+  "results": {
+    "vars": [
+      "t1_series_name",
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_series_name": {
+          "type": "literal",
+          "value": "MTV Dance"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "United Kingdom"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Employment and staffing information linking individual workers to retail locations with start dates and work-time status alongside basic personal and store profile details.

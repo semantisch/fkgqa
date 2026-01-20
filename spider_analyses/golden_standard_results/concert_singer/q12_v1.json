@@ -1,0 +1,70 @@
+{
+  "kg": "concert_singer",
+  "query_id": 12,
+  "question_version": 1,
+  "question": "Show the stadium name and the number of concerts in each stadium.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :stadium . ?T2 a :concert . ?T2 :concert\\#ref-stadium_id ?T1 .  ?T1 :stadium\\#name ?T1_name .        } GROUP BY ?T1_name",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Stark's Park"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Somerset Park"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Recreation Park"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Balmoor"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Glebe Park"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

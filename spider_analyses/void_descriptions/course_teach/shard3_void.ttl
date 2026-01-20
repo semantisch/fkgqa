@@ -1,0 +1,61 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:course_teach:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/teacher> ;
+            void:distinctObjects 29 ;
+            void:distinctSubjects 7 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/teacher#name> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/teacher#hometown> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/teacher#age> ;
+                    void:triples 7 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 7 ;
+                    void:property rdf:type ;
+                    void:triples 7 ],
+                [ void:distinctObjects 7 ;
+                    void:distinctSubjects 7 ;
+                    void:property <http://valuenet/ontop/teacher#teacher_id> ;
+                    void:triples 7 ] ;
+            void:triples 35 ] ;
+    void:classes 1 ;
+    void:distinctObjects 29 ;
+    void:distinctSubjects 7 ;
+    void:entities 7 ;
+    void:exampleResource <http://valuenet/ontop/teacher/teacher_id=7> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/teacher#hometown> ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/teacher#name> ;
+            void:triples 7 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 7 ;
+            void:property rdf:type ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/teacher#age> ;
+            void:triples 7 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 7 ;
+            void:property <http://valuenet/ontop/teacher#teacher_id> ;
+            void:triples 7 ] ;
+    void:triples 35 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/teacher#>,
+        rdf: .
+

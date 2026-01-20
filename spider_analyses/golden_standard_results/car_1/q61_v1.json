@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 61,
+  "question_version": 1,
+  "question": "What is the average miles per gallon(mpg) of the cars with 4 cylinders?",
+  "query": "select (avg( ?t1_mpg) as ?aggregation_t1_mpg_144 ) where { ?t1 a :cars_data . ?t1 :cars_data\\#mpg ?t1_mpg . ?t1 :cars_data\\#cylinders ?t1_cylinders . FILTER(?t1_cylinders = 4) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_mpg_144"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_mpg_144": {
+          "type": "literal",
+          "value": "28.862318794202878",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

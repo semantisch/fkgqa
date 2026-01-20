@@ -1,0 +1,38 @@
+{
+  "kg": "museum_visit",
+  "query_id": 216,
+  "question_version": 1,
+  "question": "What is the name of the museum that had no visitor yet?",
+  "query": "select ?t1_name where { ?t1 a :museum . ?t1 :museum\\#name ?t1_name . ?t1 :museum\\#museum_id ?t1_museum_id .     Filter not exists {{select ?t22_museum_id where { ?t22 a :visit . ?t22 :visit\\#museum_id ?t22_museum_id .        }    } FILTER (?t1_museum_id in (?t22_museum_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jefferson Development Museum"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "RiverPark Museum"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Place Tower Museum"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Central City District Residential Museum"
+        }
+      }
+    ]
+  }
+}

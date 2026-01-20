@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 417,
+  "question_version": 2,
+  "question": "What are the names of cities in Europe for which English is not the official language?",
+  "query": "select distinct ?t1_name where { ?t1 a :city . ?t2 a :country . ?t1 :city\\#ref-countrycode ?t2 .  ?t1 :city\\#name ?t1_name . ?t2 :country\\#continent ?t2_continent . ?t2 :country\\#name ?t2_name . FILTER(?t2_continent = 'Europe') .     Filter not exists {{select ?t23_name where { ?t23 a :country . ?t24 a :countrylanguage . ?t24 :countrylanguage\\#ref-countrycode ?t23 .  ?t23 :country\\#name ?t23_name . ?t24 :countrylanguage\\#isofficial ?t24_isofficial . ?t24 :countrylanguage\\#language ?t24_language . FILTER(?t24_isofficial = 'T' && ?t24_language = 'English') .        }    } FILTER (?t2_name in (?t23_name))}  }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

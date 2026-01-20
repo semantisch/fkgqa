@@ -1,0 +1,37 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 181,
+  "question_version": 2,
+  "question": "What are the ids and texts of paragraphs in the document titled 'Welcome to NY'?",
+  "query": "select ?t1_paragraph_id ?t1_paragraph_text where { ?t1 a :paragraphs . ?t2 a :documents . ?t1 :paragraphs\\#ref-document_id ?t2 .  ?t1 :paragraphs\\#paragraph_id ?t1_paragraph_id . ?t1 :paragraphs\\#paragraph_text ?t1_paragraph_text . ?t2 :documents\\#document_name ?t2_document_name . FILTER(?t2_document_name = 'Welcome to NY') .        }",
+  "results": {
+    "vars": [
+      "t1_paragraph_id",
+      "t1_paragraph_text"
+    ],
+    "rows": [
+      {
+        "t1_paragraph_id": {
+          "type": "literal",
+          "value": "16615",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_paragraph_text": {
+          "type": "literal",
+          "value": "Japan"
+        }
+      },
+      {
+        "t1_paragraph_id": {
+          "type": "literal",
+          "value": "608931827",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_paragraph_text": {
+          "type": "literal",
+          "value": "Micronesia"
+        }
+      }
+    ]
+  }
+}

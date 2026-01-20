@@ -1,0 +1,20 @@
+{
+  "kg": "network_1",
+  "query_id": 468,
+  "question_version": 2,
+  "question": "What are the names of high schoolers who have 3 or more friends?",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :highschooler . ?T2 a :friend . ?T2 :friend\\#ref-student_id ?T1 . ?T1 :highschooler\\#name ?T1_name . ?T1 :highschooler\\#id ?T1_id . } GROUP BY ?T1_id ?T1_name HAVING(count( *) >= 3)",
+  "results": {
+    "vars": [
+      "T1_name"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Andrew"
+        }
+      }
+    ]
+  }
+}

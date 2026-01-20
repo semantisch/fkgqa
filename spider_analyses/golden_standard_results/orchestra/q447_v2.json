@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 447,
+  "question_version": 2,
+  "question": "What are the names of conductors who have conducted orchestras founded after the year 2008?",
+  "query": "select ?t1_name where { ?t1 a :conductor . ?t2 a :orchestra . ?t2 :orchestra\\#ref-conductor_id ?t1 .  ?t1 :conductor\\#name ?t1_name . ?t2 :orchestra\\#year_of_founded ?t2_year_of_founded . FILTER(?t2_year_of_founded > 2008) .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": []
+  }
+}

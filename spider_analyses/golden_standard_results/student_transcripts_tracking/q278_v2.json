@@ -1,0 +1,165 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 278,
+  "question_version": 2,
+  "question": "What are the names and descriptions for all the sections?",
+  "query": "select ?t1_section_name ?t1_section_description where { ?t1 a :sections . ?t1 :sections\\#section_name ?t1_section_name . ?t1 :sections\\#section_description ?t1_section_description .        }",
+  "results": {
+    "vars": [
+      "t1_section_name",
+      "t1_section_description"
+    ],
+    "rows": [
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "a"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "non"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "b"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "voluptatem"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "c"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "qui"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "d"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "voluptas"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "e"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "ex"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "f"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "doloremque"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "g"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "provident"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "h"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "et"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "j"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "quis"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "k"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "nesciunt"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "l"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "ad"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "o"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "et"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "p"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "facilis"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "u"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "reprehenderit"
+        }
+      },
+      {
+        "t1_section_name": {
+          "type": "literal",
+          "value": "y"
+        },
+        "t1_section_description": {
+          "type": "literal",
+          "value": "qui"
+        }
+      }
+    ]
+  }
+}

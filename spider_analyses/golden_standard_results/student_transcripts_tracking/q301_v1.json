@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 301,
+  "question_version": 1,
+  "question": "What is the last transcript release date?",
+  "query": "select ?t1_transcript_date where { ?t1 a :transcripts . ?t1 :transcripts\\#transcript_date ?t1_transcript_date . ?t1 :transcripts\\#transcript_date ?t1_transcript_date .        }   order by desc (?t1_transcript_date) limit 1",
+  "results": {
+    "vars": [
+      "t1_transcript_date"
+    ],
+    "rows": [
+      {
+        "t1_transcript_date": {
+          "type": "literal",
+          "value": "2013-06-30T13:01:40",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

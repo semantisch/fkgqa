@@ -1,0 +1,44 @@
+{
+  "kg": "poker_player",
+  "query_id": 352,
+  "question_version": 1,
+  "question": "What are the names of poker players in descending order of earnings?",
+  "query": "select ?t1_name where { ?t1 a :people . ?t2 a :poker_player . ?t2 :poker_player\\#ref-people_id ?t1 .  ?t1 :people\\#name ?t1_name . ?t2 :poker_player\\#earnings ?t2_earnings .        }  order by desc (?t2_earnings)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Maksim Botin"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Aleksey Ostapenko"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Teodor Salparov"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Semen Poltavskiy"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Yevgeni Sivozhelez"
+        }
+      }
+    ]
+  }
+}

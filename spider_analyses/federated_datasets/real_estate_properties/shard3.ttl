@@ -1,0 +1,83 @@
+@prefix ns1: <http://valuenet/ontop/properties#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/properties/property_id=1> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 4201.8000 ;
+    ns1:apt_feature_1 "aut" ;
+    ns1:apt_feature_2 "suscipit" ;
+    ns1:buyer_offered_price 1.6800 ;
+    ns1:date_on_market "1991-06-21T23:52:10"^^xsd:dateTime ;
+    ns1:date_sold "1979-05-13T16:58:06"^^xsd:dateTime ;
+    ns1:property_address """4745 Emerson Stravenue Suite 829
+South Garret, IN 16772-5682""" ;
+    ns1:property_id 1 ;
+    ns1:property_name "park" ;
+    ns1:property_type_code "House" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=House> ;
+    ns1:room_count 7 ;
+    ns1:vendor_requested_price 372652.2909 .
+
+<http://valuenet/ontop/properties/property_id=11> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 170766.4720 ;
+    ns1:apt_feature_1 "et" ;
+    ns1:apt_feature_2 "est" ;
+    ns1:buyer_offered_price 13991131.4340 ;
+    ns1:date_on_market "1981-08-23T05:40:38"^^xsd:dateTime ;
+    ns1:date_sold "1997-11-07T20:22:05"^^xsd:dateTime ;
+    ns1:property_address """2088 Bashirian Fork Suite 337
+Faustinoport, MT 16771-9320""" ;
+    ns1:property_id 11 ;
+    ns1:property_name "murray hill" ;
+    ns1:property_type_code "Other" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Other> ;
+    ns1:room_count 2 ;
+    ns1:vendor_requested_price 6713620.9000 .
+
+<http://valuenet/ontop/properties/property_id=12> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 456840888.1600 ;
+    ns1:apt_feature_1 "qui" ;
+    ns1:apt_feature_2 "autem" ;
+    ns1:buyer_offered_price 2.0000 ;
+    ns1:date_on_market "2016-05-24T09:57:45"^^xsd:dateTime ;
+    ns1:date_sold "1980-07-08T16:13:17"^^xsd:dateTime ;
+    ns1:property_address """743 Ephraim Greens
+Anniemouth, HI 47084-3853""" ;
+    ns1:property_id 12 ;
+    ns1:property_name "ten tower" ;
+    ns1:property_type_code "Apartment" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Apartment> ;
+    ns1:room_count 5 ;
+    ns1:vendor_requested_price 305.0000 .
+
+<http://valuenet/ontop/properties/property_id=13> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 44132.4621 ;
+    ns1:apt_feature_1 "fuga" ;
+    ns1:apt_feature_2 "aut" ;
+    ns1:buyer_offered_price 0.0000 ;
+    ns1:date_on_market "2000-08-07T06:59:14"^^xsd:dateTime ;
+    ns1:date_sold "1973-02-24T02:56:06"^^xsd:dateTime ;
+    ns1:property_address """60845 Else Highway Apt. 826
+South Dougfort, CO 43200-4258""" ;
+    ns1:property_id 13 ;
+    ns1:property_name "chelsea" ;
+    ns1:property_type_code "Other" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Other> ;
+    ns1:room_count 2 ;
+    ns1:vendor_requested_price 2198735.0950 .
+
+<http://valuenet/ontop/properties/property_id=14> a <http://valuenet/ontop/properties> ;
+    ns1:agreed_selling_price 0.0000 ;
+    ns1:apt_feature_1 "et" ;
+    ns1:apt_feature_2 "eos" ;
+    ns1:buyer_offered_price 2449185.2000 ;
+    ns1:date_on_market "1986-12-31T10:05:32"^^xsd:dateTime ;
+    ns1:date_sold "1987-12-07T07:41:27"^^xsd:dateTime ;
+    ns1:property_address """1474 Dibbert Fields Suite 055
+South Renee, IN 58286-3097""" ;
+    ns1:property_id 14 ;
+    ns1:property_name "wall street" ;
+    ns1:property_type_code "Other" ;
+    ns1:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Other> ;
+    ns1:room_count 7 ;
+    ns1:vendor_requested_price 78.7208 .
+

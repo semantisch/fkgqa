@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 179,
+  "question_version": 2,
+  "question": "Count the number of paragraphs in the document named 'Summer Show'.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :paragraphs . ?t2 a :documents . ?t1 :paragraphs\\#ref-document_id ?t2 .  ?t2 :documents\\#document_name ?t2_document_name . FILTER(?t2_document_name = 'Summer Show') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

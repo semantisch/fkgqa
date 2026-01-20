@@ -1,0 +1,13 @@
+{
+  "kg": "real_estate_properties",
+  "query_id": 540,
+  "question_version": 2,
+  "question": "Show the property type descriptions of properties belonging to that code.",
+  "query": "select ?t1_feature_type_name where { ?t1 a :reference_feature_types . ?t2 a :other_available_features . ?t2 :other_available_features\\#ref-feature_type_code ?t1 .  ?t1 :reference_feature_types\\#feature_type_name ?t1_feature_type_name . ?t2 :other_available_features\\#feature_name ?t2_feature_name . FILTER(?t2_feature_name = 'AirCon') .        }",
+  "results": {
+    "vars": [
+      "t1_feature_type_name"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 508,
+  "question_version": 1,
+  "question": "How many professionals have performed any treatment to dogs?",
+  "query": "select distinct (count(distinct ?t1_professional_id) as ?aggregation_t1_professional_id_132 ) where { ?t1 a :treatments . ?t1 :treatments\\#professional_id ?t1_professional_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_professional_id_132"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_professional_id_132": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

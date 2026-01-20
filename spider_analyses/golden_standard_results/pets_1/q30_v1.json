@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 30,
+  "question_version": 1,
+  "question": "Find the number of distinct type of pets.",
+  "query": "select distinct (count(distinct ?t1_pettype) as ?aggregation_t1_pettype_98 ) where { ?t1 a :pets . ?t1 :pets\\#pettype ?t1_pettype .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_pettype_98"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_pettype_98": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 159,
+  "question_version": 2,
+  "question": "What are the ids, version numbers, and type codes for each template?",
+  "query": "select ?t1_template_id ?t1_version_number ?t1_template_type_code where { ?t1 a :templates . ?t1 :templates\\#template_id ?t1_template_id . ?t1 :templates\\#version_number ?t1_version_number . ?t1 :templates\\#template_type_code ?t1_template_type_code .        }",
+  "results": {
+    "vars": [
+      "t1_template_id",
+      "t1_version_number",
+      "t1_template_type_code"
+    ],
+    "rows": [
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "CV"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "16",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "CV"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "23",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "24",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "20",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_version_number": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      }
+    ]
+  }
+}

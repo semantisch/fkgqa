@@ -1,0 +1,20 @@
+{
+  "kg": "poker_player",
+  "query_id": 355,
+  "question_version": 2,
+  "question": "Return the nationalities for which there are two or more people.",
+  "query": "select ?t1_nationality where { ?t1 a :people . ?t1 :people\\#nationality ?t1_nationality .        } group by ?t1_nationality   having(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "t1_nationality"
+    ],
+    "rows": [
+      {
+        "t1_nationality": {
+          "type": "literal",
+          "value": "Russia"
+        }
+      }
+    ]
+  }
+}

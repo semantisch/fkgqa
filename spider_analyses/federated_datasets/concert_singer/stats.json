@@ -1,0 +1,36 @@
+{
+  "kg": "concert_singer",
+  "input_ttl": "dev_set_clean/materialized_triples/concert_singer.ttl",
+  "total_triples": 212,
+  "shards_total_triples": 212,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/singer",
+      "triple_count": 14
+    },
+    "2": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 58
+    },
+    "3": {
+      "rule": "vert:http://valuenet/ontop/stadium#capacity",
+      "triple_count": 16
+    },
+    "4": {
+      "rule": "vert:http://valuenet/ontop/stadium#name",
+      "triple_count": 27
+    },
+    "5": {
+      "rule": "horiz:http://valuenet/ontop/concert",
+      "triple_count": 6
+    },
+    "6": {
+      "rule": "sem:http://valuenet/ontop/singer_in_concert",
+      "triple_count": 46
+    }
+  },
+  "base_shard": {
+    "triple_count": 45,
+    "path": "shard_base.ttl"
+  }
+}

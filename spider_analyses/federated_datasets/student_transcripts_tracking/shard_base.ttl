@@ -1,0 +1,519 @@
+@prefix ns1: <http://valuenet/ontop/sections#> .
+@prefix ns2: <http://valuenet/ontop/student_enrolment_courses#> .
+@prefix ns3: <http://valuenet/ontop/student_enrolment#> .
+@prefix ns4: <http://valuenet/ontop/degree_programs#> .
+@prefix ns5: <http://valuenet/ontop/transcript_contents#> .
+@prefix ns6: <http://valuenet/ontop/semesters#> .
+@prefix ns7: <http://valuenet/ontop/departments#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=1> ns4:degree_program_id 1 ;
+    ns4:degree_summary_description "architecto" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=13> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=13> ns4:degree_program_id 13 ;
+    ns4:degree_summary_description "quam" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=7> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=14> ns4:degree_program_id 14 ;
+    ns4:degree_summary_description "et" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=2> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=15> ns4:degree_program_id 15 ;
+    ns4:degree_summary_description "esse" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=12> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=6> ns4:degree_program_id 6 ;
+    ns4:degree_summary_description "aperiam" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=8> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=7> ns4:degree_program_id 7 ;
+    ns4:degree_summary_description "assumenda" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=14> .
+
+<http://valuenet/ontop/departments/department_id=1> ns7:department_description "error" ;
+    ns7:department_id 1 .
+
+<http://valuenet/ontop/departments/department_id=10> ns7:department_description "non" ;
+    ns7:department_id 10 .
+
+<http://valuenet/ontop/departments/department_id=5> ns7:department_description "nihil" ;
+    ns7:department_id 5 .
+
+<http://valuenet/ontop/departments/department_id=6> ns7:department_description "autem" ;
+    ns7:department_id 6 .
+
+<http://valuenet/ontop/departments/department_id=9> ns7:department_description "dolorem" ;
+    ns7:department_id 9 .
+
+<http://valuenet/ontop/sections/section_id=1> ns1:course_id 9 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=9> ;
+    ns1:section_description "non" ;
+    ns1:section_id 1 .
+
+<http://valuenet/ontop/sections/section_id=10> ns1:course_id 14 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=14> ;
+    ns1:section_description "nesciunt" ;
+    ns1:section_id 10 .
+
+<http://valuenet/ontop/sections/section_id=11> ns1:course_id 1 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=1> ;
+    ns1:section_description "ad" ;
+    ns1:section_id 11 .
+
+<http://valuenet/ontop/sections/section_id=12> ns1:course_id 4 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=4> ;
+    ns1:section_description "et" ;
+    ns1:section_id 12 .
+
+<http://valuenet/ontop/sections/section_id=13> ns1:course_id 5 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=5> ;
+    ns1:section_description "facilis" ;
+    ns1:section_id 13 .
+
+<http://valuenet/ontop/sections/section_id=14> ns1:course_id 6 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=6> ;
+    ns1:section_description "reprehenderit" ;
+    ns1:section_id 14 .
+
+<http://valuenet/ontop/sections/section_id=15> ns1:course_id 10 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=10> ;
+    ns1:section_description "qui" ;
+    ns1:section_id 15 .
+
+<http://valuenet/ontop/sections/section_id=2> ns1:course_id 2 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=2> ;
+    ns1:section_description "voluptatem" ;
+    ns1:section_id 2 .
+
+<http://valuenet/ontop/sections/section_id=3> ns1:course_id 8 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=8> ;
+    ns1:section_description "qui" ;
+    ns1:section_id 3 .
+
+<http://valuenet/ontop/sections/section_id=4> ns1:course_id 1 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=1> ;
+    ns1:section_description "voluptas" ;
+    ns1:section_id 4 .
+
+<http://valuenet/ontop/sections/section_id=5> ns1:course_id 5 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=5> ;
+    ns1:section_description "ex" ;
+    ns1:section_id 5 .
+
+<http://valuenet/ontop/sections/section_id=6> ns1:course_id 7 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=7> ;
+    ns1:section_description "doloremque" ;
+    ns1:section_id 6 .
+
+<http://valuenet/ontop/sections/section_id=7> ns1:course_id 12 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=12> ;
+    ns1:section_description "provident" ;
+    ns1:section_id 7 .
+
+<http://valuenet/ontop/sections/section_id=8> ns1:course_id 14 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=14> ;
+    ns1:section_description "et" ;
+    ns1:section_id 8 .
+
+<http://valuenet/ontop/sections/section_id=9> ns1:course_id 8 ;
+    ns1:ref-course_id <http://valuenet/ontop/courses/course_id=8> ;
+    ns1:section_description "quis" ;
+    ns1:section_id 9 .
+
+<http://valuenet/ontop/semesters/semester_id=10> ns6:semester_description "f" ;
+    ns6:semester_name "spring 2016" .
+
+<http://valuenet/ontop/semesters/semester_id=11> ns6:semester_description "g" ;
+    ns6:semester_name "spring 2017" .
+
+<http://valuenet/ontop/semesters/semester_id=14> ns6:semester_description "t" ;
+    ns6:semester_name "winter 2018" .
+
+<http://valuenet/ontop/semesters/semester_id=3> ns6:semester_description "w" ;
+    ns6:semester_name "fall 2010" .
+
+<http://valuenet/ontop/semesters/semester_id=7> ns6:semester_description "y" ;
+    ns6:semester_name "spring 2013" .
+
+<http://valuenet/ontop/semesters/semester_id=8> ns6:semester_description "x" ;
+    ns6:semester_name "spring 2014" .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=1> ns3:degree_program_id 12 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=12> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=13> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=14> ;
+    ns3:semester_id 13 ;
+    ns3:student_enrolment_id 1 ;
+    ns3:student_id 14 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=11> ns3:degree_program_id 10 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=10> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=13> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=4> ;
+    ns3:semester_id 13 ;
+    ns3:student_enrolment_id 11 ;
+    ns3:student_id 4 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=12> ns3:degree_program_id 9 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=9> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=2> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=5> ;
+    ns3:semester_id 2 ;
+    ns3:student_enrolment_id 12 ;
+    ns3:student_id 5 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=15> ns3:degree_program_id 2 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=2> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=4> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=6> ;
+    ns3:semester_id 4 ;
+    ns3:student_enrolment_id 15 ;
+    ns3:student_id 6 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=3> ns3:degree_program_id 10 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=10> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=2> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=7> ;
+    ns3:semester_id 2 ;
+    ns3:student_enrolment_id 3 ;
+    ns3:student_id 7 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=7> ns3:degree_program_id 9 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=9> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=9> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=4> ;
+    ns3:semester_id 9 ;
+    ns3:student_enrolment_id 7 ;
+    ns3:student_id 4 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=1> ns2:course_id 6 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=6> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=8> ;
+    ns2:student_course_id 1 ;
+    ns2:student_enrolment_id 8 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=438800> ns2:course_id 3 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=3> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=4> ;
+    ns2:student_course_id 438800 ;
+    ns2:student_enrolment_id 4 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=604750> ns2:course_id 4 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=4> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=6> ;
+    ns2:student_course_id 604750 ;
+    ns2:student_enrolment_id 6 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=681404> ns2:course_id 10 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=10> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=4> ;
+    ns2:student_course_id 681404 ;
+    ns2:student_enrolment_id 4 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=83814225> ns2:course_id 12 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=12> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=14> ;
+    ns2:student_course_id 83814225 ;
+    ns2:student_enrolment_id 14 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=9860> ns2:course_id 14 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=14> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=10> ;
+    ns2:student_course_id 9860 ;
+    ns2:student_enrolment_id 10 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=11> ns4:degree_program_id 11 ;
+    ns4:degree_summary_description "aut" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=14> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=3> ns4:degree_program_id 3 ;
+    ns4:degree_summary_description "placeat" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=13> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=5> ns4:degree_program_id 5 ;
+    ns4:degree_summary_description "officiis" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=11> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=8> ns4:degree_program_id 8 ;
+    ns4:degree_summary_description "earum" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=15> .
+
+<http://valuenet/ontop/departments/department_id=11> ns7:department_description "consequatur" ;
+    ns7:department_id 11 .
+
+<http://valuenet/ontop/departments/department_id=12> ns7:department_description "ea" ;
+    ns7:department_id 12 .
+
+<http://valuenet/ontop/departments/department_id=15> ns7:department_description "nisi" ;
+    ns7:department_id 15 .
+
+<http://valuenet/ontop/departments/department_id=3> ns7:department_description "aliquam" ;
+    ns7:department_id 3 .
+
+<http://valuenet/ontop/departments/department_id=4> ns7:department_description "natus" ;
+    ns7:department_id 4 .
+
+<http://valuenet/ontop/departments/department_id=7> ns7:department_description "doloribus" ;
+    ns7:department_id 7 .
+
+<http://valuenet/ontop/semesters/semester_id=1> ns6:semester_description "x" ;
+    ns6:semester_name "spring 2010" .
+
+<http://valuenet/ontop/semesters/semester_id=12> ns6:semester_description "m" ;
+    ns6:semester_name "spring 2018" .
+
+<http://valuenet/ontop/semesters/semester_id=4> ns6:semester_description "c" ;
+    ns6:semester_name "winter 2010" .
+
+<http://valuenet/ontop/semesters/semester_id=5> ns6:semester_description "c" ;
+    ns6:semester_name "spring 2018" .
+
+<http://valuenet/ontop/semesters/semester_id=6> ns6:semester_description "l" ;
+    ns6:semester_name "spring 2012" .
+
+<http://valuenet/ontop/semesters/semester_id=9> ns6:semester_description "x" ;
+    ns6:semester_name "spring 2015" .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=10> ns3:degree_program_id 11 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=11> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=2> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=7> ;
+    ns3:semester_id 2 ;
+    ns3:student_enrolment_id 10 ;
+    ns3:student_id 7 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=13> ns3:degree_program_id 2 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=2> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=12> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=6> ;
+    ns3:semester_id 12 ;
+    ns3:student_enrolment_id 13 ;
+    ns3:student_id 6 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=2> ns3:degree_program_id 4 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=4> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=2> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=9> ;
+    ns3:semester_id 2 ;
+    ns3:student_enrolment_id 2 ;
+    ns3:student_id 9 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=6> ns3:degree_program_id 3 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=3> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=13> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=1> ;
+    ns3:semester_id 13 ;
+    ns3:student_enrolment_id 6 ;
+    ns3:student_id 1 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=8> ns3:degree_program_id 8 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=8> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=5> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=12> ;
+    ns3:semester_id 5 ;
+    ns3:student_enrolment_id 8 ;
+    ns3:student_id 12 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=2> ns2:course_id 14 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=14> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=5> ;
+    ns2:student_course_id 2 ;
+    ns2:student_enrolment_id 5 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=28982908> ns2:course_id 8 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=8> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=9> ;
+    ns2:student_course_id 28982908 ;
+    ns2:student_enrolment_id 9 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=45105806> ns2:course_id 13 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=13> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=14> ;
+    ns2:student_course_id 45105806 ;
+    ns2:student_enrolment_id 14 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=7> ns2:course_id 11 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=11> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=5> ;
+    ns2:student_course_id 7 ;
+    ns2:student_enrolment_id 5 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=70882679> ns2:course_id 13 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=13> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=9> ;
+    ns2:student_course_id 70882679 ;
+    ns2:student_enrolment_id 9 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=8> ns2:course_id 2 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=2> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=5> ;
+    ns2:student_course_id 8 ;
+    ns2:student_enrolment_id 5 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=10> ns4:degree_program_id 10 ;
+    ns4:degree_summary_description "aut" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=8> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=12> ns4:degree_program_id 12 ;
+    ns4:degree_summary_description "qui" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=4> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=2> ns4:degree_program_id 2 ;
+    ns4:degree_summary_description "cumque" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=2> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=4> ns4:degree_program_id 4 ;
+    ns4:degree_summary_description "unde" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=8> .
+
+<http://valuenet/ontop/departments/department_id=13> ns7:department_description "consequatur" ;
+    ns7:department_id 13 .
+
+<http://valuenet/ontop/departments/department_id=14> ns7:department_description "in" ;
+    ns7:department_id 14 .
+
+<http://valuenet/ontop/departments/department_id=2> ns7:department_description "nostrum" ;
+    ns7:department_id 2 .
+
+<http://valuenet/ontop/semesters/semester_id=15> ns6:semester_description "o" ;
+    ns6:semester_name "spring 2019" .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=14> ns3:degree_program_id 9 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=9> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=15> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=6> ;
+    ns3:semester_id 15 ;
+    ns3:student_enrolment_id 14 ;
+    ns3:student_id 6 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=9> ns3:degree_program_id 12 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=12> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=6> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=7> ;
+    ns3:semester_id 6 ;
+    ns3:student_enrolment_id 9 ;
+    ns3:student_id 7 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=96> ns2:course_id 2 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=2> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=4> ;
+    ns2:student_course_id 96 ;
+    ns2:student_enrolment_id 4 .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=9> ns4:degree_program_id 9 ;
+    ns4:degree_summary_description "voluptas" ;
+    ns4:ref-department_id <http://valuenet/ontop/departments/department_id=3> .
+
+<http://valuenet/ontop/departments/department_id=8> ns7:department_description "nihil" ;
+    ns7:department_id 8 .
+
+<http://valuenet/ontop/semesters/semester_id=13> ns6:semester_description "q" ;
+    ns6:semester_name "fall 2018" .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=4> ns3:degree_program_id 4 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=4> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=15> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=9> ;
+    ns3:semester_id 15 ;
+    ns3:student_enrolment_id 4 ;
+    ns3:student_id 9 .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=5> ns3:degree_program_id 5 ;
+    ns3:ref-degree_program_id <http://valuenet/ontop/degree_programs/degree_program_id=5> ;
+    ns3:ref-semester_id <http://valuenet/ontop/semesters/semester_id=1> ;
+    ns3:ref-student_id <http://valuenet/ontop/students/student_id=14> ;
+    ns3:semester_id 1 ;
+    ns3:student_enrolment_id 5 ;
+    ns3:student_id 14 .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=76> ns2:course_id 10 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=10> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=13> ;
+    ns2:student_course_id 76 ;
+    ns2:student_enrolment_id 13 .
+
+<http://valuenet/ontop/semesters/semester_id=2> ns6:semester_description "g" ;
+    ns6:semester_name "summer 2010" .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=0> ns2:course_id 6 ;
+    ns2:ref-course_id <http://valuenet/ontop/courses/course_id=6> ;
+    ns2:ref-student_enrolment_id <http://valuenet/ontop/student_enrolment/student_enrolment_id=2> ;
+    ns2:student_course_id 0 ;
+    ns2:student_enrolment_id 2 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=0> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=5> ;
+    ns5:student_course_id 0 ;
+    ns5:transcript_id 5 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=0> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=6> ;
+    ns5:student_course_id 0 ;
+    ns5:transcript_id 6 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=76> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=12> ;
+    ns5:student_course_id 76 ;
+    ns5:transcript_id 12 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=7> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=4> ;
+    ns5:student_course_id 7 ;
+    ns5:transcript_id 4 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=28982908> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=11> ;
+    ns5:student_course_id 28982908 ;
+    ns5:transcript_id 11 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=2> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=8> ;
+    ns5:student_course_id 2 ;
+    ns5:transcript_id 8 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=70882679> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=6> ;
+    ns5:student_course_id 70882679 ;
+    ns5:transcript_id 6 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=96> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=8> ;
+    ns5:student_course_id 96 ;
+    ns5:transcript_id 8 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=76> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=15> ;
+    ns5:student_course_id 76 ;
+    ns5:transcript_id 15 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=96> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=13> ;
+    ns5:student_course_id 96 ;
+    ns5:transcript_id 13 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=8> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=5> ;
+    ns5:student_course_id 8 ;
+    ns5:transcript_id 5 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=0> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=15> ;
+    ns5:student_course_id 0 ;
+    ns5:transcript_id 15 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=45105806> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=8> ;
+    ns5:student_course_id 45105806 ;
+    ns5:transcript_id 8 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=0> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=2> ;
+    ns5:student_course_id 0 ;
+    ns5:transcript_id 2 .
+
+[] ns5:ref-student_course_id <http://valuenet/ontop/student_enrolment_courses/student_course_id=76> ;
+    ns5:ref-transcript_id <http://valuenet/ontop/transcripts/transcript_id=9> ;
+    ns5:student_course_id 76 ;
+    ns5:transcript_id 9 .
+

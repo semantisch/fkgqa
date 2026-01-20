@@ -1,0 +1,75 @@
+{
+  "kg": "poker_player",
+  "query_id": 342,
+  "question_version": 2,
+  "question": "What are the final tables made and best finishes for all poker players?",
+  "query": "select ?t1_final_table_made ?t1_best_finish where { ?t1 a :poker_player . ?t1 :poker_player\\#final_table_made ?t1_final_table_made . ?t1 :poker_player\\#best_finish ?t1_best_finish .        }",
+  "results": {
+    "vars": [
+      "t1_final_table_made",
+      "t1_best_finish"
+    ],
+    "rows": [
+      {
+        "t1_final_table_made": {
+          "type": "literal",
+          "value": "42.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_best_finish": {
+          "type": "literal",
+          "value": "1.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_final_table_made": {
+          "type": "literal",
+          "value": "10.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_best_finish": {
+          "type": "literal",
+          "value": "2.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_final_table_made": {
+          "type": "literal",
+          "value": "21.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_best_finish": {
+          "type": "literal",
+          "value": "1.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_final_table_made": {
+          "type": "literal",
+          "value": "19.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_best_finish": {
+          "type": "literal",
+          "value": "2.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_final_table_made": {
+          "type": "literal",
+          "value": "26.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_best_finish": {
+          "type": "literal",
+          "value": "3.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kg": "concert_singer",
+  "query_id": 7,
+  "question_version": 1,
+  "question": "List all song names by singers above the average age.",
+  "query": "select ?t1_song_name where { ?t1 a :singer . ?t1 :singer\\#song_name ?t1_song_name . ?t1 :singer\\#age ?t1_age . FILTER(?t1_age > ?aggregation_t22_age_61) .       {select (avg( ?t22_age) as ?aggregation_t22_age_61 ) where { ?t22 a :singer . ?t22 :singer\\#age ?t22_age .        }    } }",
+  "results": {
+    "vars": [
+      "t1_song_name"
+    ],
+    "rows": [
+      {
+        "t1_song_name": {
+          "type": "literal",
+          "value": "You"
+        }
+      },
+      {
+        "t1_song_name": {
+          "type": "literal",
+          "value": "Sun"
+        }
+      },
+      {
+        "t1_song_name": {
+          "type": "literal",
+          "value": "Gentleman"
+        }
+      }
+    ]
+  }
+}

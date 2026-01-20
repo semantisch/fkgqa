@@ -1,0 +1,56 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard7.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 129 ;
+    void:distinctSubjects 75 ;
+    void:entities 75 ;
+    void:exampleResource <http://valuenet/ontop/car_names/makeid=279> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/countries#continent> ;
+            void:triples 1 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 37 ;
+            void:property <http://valuenet/ontop/car_names#ref-model> ;
+            void:triples 37 ],
+        [ void:distinctObjects 36 ;
+            void:distinctSubjects 37 ;
+            void:property <http://valuenet/ontop/car_names#make> ;
+            void:triples 37 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 37 ;
+            void:property <http://valuenet/ontop/car_names#model> ;
+            void:triples 37 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/countries#countryid> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/countries#countryname> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/countries#ref-continent> ;
+            void:triples 1 ],
+        [ void:distinctObjects 37 ;
+            void:distinctSubjects 37 ;
+            void:property <http://valuenet/ontop/car_names#makeid> ;
+            void:triples 37 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/continents#contid> ;
+            void:triples 1 ],
+        [ void:distinctObjects 36 ;
+            void:distinctSubjects 36 ;
+            void:property <http://valuenet/ontop/model_list#model> ;
+            void:triples 36 ] ;
+    void:triples 189 ;
+    void:vocabulary <http://valuenet/ontop/car_names#>,
+        <http://valuenet/ontop/continents#>,
+        <http://valuenet/ontop/countries#>,
+        <http://valuenet/ontop/model_list#> .
+

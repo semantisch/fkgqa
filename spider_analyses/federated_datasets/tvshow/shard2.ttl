@@ -1,0 +1,47 @@
+@prefix ns1: <http://valuenet/ontop/tv_series#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/tv_series/id=2> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "October 1, 2007" ;
+    ns1:channel "701" ;
+    ns1:id 2e+00 ;
+    ns1:rating "5.3" ;
+    ns1:rating_share "3.2/8" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=701> ;
+    ns1:share 9e+00 ;
+    ns1:viewers_m "8.23" ;
+    ns1:weekly_rank 5e+01 .
+
+<http://valuenet/ontop/tv_series/id=4> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "October 15, 2007" ;
+    ns1:channel "713" ;
+    ns1:id 4e+00 ;
+    ns1:rating "4.3" ;
+    ns1:rating_share "2.7/7" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=713> ;
+    ns1:share 7e+00 ;
+    ns1:viewers_m "6.75" ;
+    ns1:weekly_rank 6.7e+01 .
+
+<http://valuenet/ontop/tv_series/id=6> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "October 29, 2007" ;
+    ns1:channel "700" ;
+    ns1:id 6e+00 ;
+    ns1:rating "3.7" ;
+    ns1:rating_share "2.2/6" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=700> ;
+    ns1:share 6e+00 ;
+    ns1:viewers_m "5.75" ;
+    ns1:weekly_rank 7.1e+01 .
+
+<http://valuenet/ontop/tv_series/id=7> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "November 5, 2007" ;
+    ns1:channel "708" ;
+    ns1:id 7e+00 ;
+    ns1:rating "3.4" ;
+    ns1:rating_share "2.1/5" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=708> ;
+    ns1:share 6e+00 ;
+    ns1:viewers_m "5.13" ;
+    ns1:weekly_rank 8e+01 .
+

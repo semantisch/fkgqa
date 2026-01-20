@@ -1,0 +1,21 @@
+{
+  "kg": "voter_1",
+  "query_id": 369,
+  "question_version": 1,
+  "question": "What are the number of votes from state 'NY' or 'CA'?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :votes . ?T1 :votes\\#state ?T1_state . ?T1 :votes\\#state ?T1_state . FILTER(?T1_state = 'NY' || ?T1_state = 'CA') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

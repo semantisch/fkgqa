@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 413,
+  "question_version": 1,
+  "question": "What are the Asian countries which have a population larger than that of any country in Africa?",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :country . ?T1 :country\\#name ?T1_name . ?T1 :country\\#continent ?T1_continent . ?T1 :country\\#population ?T1_population . FILTER(?T1_continent = 'Asia' && ?T1_population > ?aggregation_T22_population_151) .       {SELECT (min( ?T22_population) as ?aggregation_T22_population_151 ) WHERE { ?T22 a :country . ?T22 :country\\#population ?T22_population . ?T22 :country\\#continent ?T22_continent . FILTER(?T22_continent = 'Africa') .        }    } }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

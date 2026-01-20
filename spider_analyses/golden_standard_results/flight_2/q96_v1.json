@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 96,
+  "question_version": 1,
+  "question": "How many airlines do we have?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :airlines .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

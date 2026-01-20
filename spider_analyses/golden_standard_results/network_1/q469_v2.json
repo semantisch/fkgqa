@@ -1,0 +1,20 @@
+{
+  "kg": "network_1",
+  "query_id": 469,
+  "question_version": 2,
+  "question": "Return the names of friends of the high school student Kyle.",
+  "query": "SELECT ?T5_name WHERE { ?T3 a :friend . ?T3 :friend\\#ref-friend_id ?T5 . ?T3 :friend\\#ref-student_id ?T1 . ?T1 :highschooler\\#name ?T1_name . ?T5 :highschooler\\#id ?T5_id . ?T1 :highschooler\\#id ?T1_id . ?T5 :highschooler\\#name ?T5_name . FILTER(?T1_name = 'Kyle') . }",
+  "results": {
+    "vars": [
+      "T5_name"
+    ],
+    "rows": [
+      {
+        "T5_name": {
+          "type": "literal",
+          "value": "Jordan"
+        }
+      }
+    ]
+  }
+}

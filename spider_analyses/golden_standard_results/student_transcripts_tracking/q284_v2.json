@@ -1,0 +1,86 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 284,
+  "question_version": 2,
+  "question": "What are the first, middle, and last names for everybody enrolled in a Bachelors program?",
+  "query": "select distinct ?t1_first_name ?t1_middle_name ?t1_last_name where { ?t1 a :students . ?t2 a :student_enrolment . ?t2 :student_enrolment\\#ref-student_id ?t1 .  ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#middle_name ?t1_middle_name . ?t1 :students\\#last_name ?t1_last_name . ?t1 :students\\#student_id ?t1_student_id . ?t3 :degree_programs\\#degree_summary_name ?t3_degree_summary_name . ?t3 a :degree_programs . ?t2 :student_enrolment\\#ref-degree_program_id ?t3 .  ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#middle_name ?t1_middle_name . ?t1 :students\\#last_name ?t1_last_name . ?t1 :students\\#student_id ?t1_student_id . ?t3 :degree_programs\\#degree_summary_name ?t3_degree_summary_name . FILTER(?t3_degree_summary_name = 'Bachelor') .        }",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t1_middle_name",
+      "t1_last_name"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jarvis"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Aaliyah"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Carroll"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Milton"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Vaughn"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Christiansen"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Stanford"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Mona"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Rogahn"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Frida"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Aisha"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Huel"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Reva"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Golda"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Osinski"
+        }
+      }
+    ]
+  }
+}

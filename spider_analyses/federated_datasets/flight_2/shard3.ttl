@@ -1,0 +1,175 @@
+@prefix ns1: <http://valuenet/ontop/airports#> .
+@prefix ns2: <http://valuenet/ontop/airlines#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/airlines/uid=11> ns2:abbreviation "Allegiant" ;
+    ns2:airline "Allegiant Air" ;
+    ns2:country "USA" ;
+    ns2:uid 11 .
+
+<http://valuenet/ontop/airlines/uid=3> ns2:abbreviation "Delta" ;
+    ns2:airline "Delta Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 3 .
+
+<http://valuenet/ontop/airlines/uid=4> ns2:abbreviation "Southwest" ;
+    ns2:airline "Southwest Airlines" ;
+    ns2:country "USA" ;
+    ns2:uid 4 .
+
+<http://valuenet/ontop/airports/airportcode=ABI> ns1:airportcode "ABI" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Abilene" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ABL> ns1:airportcode "ABL" ;
+    ns1:airportname "Ambler" ;
+    ns1:city "Ambler" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AED> ns1:airportcode "AED" ;
+    ns1:airportname "Aleneva" ;
+    ns1:city "Aleneva" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AEL> ns1:airportcode "AEL" ;
+    ns1:airportname "Albert Lea" ;
+    ns1:city "Albert Lea" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AET> ns1:airportcode "AET" ;
+    ns1:airportname "Allakaket" ;
+    ns1:city "Allakaket" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AIK> ns1:airportcode "AIK" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Aiken" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANP> ns1:airportcode "ANP" ;
+    ns1:airportname "Lee" ;
+    ns1:city "Annapolis" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ANQ> ns1:airportcode "ANQ" ;
+    ns1:airportname "Tri-State Steuben Cty" ;
+    ns1:city "Angola" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AQY> ns1:airportcode "AQY" ;
+    ns1:airportname "Alyeska" ;
+    ns1:city "Alyeska" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ARB> ns1:airportcode "ARB" ;
+    ns1:airportname "Municipal" ;
+    ns1:city "Ann Arbor MI" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AST> ns1:airportcode "AST" ;
+    ns1:airportname "Astoria" ;
+    ns1:city "Astoria" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ATE> ns1:airportcode "ATE" ;
+    ns1:airportname "Antlers" ;
+    ns1:city "Antlers" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ATS> ns1:airportcode "ATS" ;
+    ns1:airportname "Artesia" ;
+    ns1:city "Artesia" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AUK> ns1:airportcode "AUK" ;
+    ns1:airportname "Alakanuk" ;
+    ns1:city "Alakanuk" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AXN> ns1:airportcode "AXN" ;
+    ns1:airportname "Alexandria" ;
+    ns1:city "Alexandria" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=AXX> ns1:airportcode "AXX" ;
+    ns1:airportname "Angel Fire" ;
+    ns1:city "Angel Fire" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=CAK> ns1:airportcode "CAK" ;
+    ns1:airportname "Akron/canton Regional" ;
+    ns1:city "Akron/Canton OH" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=ESF> ns1:airportcode "ESF" ;
+    ns1:airportname "Esler Field" ;
+    ns1:city "Alexandria" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=HMN> ns1:airportcode "HMN" ;
+    ns1:airportname "Holloman AFB" ;
+    ns1:city "Alamogordo" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=JLH> ns1:airportcode "JLH" ;
+    ns1:airportname "US Army Heliport" ;
+    ns1:city "Arlington Heights" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=KKI> ns1:airportcode "KKI" ;
+    ns1:airportname "Spb" ;
+    ns1:city "Akiachak" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=KQA> ns1:airportcode "KQA" ;
+    ns1:airportname "Akutan" ;
+    ns1:city "Akutan" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=LTS> ns1:airportcode "LTS" ;
+    ns1:airportname "Altus AFB" ;
+    ns1:city "Altus" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=MRI> ns1:airportcode "MRI" ;
+    ns1:airportname "Merrill Field" ;
+    ns1:city "Anchorage" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=NDV> ns1:airportcode "NDV" ;
+    ns1:airportname "USN Heliport" ;
+    ns1:city "Anacostia" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+
+<http://valuenet/ontop/airports/airportcode=RFK> ns1:airportcode "RFK" ;
+    ns1:airportname "Rollang Field" ;
+    ns1:city "Anguilla" ;
+    ns1:country "United States" ;
+    ns1:countryabbrev "US" .
+

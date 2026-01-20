@@ -1,0 +1,768 @@
+@prefix ns1: <http://valuenet/ontop/area_code_state#> .
+@prefix ns2: <http://valuenet/ontop/contestants#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/area_code_state/area_code=201> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=202> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=203> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=205> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=206> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=207> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 207 ;
+    ns1:state "ME" .
+
+<http://valuenet/ontop/area_code_state/area_code=208> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=209> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=210> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=212> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=213> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=214> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=215> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=216> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=217> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 217 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=218> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 218 ;
+    ns1:state "MN" .
+
+<http://valuenet/ontop/area_code_state/area_code=219> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=224> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=225> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=228> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=229> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=231> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=234> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=236> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=239> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=240> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=248> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=251> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=252> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=253> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=254> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=256> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=260> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=262> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 262 ;
+    ns1:state "WI" .
+
+<http://valuenet/ontop/area_code_state/area_code=267> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=269> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=270> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=276> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=278> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=281> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=283> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 283 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=301> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=302> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=303> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=304> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=305> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=307> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=308> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=309> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 309 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=310> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=312> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=313> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=314> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=315> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=316> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=317> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=318> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=319> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=320> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=321> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=323> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 323 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=325> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=330> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=331> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=334> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 334 ;
+    ns1:state "AL" .
+
+<http://valuenet/ontop/area_code_state/area_code=336> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=337> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=339> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 339 ;
+    ns1:state "MA" .
+
+<http://valuenet/ontop/area_code_state/area_code=341> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=347> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 347 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=351> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=352> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=360> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 360 ;
+    ns1:state "WA" .
+
+<http://valuenet/ontop/area_code_state/area_code=361> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=369> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 369 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=380> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 380 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=385> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=386> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=401> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=402> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=404> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=405> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=406> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=407> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=408> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 408 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=409> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=410> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=412> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=413> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=414> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 414 ;
+    ns1:state "WI" .
+
+<http://valuenet/ontop/area_code_state/area_code=415> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=417> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=419> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=423> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=424> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 424 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=425> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=430> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=432> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=434> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=435> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=440> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=442> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 442 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=443> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=464> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=469> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=470> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=475> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=478> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=479> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 479 ;
+    ns1:state "AR" .
+
+<http://valuenet/ontop/area_code_state/area_code=480> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=484> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 484 ;
+    ns1:state "PA" .
+
+<http://valuenet/ontop/area_code_state/area_code=501> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 501 ;
+    ns1:state "AR" .
+
+<http://valuenet/ontop/area_code_state/area_code=502> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 502 ;
+    ns1:state "KY" .
+
+<http://valuenet/ontop/area_code_state/area_code=503> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=504> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=505> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=507> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 507 ;
+    ns1:state "MN" .
+
+<http://valuenet/ontop/area_code_state/area_code=508> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=509> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=510> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=512> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=513> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 513 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=515> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=516> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 516 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=517> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 517 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=518> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=520> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=530> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=540> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 540 ;
+    ns1:state "VA" .
+
+<http://valuenet/ontop/area_code_state/area_code=541> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=551> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=557> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 557 ;
+    ns1:state "MO" .
+
+<http://valuenet/ontop/area_code_state/area_code=559> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=561> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=562> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 562 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=563> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=564> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=567> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=570> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=571> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=573> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 573 ;
+    ns1:state "MO" .
+
+<http://valuenet/ontop/area_code_state/area_code=574> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=575> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=580> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=585> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=586> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 586 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=601> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=602> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=603> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=605> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=606> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=607> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=608> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=609> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=610> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=612> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=614> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=615> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=616> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 616 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=617> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=618> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=619> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=620> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=623> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=626> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=627> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=628> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=630> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=631> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=636> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 636 ;
+    ns1:state "MO" .
+
+<http://valuenet/ontop/area_code_state/area_code=641> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=646> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 646 ;
+    ns1:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=650> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=651> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=660> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 660 ;
+    ns1:state "MO" .
+
+<http://valuenet/ontop/area_code_state/area_code=661> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 661 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=662> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=669> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 669 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=678> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=679> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 679 ;
+    ns1:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=682> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=689> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=701> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=702> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=703> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=704> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=706> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=707> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=708> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 708 ;
+    ns1:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=712> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=713> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=714> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=715> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=716> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=717> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=718> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=719> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 719 ;
+    ns1:state "CO" .
+
+<http://valuenet/ontop/area_code_state/area_code=720> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=724> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 724 ;
+    ns1:state "PA" .
+
+<http://valuenet/ontop/area_code_state/area_code=727> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=731> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 731 ;
+    ns1:state "TN" .
+
+<http://valuenet/ontop/area_code_state/area_code=732> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=734> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=737> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=740> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=747> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 747 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=754> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 754 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=757> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 757 ;
+    ns1:state "VA" .
+
+<http://valuenet/ontop/area_code_state/area_code=760> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=762> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 762 ;
+    ns1:state "GA" .
+
+<http://valuenet/ontop/area_code_state/area_code=763> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 763 ;
+    ns1:state "MN" .
+
+<http://valuenet/ontop/area_code_state/area_code=764> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 764 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=765> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=769> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=770> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=772> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 772 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=773> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=774> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=775> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=779> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=781> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=785> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=786> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=801> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=802> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=803> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 803 ;
+    ns1:state "SC" .
+
+<http://valuenet/ontop/area_code_state/area_code=804> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=805> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 805 ;
+    ns1:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=806> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=808> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=810> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=812> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 812 ;
+    ns1:state "IN" .
+
+<http://valuenet/ontop/area_code_state/area_code=813> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 813 ;
+    ns1:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=814> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=815> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=816> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=817> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 817 ;
+    ns1:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=818> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=828> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=830> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=831> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=832> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=835> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=843> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=845> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=847> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=848> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=850> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=856> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=857> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 857 ;
+    ns1:state "MA" .
+
+<http://valuenet/ontop/area_code_state/area_code=858> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=859> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=860> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=862> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=863> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=864> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=865> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 865 ;
+    ns1:state "TN" .
+
+<http://valuenet/ontop/area_code_state/area_code=870> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=872> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=878> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=901> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=903> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=904> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=906> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=907> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 907 ;
+    ns1:state "AK" .
+
+<http://valuenet/ontop/area_code_state/area_code=908> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=909> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=910> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=912> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=913> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=914> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=915> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=916> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=917> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=918> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=919> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=920> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 920 ;
+    ns1:state "WI" .
+
+<http://valuenet/ontop/area_code_state/area_code=925> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=927> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=928> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=931> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=935> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=936> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=937> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 937 ;
+    ns1:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=940> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=941> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=947> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=949> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=951> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=952> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=954> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=956> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=957> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=959> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=970> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=971> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 971 ;
+    ns1:state "OR" .
+
+<http://valuenet/ontop/area_code_state/area_code=972> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=973> a <http://valuenet/ontop/area_code_state> ;
+    ns1:area_code 973 ;
+    ns1:state "NJ" .
+
+<http://valuenet/ontop/area_code_state/area_code=975> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=978> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=979> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=980> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=984> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=985> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/area_code_state/area_code=989> a <http://valuenet/ontop/area_code_state> .
+
+<http://valuenet/ontop/contestants/contestant_number=1> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=10> a <http://valuenet/ontop/contestants> ;
+    ns2:contestant_name "Ericka Dieter" ;
+    ns2:contestant_number 10 .
+
+<http://valuenet/ontop/contestants/contestant_number=11> a <http://valuenet/ontop/contestants> ;
+    ns2:contestant_name "Loraine NygrenTania Mattioli" ;
+    ns2:contestant_number 11 .
+
+<http://valuenet/ontop/contestants/contestant_number=2> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=3> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=4> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=5> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=6> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=7> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=8> a <http://valuenet/ontop/contestants> .
+
+<http://valuenet/ontop/contestants/contestant_number=9> a <http://valuenet/ontop/contestants> .
+
+[] a <http://valuenet/ontop/votes> .
+
+[] a <http://valuenet/ontop/votes> .
+
+[] a <http://valuenet/ontop/votes> .
+
+[] a <http://valuenet/ontop/votes> .
+

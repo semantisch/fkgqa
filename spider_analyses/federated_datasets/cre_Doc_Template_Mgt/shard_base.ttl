@@ -1,0 +1,17 @@
+@prefix ns1: <http://valuenet/ontop/ref_template_types#> .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=AD%20%20%20%20%20%20%20%20%20%20%20%20%20> ns1:template_type_code "AD             " ;
+    ns1:template_type_description "Advertisement" .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=BK%20%20%20%20%20%20%20%20%20%20%20%20%20> ns1:template_type_code "BK             " ;
+    ns1:template_type_description "Book" .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=CV%20%20%20%20%20%20%20%20%20%20%20%20%20> ns1:template_type_code "CV             " ;
+    ns1:template_type_description "CV" .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=PP%20%20%20%20%20%20%20%20%20%20%20%20%20> ns1:template_type_code "PP             " ;
+    ns1:template_type_description "Paper" .
+
+<http://valuenet/ontop/ref_template_types/template_type_code=PPT%20%20%20%20%20%20%20%20%20%20%20%20> ns1:template_type_code "PPT            " ;
+    ns1:template_type_description "Presentation" .
+

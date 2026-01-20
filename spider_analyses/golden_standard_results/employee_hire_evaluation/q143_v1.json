@@ -1,0 +1,81 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 143,
+  "question_version": 1,
+  "question": "Find the number of employees hired in each shop; show the shop name as well.",
+  "query": "select (count( *) as ?aggregation_all) ?t2_name where { ?t13 a :hiring . ?t2 a :shop . ?t13 :hiring\\#ref-shop_id ?t2 .  ?t2 :shop\\#name ?t2_name .        } group by ?t2_name",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t2_name"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "FC Haka"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "HJK"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "FC Inter"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "FF Jaro"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "FC KooTeePee"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "FC Lahti"
+        }
+      }
+    ]
+  }
+}

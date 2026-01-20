@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "ttl": "dev_set_clean/materialized_triples/car_1.ttl",
+  "triples": 6498,
+  "distinct_subjects": 891,
+  "distinct_objects": 1918,
+  "classes": 6,
+  "properties": 29,
+  "class_partitions": 6,
+  "property_partitions": 29,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/car_makers#",
+    "http://valuenet/ontop/car_names#",
+    "http://valuenet/ontop/cars_data#",
+    "http://valuenet/ontop/continents#",
+    "http://valuenet/ontop/countries#",
+    "http://valuenet/ontop/model_list#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

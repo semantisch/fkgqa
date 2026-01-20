@@ -1,0 +1,1 @@
+Reference information for dog kennel operations describing dog breed categories and size classifications.

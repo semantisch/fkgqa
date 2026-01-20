@@ -1,0 +1,49 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:network_1:shard5.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 34 ;
+    void:distinctSubjects 16 ;
+    void:entities 16 ;
+    void:exampleResource <http://valuenet/ontop/highschooler/id=1709> ;
+    void:properties 3 ;
+    void:propertyPartition [ void:distinctObjects 16 ;
+            void:distinctSubjects 16 ;
+            void:property <http://valuenet/ontop/highschooler#id> ;
+            void:triples 16 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 16 ;
+            void:property <http://valuenet/ontop/highschooler#name> ;
+            void:triples 16 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 16 ;
+            void:property <http://valuenet/ontop/highschooler#grade> ;
+            void:triples 16 ] ;
+    void:triples 48 ;
+    void:vocabulary <http://valuenet/ontop/highschooler#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 14 ;
+    void:linkPredicate <http://valuenet/ontop/highschooler#id> ;
+    void:objectsTarget <urn:void:network_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard5.ttl> ;
+    void:triples 14 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/highschooler#id> ;
+    void:objectsTarget <urn:void:network_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard5.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/highschooler#id> ;
+    void:objectsTarget <urn:void:network_1:shard6.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard5.ttl> ;
+    void:triples 10 .
+

@@ -1,0 +1,35 @@
+@prefix ns1: <http://valuenet/ontop/courses#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/courses/course_id=1> ns1:course_name "ds" .
+
+<http://valuenet/ontop/courses/course_id=10> ns1:course_name "ml" .
+
+<http://valuenet/ontop/courses/course_id=11> ns1:course_name "ai" .
+
+<http://valuenet/ontop/courses/course_id=12> ns1:course_name "db" .
+
+<http://valuenet/ontop/courses/course_id=13> ns1:course_name "rs" .
+
+<http://valuenet/ontop/courses/course_id=14> ns1:course_name "pl" .
+
+<http://valuenet/ontop/courses/course_id=15> ns1:course_name "oop" .
+
+<http://valuenet/ontop/courses/course_id=2> ns1:course_name "math" .
+
+<http://valuenet/ontop/courses/course_id=3> ns1:course_description "v" ;
+    ns1:course_id 3 ;
+    ns1:course_name "os" .
+
+<http://valuenet/ontop/courses/course_id=4> ns1:course_name "en" .
+
+<http://valuenet/ontop/courses/course_id=5> ns1:course_name "fr" .
+
+<http://valuenet/ontop/courses/course_id=6> ns1:course_name "la" .
+
+<http://valuenet/ontop/courses/course_id=7> ns1:course_name "cal" .
+
+<http://valuenet/ontop/courses/course_id=8> ns1:course_name "nlp" .
+
+<http://valuenet/ontop/courses/course_id=9> ns1:course_name "dl" .
+

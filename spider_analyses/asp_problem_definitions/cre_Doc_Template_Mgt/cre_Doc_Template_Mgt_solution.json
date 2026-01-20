@@ -1,0 +1,25 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r9",
+        "r12",
+        "r15",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/documents",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/documents",
+        "horiz:http://valuenet/ontop/templates",
+        "vert:http://valuenet/ontop/reference_template_types#template_type_description",
+        "horiz:http://valuenet/ontop/paragraphs"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

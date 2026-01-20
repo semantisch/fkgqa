@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 406,
+  "question_version": 1,
+  "question": "What is average life expectancy in the countries where English is not the official language?",
+  "query": "select (avg( ?t1_lifeexpectancy) as ?aggregation_t1_lifeexpectancy_85 ) where { ?t1 a :country . ?t1 :country\\#lifeexpectancy ?t1_lifeexpectancy . ?t1 :country\\#name ?t1_name .     Filter not exists {{select ?t22_name where { ?t22 a :country . ?t23 a :countrylanguage . ?t23 :countrylanguage\\#ref-countrycode ?t22 .  ?t22 :country\\#name ?t22_name . ?t23 :countrylanguage\\#language ?t23_language . ?t23 :countrylanguage\\#isofficial ?t23_isofficial . FILTER(?t23_language = 'English' && ?t23_isofficial = 'T') .        }    } FILTER (?t1_name in (?t22_name))}  }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

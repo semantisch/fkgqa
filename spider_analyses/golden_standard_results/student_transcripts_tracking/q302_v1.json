@@ -1,0 +1,27 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 302,
+  "question_version": 1,
+  "question": "How many times at most can a course enrollment result show in different transcripts? Also show the course enrollment id.",
+  "query": "select (count( *) as ?aggregation_all) ?t1_student_course_id where { ?t1 a :transcript_contents . ?t1 :transcript_contents\\#student_course_id ?t1_student_course_id .        } group by ?t1_student_course_id  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t1_student_course_id"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_student_course_id": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

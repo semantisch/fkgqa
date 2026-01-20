@@ -1,0 +1,20 @@
+{
+  "kg": "battle_death",
+  "query_id": 264,
+  "question_version": 1,
+  "question": "What are the distinct battle names which are between bulgarian commander 'Kaloyan' and latin commander 'Baldwin I'?",
+  "query": "select ?t1_name where { ?t1 a :battle . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#bulgarian_commander ?t1_bulgarian_commander . ?t1 :battle\\#latin_commander ?t1_latin_commander . FILTER(?t1_bulgarian_commander = 'Kaloyan' && ?t1_latin_commander = 'Baldwin I') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Adrianople"
+        }
+      }
+    ]
+  }
+}

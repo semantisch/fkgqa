@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 437,
+  "question_version": 2,
+  "question": "Return the names of conductors that do not have the nationality 'USA'.",
+  "query": "select ?t1_name where { ?t1 a :conductor . ?t1 :conductor\\#name ?t1_name . ?t1 :conductor\\#nationality ?t1_nationality . FILTER(?t1_nationality != 'USA') .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": []
+  }
+}

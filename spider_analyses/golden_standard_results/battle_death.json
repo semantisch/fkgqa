@@ -1,0 +1,18 @@
+{
+  "kg": "battle_death",
+  "ttl": "dev_set_clean/materialized_triples/battle_death.ttl",
+  "triples": 210,
+  "distinct_subjects": 28,
+  "distinct_objects": 87,
+  "classes": 3,
+  "properties": 21,
+  "class_partitions": 3,
+  "property_partitions": 21,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/battle#",
+    "http://valuenet/ontop/death#",
+    "http://valuenet/ontop/ship#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "kg": "network_1",
+  "query_id": 459,
+  "question_version": 1,
+  "question": "Show the names of all high schoolers in grade 10.",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#name ?T1_name . ?T1 :highschooler\\#grade ?T1_grade . FILTER(?T1_grade = 10) .        }",
+  "results": {
+    "vars": [
+      "T1_name"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Haley"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Andrew"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Kris"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Brittany"
+        }
+      }
+    ]
+  }
+}

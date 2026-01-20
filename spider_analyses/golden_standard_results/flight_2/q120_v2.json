@@ -1,0 +1,13 @@
+{
+  "kg": "flight_2",
+  "query_id": 120,
+  "question_version": 2,
+  "question": "Which airlines have departures from CVO but not from APG airports?",
+  "query": "SELECT distinct?col1 WHERE { { SELECT (?T1_airline as ?col1) WHERE { ?T1 a :airlines . ?T2 a :flights . ?T1 :airlines\\#ref-uid ?T2 .  ?T1 :airlines\\#airline ?T1_airline . ?T2 :flights\\#sourceairport ?T2_sourceairport . FILTER(?T2_sourceairport = 'CVO') .   }}  MINUS {SELECT (?T3_airline as ?col1) WHERE { ?T3 a :airlines . ?T4 a :flights . ?T3 :airlines\\#ref-uid ?T4 .  ?T3 :airlines\\#airline ?T3_airline . ?T4 :flights\\#sourceairport ?T4_sourceairport . FILTER(?T4_sourceairport = 'APG') .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": []
+  }
+}

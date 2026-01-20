@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 340,
+  "question_version": 2,
+  "question": "Count the number of poker players.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :poker_player .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

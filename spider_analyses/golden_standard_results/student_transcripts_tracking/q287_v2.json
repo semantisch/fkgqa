@@ -1,0 +1,48 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 287,
+  "question_version": 2,
+  "question": "What is the first, middle, and last name, along with the id and number of enrollments, for the student who enrolled the most in any program?",
+  "query": "SELECT ?T1_student_id ?T1_first_name ?T1_middle_name ?T1_last_name (count(*) as ?agg) ?T2_student_enrolment_id WHERE {\n    ?T1 a :students .\n    ?T2 a :student_enrolment .\n    ?T2 :student_enrolment\\#ref-student_id ?T1 .\n    ?T1 :students\\#student_id ?T1_student_id .\n    ?T1 :students\\#first_name ?T1_first_name .\n    ?T1 :students\\#middle_name ?T1_middle_name .\n    ?T1 :students\\#last_name ?T1_last_name .\n    ?T2 :student_enrolment\\#student_enrolment_id ?T2_student_enrolment_id .\n}GROUP BY ?T1_student_id ?T1_first_name ?T1_middle_name ?T1_last_name ?T2_student_enrolment_id ORDER BY DESC (?agg)  LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_student_id",
+      "T1_first_name",
+      "T1_middle_name",
+      "T1_last_name",
+      "agg",
+      "T2_student_enrolment_id"
+    ],
+    "rows": [
+      {
+        "T1_student_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_first_name": {
+          "type": "literal",
+          "value": "Timmothy"
+        },
+        "T1_middle_name": {
+          "type": "literal",
+          "value": "Anna"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Ward"
+        },
+        "agg": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_student_enrolment_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

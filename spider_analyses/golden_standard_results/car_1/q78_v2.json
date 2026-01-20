@@ -1,0 +1,98 @@
+{
+  "kg": "car_1",
+  "query_id": 78,
+  "question_version": 2,
+  "question": "What are the different models created by either the car maker General Motors or weighed more than 3500?",
+  "query": "select distinct ?t1_model where { ?t1 a :model_list . ?t2 a :car_names . ?t2 :car_names\\#ref-model ?t1 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :car_makers\\#fullname ?t3_fullname . ?t4 :cars_data\\#weight ?t4_weight . ?t3 a :car_makers . ?t1 :model_list\\#ref-maker ?t3 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :car_makers\\#fullname ?t3_fullname . ?t4 :cars_data\\#weight ?t4_weight . ?t4 a :cars_data . ?t4 :cars_data\\#ref-id ?t2 .  ?t1 :model_list\\#model ?t1_model . ?t1 :model_list\\#model ?t1_model . ?t3 :car_makers\\#fullname ?t3_fullname . ?t4 :cars_data\\#weight ?t4_weight . FILTER(?t3_fullname = 'General Motors' || ?t4_weight > 3500) .        }",
+  "results": {
+    "vars": [
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "amc"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "buick"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "cadillac"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chevrolet"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "dodge"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "ford"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "hi"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mercedes"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mercedes-benz"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mercury"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "oldsmobile"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "plymouth"
+        }
+      },
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "pontiac"
+        }
+      }
+    ]
+  }
+}

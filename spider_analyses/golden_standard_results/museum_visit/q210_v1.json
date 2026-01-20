@@ -1,0 +1,26 @@
+{
+  "kg": "museum_visit",
+  "query_id": 210,
+  "question_version": 1,
+  "question": "Find the id and name of the museum that has the most staff members?",
+  "query": "select ?t1_museum_id ?t1_name where { ?t1 a :museum . ?t1 :museum\\#museum_id ?t1_museum_id . ?t1 :museum\\#name ?t1_name . ?t1 :museum\\#num_of_staff ?t1_num_of_staff .        }   order by desc (?t1_num_of_staff) limit 1",
+  "results": {
+    "vars": [
+      "t1_museum_id",
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_museum_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Plaza Museum"
+        }
+      }
+    ]
+  }
+}

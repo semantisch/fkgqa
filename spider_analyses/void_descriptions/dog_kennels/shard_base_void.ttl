@@ -1,0 +1,71 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:dog_kennels:shard_base.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/sizes> ;
+            void:distinctObjects 7 ;
+            void:distinctSubjects 3 ;
+            void:properties 3 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property rdf:type ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/sizes#size_code> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/sizes#size_description> ;
+                    void:triples 3 ] ;
+            void:triples 9 ],
+        [ void:class <http://valuenet/ontop/breeds> ;
+            void:distinctObjects 7 ;
+            void:distinctSubjects 3 ;
+            void:properties 3 ;
+            void:propertyPartition [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/breeds#breed_code> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/breeds#breed_name> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property rdf:type ;
+                    void:triples 3 ] ;
+            void:triples 9 ] ;
+    void:classes 2 ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 6 ;
+    void:entities 6 ;
+    void:exampleResource <http://valuenet/ontop/breeds/breed_code=BUL> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/breeds#breed_name> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/sizes#size_description> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/sizes#size_code> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 6 ;
+            void:property rdf:type ;
+            void:triples 6 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/breeds#breed_code> ;
+            void:triples 3 ] ;
+    void:triples 18 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/breeds#>,
+        <http://valuenet/ontop/sizes#>,
+        rdf: .
+

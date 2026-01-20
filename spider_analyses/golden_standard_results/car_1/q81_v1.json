@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 81,
+  "question_version": 1,
+  "question": "For model volvo, how many cylinders does the car with the least accelerate have?",
+  "query": "select ?t1_cylinders where { ?t1 a :cars_data . ?t2 a :car_names . ?t1 :cars_data\\#ref-id ?t2 .  ?t1 :cars_data\\#cylinders ?t1_cylinders . ?t1 :cars_data\\#accelerate ?t1_accelerate . ?t2 :car_names\\#model ?t2_model . FILTER(?t2_model = 'volvo') .        }   order by asc (?t1_accelerate) limit 1",
+  "results": {
+    "vars": [
+      "t1_cylinders"
+    ],
+    "rows": [
+      {
+        "t1_cylinders": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:pets_1:shard_base.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/has_pet> ;
+            void:distinctObjects 11 ;
+            void:distinctSubjects 3 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property rdf:type ;
+                    void:triples 3 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/has_pet#stuid> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/has_pet#ref-petid> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/has_pet#ref-stuid> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/has_pet#petid> ;
+                    void:triples 3 ] ;
+            void:triples 15 ] ;
+    void:classes 1 ;
+    void:distinctObjects 11 ;
+    void:distinctSubjects 3 ;
+    void:entities 3 ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/has_pet#stuid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 3 ;
+            void:property rdf:type ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/has_pet#ref-stuid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/has_pet#ref-petid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/has_pet#petid> ;
+            void:triples 3 ] ;
+    void:triples 15 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/has_pet#>,
+        rdf: .
+

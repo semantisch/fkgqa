@@ -1,0 +1,93 @@
+@prefix ns1: <http://valuenet/ontop/singer#> .
+@prefix ns2: <http://valuenet/ontop/concert#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/concert/concert_id=1> a <http://valuenet/ontop/concert> .
+
+<http://valuenet/ontop/concert/concert_id=2> a <http://valuenet/ontop/concert> ;
+    ns2:concert_id 2 ;
+    ns2:concert_name "Super bootcamp" ;
+    ns2:ref-stadium_id <http://valuenet/ontop/stadium/stadium_id=2> ;
+    ns2:stadium_id 2 ;
+    ns2:theme "Free choice 2" ;
+    ns2:year "2014" .
+
+<http://valuenet/ontop/concert/concert_id=3> a <http://valuenet/ontop/concert> .
+
+<http://valuenet/ontop/concert/concert_id=4> a <http://valuenet/ontop/concert> .
+
+<http://valuenet/ontop/concert/concert_id=5> a <http://valuenet/ontop/concert> .
+
+<http://valuenet/ontop/concert/concert_id=6> a <http://valuenet/ontop/concert> .
+
+<http://valuenet/ontop/singer/singer_id=1> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=2> a <http://valuenet/ontop/singer> ;
+    ns1:age 32 ;
+    ns1:country "United States" ;
+    ns1:is_male true ;
+    ns1:name "Timbaland" ;
+    ns1:singer_id 2 ;
+    ns1:song_name "Dangerous" ;
+    ns1:song_release_year "2008" .
+
+<http://valuenet/ontop/singer/singer_id=3> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=4> a <http://valuenet/ontop/singer> ;
+    ns1:age 41 ;
+    ns1:country "France" ;
+    ns1:is_male false ;
+    ns1:name "Rose White" ;
+    ns1:singer_id 4 ;
+    ns1:song_name "Sun" ;
+    ns1:song_release_year "2003" .
+
+<http://valuenet/ontop/singer/singer_id=5> a <http://valuenet/ontop/singer> .
+
+<http://valuenet/ontop/singer/singer_id=6> a <http://valuenet/ontop/singer> ;
+    ns1:age 25 ;
+    ns1:country "France" ;
+    ns1:is_male true ;
+    ns1:name "Tribal King" ;
+    ns1:singer_id 6 ;
+    ns1:song_name "Love" ;
+    ns1:song_release_year "2016" .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=2> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=3> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=5> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=2;singer_id=3> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=2;singer_id=6> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=3;singer_id=5> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=4;singer_id=4> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=5;singer_id=3> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=5;singer_id=6> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/singer_in_concert/concert_id=6;singer_id=2> a <http://valuenet/ontop/singer_in_concert> .
+
+<http://valuenet/ontop/stadium/stadium_id=1> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=10> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=3> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=4> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=5> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=6> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=7> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=9> a <http://valuenet/ontop/stadium> .
+
+<http://valuenet/ontop/stadium/stadium_id=2> a <http://valuenet/ontop/stadium> .
+

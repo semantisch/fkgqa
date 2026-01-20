@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 343,
+  "question_version": 1,
+  "question": "What is the average earnings of poker players?",
+  "query": "select (avg( ?t1_earnings) as ?aggregation_t1_earnings_73 ) where { ?t1 a :poker_player . ?t1 :poker_player\\#earnings ?t1_earnings .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_earnings_73"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_earnings_73": {
+          "type": "literal",
+          "value": "301891.2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

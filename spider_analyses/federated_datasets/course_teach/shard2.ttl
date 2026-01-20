@@ -1,0 +1,45 @@
+@prefix ns1: <http://valuenet/ontop/course_arrange#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/course_arrange/course_id=10;teacher_id=7;grade=4> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 10 ;
+    ns1:grade 4 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=10> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=7> ;
+    ns1:teacher_id 7 .
+
+<http://valuenet/ontop/course_arrange/course_id=2;teacher_id=3;grade=3> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 2 ;
+    ns1:grade 3 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=2> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=3> ;
+    ns1:teacher_id 3 .
+
+<http://valuenet/ontop/course_arrange/course_id=2;teacher_id=5;grade=1> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 2 ;
+    ns1:grade 1 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=2> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=5> ;
+    ns1:teacher_id 5 .
+
+<http://valuenet/ontop/course_arrange/course_id=3;teacher_id=2;grade=5> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 3 ;
+    ns1:grade 5 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=3> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=2> ;
+    ns1:teacher_id 2 .
+
+<http://valuenet/ontop/course_arrange/course_id=4;teacher_id=6;grade=7> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 4 ;
+    ns1:grade 7 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=4> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=6> ;
+    ns1:teacher_id 6 .
+
+<http://valuenet/ontop/course_arrange/course_id=5;teacher_id=6;grade=1> a <http://valuenet/ontop/course_arrange> ;
+    ns1:course_id 5 ;
+    ns1:grade 1 ;
+    ns1:ref-course_id <http://valuenet/ontop/course/course_id=5> ;
+    ns1:ref-teacher_id <http://valuenet/ontop/teacher/teacher_id=6> ;
+    ns1:teacher_id 6 .
+

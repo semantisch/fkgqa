@@ -1,0 +1,191 @@
+@prefix ns1: <http://valuenet/ontop/tv_channel#> .
+@prefix ns2: <http://valuenet/ontop/tv_series#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/tv_channel/id=700> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "700" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "Sky Radio" .
+
+<http://valuenet/ontop/tv_channel/id=701> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "701" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "Sky Music" .
+
+<http://valuenet/ontop/tv_channel/id=703> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "703" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3 / 16:9" ;
+    ns1:series_name "Music Box Italia" .
+
+<http://valuenet/ontop/tv_channel/id=704> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "704" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "MTV Hits" .
+
+<http://valuenet/ontop/tv_channel/id=705> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "705" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "MTV Classic" .
+
+<http://valuenet/ontop/tv_channel/id=706> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "United Kingdom" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "706" ;
+    ns1:language "English" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "MTV Rocks" .
+
+<http://valuenet/ontop/tv_channel/id=707> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "United Kingdom" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "707" ;
+    ns1:language "English" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "MTV Dance" .
+
+<http://valuenet/ontop/tv_channel/id=708> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "708" ;
+    ns1:language "Italian" ;
+    ns1:package_option "no ( FTV )" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "MTV Music" .
+
+<http://valuenet/ontop/tv_channel/id=709> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Poland" ;
+    ns1:high_definition_tv "yes" ;
+    ns1:id "709" ;
+    ns1:language "English" ;
+    ns1:package_option "Sky Famiglia + Sky HD" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "MTV Live HD" .
+
+<http://valuenet/ontop/tv_channel/id=713> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "713" ;
+    ns1:language "Italian" ;
+    ns1:package_option "no ( FTV )" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "Radio Capital TiVù" .
+
+<http://valuenet/ontop/tv_channel/id=714> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "714" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "16:9" ;
+    ns1:series_name "myDeejay" .
+
+<http://valuenet/ontop/tv_channel/id=715> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "715" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3 / 16:9" ;
+    ns1:series_name "Match Music" .
+
+<http://valuenet/ontop/tv_channel/id=717> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "717" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3 / 16:9" ;
+    ns1:series_name "Rock TV" .
+
+<http://valuenet/ontop/tv_series/id=10> a <http://valuenet/ontop/tv_series> ;
+    ns2:air_date "November 26, 2007" ;
+    ns2:channel "719" ;
+    ns2:id 1e+01 ;
+    ns2:rating "3.7" ;
+    ns2:rating_share "2.4/6" ;
+    ns2:ref-channel <http://valuenet/ontop/tv_channel/id=719> ;
+    ns2:share 6e+00 ;
+    ns2:viewers_m "6.05" ;
+    ns2:weekly_rank 6.8e+01 .
+
+<http://valuenet/ontop/tv_series/id=11> a <http://valuenet/ontop/tv_series> ;
+    ns2:air_date "December 10, 2007" ;
+    ns2:channel "728" ;
+    ns2:id 1.1e+01 ;
+    ns2:rating "3.5" ;
+    ns2:rating_share "1.7/5" ;
+    ns2:ref-channel <http://valuenet/ontop/tv_channel/id=728> ;
+    ns2:share 6e+00 ;
+    ns2:viewers_m "5.28" ;
+    ns2:weekly_rank 6.2e+01 .
+
+<http://valuenet/ontop/tv_channel/id=719> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "719" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Sky Famiglia" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "Hip Hop TV" .
+
+<http://valuenet/ontop/tv_channel/id=728> a <http://valuenet/ontop/tv_channel> ;
+    ns1:content "music" ;
+    ns1:country "Italy" ;
+    ns1:high_definition_tv "no" ;
+    ns1:id "728" ;
+    ns1:language "Italian" ;
+    ns1:package_option "Option" ;
+    ns1:pay_per_view_ppv "no" ;
+    ns1:pixel_aspect_ratio_par "4:3" ;
+    ns1:series_name "Classica" .
+

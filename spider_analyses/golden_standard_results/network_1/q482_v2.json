@@ -1,0 +1,13 @@
+{
+  "kg": "network_1",
+  "query_id": 482,
+  "question_version": 2,
+  "question": "What is the lowest grade of students who do not have any friends?",
+  "query": "SELECT (min( ?T1_grade) as ?aggregation_T1_grade_3 ) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade . ?T1 :highschooler\\#id ?T1_id .      FILTER NOT EXISTS {{SELECT ?T22_student_id WHERE { ?T22 a :friend . ?T23 a :highschooler . ?T22 :friend\\#ref-friend_id ?T23 .  ?T22 :friend\\#student_id ?T22_student_id . ?T22 :friend\\#student_id ?T22_student_id .        }    }}FILTER(?T1_id not in (?T22_student_id)) .  }",
+  "results": {
+    "vars": [
+      "aggregation_T1_grade_3"
+    ],
+    "rows": []
+  }
+}

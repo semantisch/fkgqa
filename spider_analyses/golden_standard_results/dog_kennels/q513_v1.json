@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 513,
+  "question_version": 1,
+  "question": "How many dogs have not gone through any treatment?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :dogs . ?t1 :dogs\\#dog_id ?t1_dog_id .     Filter not exists {{select ?t22_dog_id where { ?t22 a :treatments . ?t22 :treatments\\#dog_id ?t22_dog_id .        }    } FILTER (?t1_dog_id in (?t22_dog_id))}  }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

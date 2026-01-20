@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 386,
+  "question_version": 2,
+  "question": "Give the average life expectancy for countries in Africa which are republics?",
+  "query": "select (avg( ?t1_lifeexpectancy) as ?aggregation_t1_lifeexpectancy_151 ) where { ?t1 a :country . ?t1 :country\\#lifeexpectancy ?t1_lifeexpectancy . ?t1 :country\\#continent ?t1_continent . ?t1 :country\\#governmentform ?t1_governmentform . FILTER(?t1_continent = 'Africa' && ?t1_governmentform = 'Republic') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_lifeexpectancy_151"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_lifeexpectancy_151": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

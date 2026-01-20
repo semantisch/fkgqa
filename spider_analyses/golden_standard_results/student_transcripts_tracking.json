@@ -1,0 +1,26 @@
+{
+  "kg": "student_transcripts_tracking",
+  "ttl": "dev_set_clean/materialized_triples/student_transcripts_tracking.ttl",
+  "triples": 1035,
+  "distinct_subjects": 165,
+  "distinct_objects": 461,
+  "classes": 11,
+  "properties": 59,
+  "class_partitions": 11,
+  "property_partitions": 59,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/addresses#",
+    "http://valuenet/ontop/courses#",
+    "http://valuenet/ontop/degree_programs#",
+    "http://valuenet/ontop/departments#",
+    "http://valuenet/ontop/sections#",
+    "http://valuenet/ontop/semesters#",
+    "http://valuenet/ontop/student_enrolment#",
+    "http://valuenet/ontop/student_enrolment_courses#",
+    "http://valuenet/ontop/students#",
+    "http://valuenet/ontop/transcript_contents#",
+    "http://valuenet/ontop/transcripts#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

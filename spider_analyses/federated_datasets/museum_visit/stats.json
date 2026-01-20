@@ -1,0 +1,36 @@
+{
+  "kg": "museum_visit",
+  "input_ttl": "dev_set_clean/materialized_triples/museum_visit.ttl",
+  "total_triples": 112,
+  "shards_total_triples": 112,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/visitor",
+      "triple_count": 5
+    },
+    "2": {
+      "rule": "horiz:http://valuenet/ontop/museum",
+      "triple_count": 0
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/visit",
+      "triple_count": 41
+    },
+    "4": {
+      "rule": "sem:http://valuenet/ontop/visitor",
+      "triple_count": 50
+    },
+    "5": {
+      "rule": "vert:http://valuenet/ontop/visit#ref-museum_id",
+      "triple_count": 11
+    },
+    "6": {
+      "rule": "horiz:http://valuenet/ontop/visit",
+      "triple_count": 5
+    }
+  },
+  "base_shard": {
+    "triple_count": 0,
+    "path": "shard_base.ttl"
+  }
+}

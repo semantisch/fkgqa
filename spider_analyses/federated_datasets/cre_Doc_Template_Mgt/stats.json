@@ -1,0 +1,36 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "input_ttl": "dev_set_clean/materialized_triples/cre_Doc_Template_Mgt.ttl",
+  "total_triples": 340,
+  "shards_total_triples": 340,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/documents",
+      "triple_count": 44
+    },
+    "2": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 84
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/documents",
+      "triple_count": 105
+    },
+    "4": {
+      "rule": "horiz:http://valuenet/ontop/templates",
+      "triple_count": 32
+    },
+    "5": {
+      "rule": "vert:http://valuenet/ontop/reference_template_types#template_type_description",
+      "triple_count": 37
+    },
+    "6": {
+      "rule": "horiz:http://valuenet/ontop/paragraphs",
+      "triple_count": 28
+    }
+  },
+  "base_shard": {
+    "triple_count": 10,
+    "path": "shard_base.ttl"
+  }
+}

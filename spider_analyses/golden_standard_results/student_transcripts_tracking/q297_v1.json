@@ -1,0 +1,37 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 297,
+  "question_version": 1,
+  "question": "Which address holds the most number of students currently? List the address id and all lines.",
+  "query": "SELECT ?T1_address_id (count( *) as ?aggregation_all) ?T1_line_1 ?T1_line_2 WHERE { ?T1 a :addresses . ?T3 a :students . ?T3 :students\\#ref-permanent_address_id ?T1 .  ?T1 :addresses\\#address_id ?T1_address_id . ?T1 :addresses\\#line_1 ?T1_line_1 . ?T1 :addresses\\#line_2 ?T1_line_2 . ?T1 :addresses\\#address_id ?T1_address_id .        } GROUP BY ?T1_address_id ?T1_line_1 ?T1_line_2  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_address_id",
+      "aggregation_all",
+      "T1_line_1",
+      "T1_line_2"
+    ],
+    "rows": [
+      {
+        "T1_address_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_line_1": {
+          "type": "literal",
+          "value": "858 Peggie Bypass Suite 212"
+        },
+        "T1_line_2": {
+          "type": "literal",
+          "value": "Apt. 335"
+        }
+      }
+    ]
+  }
+}

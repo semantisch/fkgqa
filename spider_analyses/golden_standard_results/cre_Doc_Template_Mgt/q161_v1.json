@@ -1,0 +1,77 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 161,
+  "question_version": 1,
+  "question": "What are the ids of templates with template type code PP or PPT?",
+  "query": "select ?t1_template_id where { ?t1 a :templates . ?t1 :templates\\#template_id ?t1_template_id . ?t1 :templates\\#template_type_code ?t1_template_type_code . ?t1 :templates\\#template_type_code ?t1_template_type_code . FILTER(?t1_template_type_code = 'PP' || ?t1_template_type_code = 'PPT') .        }",
+  "results": {
+    "vars": [
+      "t1_template_id"
+    ],
+    "rows": [
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "18",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "22",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_template_id": {
+          "type": "literal",
+          "value": "24",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

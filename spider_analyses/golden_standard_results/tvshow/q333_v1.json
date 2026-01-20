@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 333,
+  "question_version": 1,
+  "question": "which countries' tv channels are playing some cartoon written by Todd Casey?",
+  "query": "select ?t1_country where { ?t1 a :tv_channel . ?t2 a :cartoon . ?t2 :cartoon\\#ref-channel ?t1 .  ?t1 :tv_channel\\#country ?t1_country . ?t2 :cartoon\\#written_by ?t2_written_by . FILTER(?t2_written_by = 'Todd Casey') .        }",
+  "results": {
+    "vars": [
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "Italy"
+        }
+      },
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "United Kingdom"
+        }
+      }
+    ]
+  }
+}

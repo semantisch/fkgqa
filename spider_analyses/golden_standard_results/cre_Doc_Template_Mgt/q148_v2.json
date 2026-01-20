@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 148,
+  "question_version": 2,
+  "question": "Count the number of documents.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :documents .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

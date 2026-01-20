@@ -1,0 +1,70 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 167,
+  "question_version": 1,
+  "question": "What the smallest version number and its template type code?",
+  "query": "SELECT (min( ?T1_version_number) as ?aggregation_T1_version_number_55 ) ?T1_template_type_code WHERE { ?T1 a :templates . ?T1 :templates\\#version_number ?T1_version_number . ?T1 :templates\\#template_type_code ?T1_template_type_code .        } GROUP BY ?T1_template_type_code",
+  "results": {
+    "vars": [
+      "aggregation_T1_version_number_55",
+      "T1_template_type_code"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_version_number_55": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "CV"
+        }
+      },
+      {
+        "aggregation_T1_version_number_55": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        }
+      },
+      {
+        "aggregation_T1_version_number_55": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "aggregation_T1_version_number_55": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "aggregation_T1_version_number_55": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kg": "tvshow",
+  "query_id": 325,
+  "question_version": 1,
+  "question": "What is minimum and maximum share of TV series?",
+  "query": "select (max( ?t1_share) as ?aggregation_t1_share_61 ) (min( ?t1_share) as ?aggregation_t1_share_112 ) where { ?t1 a :tv_series . ?t1 :tv_series\\#share ?t1_share . ?t1 :tv_series\\#share ?t1_share .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_share_61",
+      "aggregation_t1_share_112"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_share_61": {
+          "type": "literal",
+          "value": "9.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "aggregation_t1_share_112": {
+          "type": "literal",
+          "value": "5.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

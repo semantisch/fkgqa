@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 108,
+  "question_version": 2,
+  "question": "Give the number of Jetblue Airways flights.",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :flights . ?T2 a :airlines . ?T2 :airlines\\#ref-uid ?T1 .  ?T2 :airlines\\#airline ?T2_airline . FILTER(?T2_airline = 'JetBlue Airways') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

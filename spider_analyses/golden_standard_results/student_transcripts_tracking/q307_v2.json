@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 307,
+  "question_version": 2,
+  "question": "What is the description for the section named h?",
+  "query": "select ?t1_section_description where { ?t1 a :sections . ?t1 :sections\\#section_description ?t1_section_description . ?t1 :sections\\#section_name ?t1_section_name . FILTER(?t1_section_name = 'h') .        }",
+  "results": {
+    "vars": [
+      "t1_section_description"
+    ],
+    "rows": [
+      {
+        "t1_section_description": {
+          "type": "literal",
+          "value": "et"
+        }
+      }
+    ]
+  }
+}

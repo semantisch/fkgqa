@@ -1,0 +1,33 @@
+{
+  "kg": "concert_singer",
+  "query_id": 3,
+  "question_version": 2,
+  "question": "What is the average, minimum, and maximum age for all French singers?",
+  "query": "select (avg( ?t1_age) as ?aggregation_t1_age_25 ) (min( ?t1_age) as ?aggregation_t1_age_52 ) (max( ?t1_age) as ?aggregation_t1_age_136 ) where { ?t1 a :singer . ?t1 :singer\\#age ?t1_age . ?t1 :singer\\#age ?t1_age . ?t1 :singer\\#age ?t1_age . ?t1 :singer\\#country ?t1_country . FILTER(?t1_country = 'France') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_age_25",
+      "aggregation_t1_age_52",
+      "aggregation_t1_age_136"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_age_25": {
+          "type": "literal",
+          "value": "34.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "aggregation_t1_age_52": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_t1_age_136": {
+          "type": "literal",
+          "value": "43",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

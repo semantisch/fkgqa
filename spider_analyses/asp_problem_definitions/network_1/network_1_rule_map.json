@@ -1,0 +1,22 @@
+{
+  "r1": "horiz:http://valuenet/ontop/highschooler",
+  "r2": "vert:http://valuenet/ontop/highschooler#grade",
+  "r3": "vert:http://valuenet/ontop/highschooler#name",
+  "r4": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r5": "vert:http://valuenet/ontop/highschooler#id",
+  "r6": "vert:http://valuenet/ontop/friend#student_id",
+  "r7": "horiz:http://valuenet/ontop/friend",
+  "r8": "vert:http://valuenet/ontop/friend#ref-friend_id",
+  "r9": "sem:http://valuenet/ontop/friend",
+  "r10": "sem:http://valuenet/ontop/highschooler",
+  "r11": "vert:http://valuenet/ontop/high_schooler#id",
+  "r12": "vert:http://valuenet/ontop/high_schooler#name",
+  "r13": "sem:http://valuenet/ontop/high_schooler",
+  "r14": "vert:http://valuenet/ontop/friend#ref-student_id",
+  "r15": "vert:http://valuenet/ontop/likes#liked_id",
+  "r16": "sem:http://valuenet/ontop/likes",
+  "r17": "vert:http://valuenet/ontop/likes#ref-liked_id",
+  "r18": "vert:http://valuenet/ontop/likes#student_id",
+  "r19": "horiz:http://valuenet/ontop/likes",
+  "r20": "vert:http://valuenet/ontop/likes#ref-student_id"
+}

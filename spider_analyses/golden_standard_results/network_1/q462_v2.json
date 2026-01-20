@@ -1,0 +1,63 @@
+{
+  "kg": "network_1",
+  "query_id": 462,
+  "question_version": 2,
+  "question": "How many high schoolers are in each grade?",
+  "query": "SELECT ?T1_grade (count( *) as ?aggregation_all) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade .        } GROUP BY ?T1_grade",
+  "results": {
+    "vars": [
+      "T1_grade",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

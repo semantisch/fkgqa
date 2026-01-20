@@ -1,0 +1,26 @@
+{
+  "kg": "world_1",
+  "query_id": 394,
+  "question_version": 2,
+  "question": "Give the name of the nation that uses the greatest amount of languages.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :country . ?T2 a :countrylanguage . ?T2 :countrylanguage\\#ref-countrycode ?T1 .  ?T1 :country\\#name ?T1_name . ?T1 :country\\#code ?T1_code .        } GROUP BY ?T1_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Canada                                              "
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

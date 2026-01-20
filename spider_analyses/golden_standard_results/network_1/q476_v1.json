@@ -1,0 +1,125 @@
+{
+  "kg": "network_1",
+  "query_id": 476,
+  "question_version": 1,
+  "question": "Show the names of high schoolers who have likes, and numbers of likes for each.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :highschooler . ?T2 a :likes . ?T2 :likes\\#ref-student_id ?T1 .  ?T1 :highschooler\\#name ?T1_name . ?T2 :likes\\#student_id ?T2_student_id      } GROUP BY ?T2_student_id ?T1_name",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gabriel"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Cassandra"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Andrew"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Brittany"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Alexis"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Austin"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gabriel"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Jessica"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "John"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Kyle"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

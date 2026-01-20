@@ -1,0 +1,31 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/courses#> .
+@prefix ns3: <http://valuenet/ontop/transcripts#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=7> ns1:address_id 7 ;
+    ns1:city "Herzoghaven" ;
+    ns1:country "Cook Islands" ;
+    ns1:line_1 "193 Marlin Brook" ;
+    ns1:line_2 "Apt. 406" ;
+    ns1:state_province_county "Arkansas" ;
+    ns1:zip_postcode "068" .
+
+<http://valuenet/ontop/courses/course_id=15> ns2:course_description "d" ;
+    ns2:course_id 15 .
+
+<http://valuenet/ontop/courses/course_id=5> ns2:course_description "c" ;
+    ns2:course_id 5 .
+
+<http://valuenet/ontop/courses/course_id=6> ns2:course_description "n" ;
+    ns2:course_id 6 .
+
+<http://valuenet/ontop/courses/course_id=9> ns2:course_description "l" ;
+    ns2:course_id 9 .
+
+<http://valuenet/ontop/transcripts/transcript_id=13> ns3:transcript_id 13 .
+
+<http://valuenet/ontop/transcripts/transcript_id=3> ns3:transcript_id 3 .
+
+<http://valuenet/ontop/transcripts/transcript_id=4> ns3:transcript_id 4 .
+

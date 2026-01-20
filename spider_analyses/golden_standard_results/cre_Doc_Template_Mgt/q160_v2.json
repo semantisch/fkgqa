@@ -1,0 +1,44 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 160,
+  "question_version": 2,
+  "question": "What are the different template type codes?",
+  "query": "select distinct ?t1_template_type_code where { ?t1 a :templates . ?t1 :templates\\#template_type_code ?t1_template_type_code .        }",
+  "results": {
+    "vars": [
+      "t1_template_type_code"
+    ],
+    "rows": [
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "CV"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "AD"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PP"
+        }
+      },
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "PPT"
+        }
+      }
+    ]
+  }
+}

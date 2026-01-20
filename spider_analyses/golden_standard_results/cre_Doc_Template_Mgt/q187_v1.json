@@ -1,0 +1,32 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 187,
+  "question_version": 1,
+  "question": "What is the document id and name with greatest number of paragraphs?",
+  "query": "SELECT ?T1_document_id (count( *) as ?aggregation_all) ?T2_document_name WHERE { ?T1 a :paragraphs . ?T2 a :documents . ?T1 :paragraphs\\#ref-document_id ?T2 .  ?T1 :paragraphs\\#document_id ?T1_document_id . ?T2 :documents\\#document_name ?T2_document_name .        } GROUP BY ?T1_document_id ?T2_document_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_document_id",
+      "aggregation_all",
+      "T2_document_name"
+    ],
+    "rows": [
+      {
+        "T1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_document_name": {
+          "type": "literal",
+          "value": "Customer reviews"
+        }
+      }
+    ]
+  }
+}

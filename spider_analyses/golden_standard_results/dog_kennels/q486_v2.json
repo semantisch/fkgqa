@@ -1,0 +1,86 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 486,
+  "question_version": 2,
+  "question": "What are the names of the dogs for which the owner has not spend more than 1000 for treatment ?",
+  "query": "select ?t1_name where { ?t1 a :dogs . ?t1 :dogs\\#name ?t1_name . ?t1 :dogs\\#dog_id ?t1_dog_id .     Filter not exists {{select ?t22_dog_id where { ?t22 a :treatments . ?t22 :treatments\\#dog_id ?t22_dog_id . ?t22 :treatments\\#cost_of_treatment ?t22_cost_of_treatment .        } group by ?t22_dog_id   having(sum( ?t22_cost_of_treatment)  > 1000)} FILTER (?t1_dog_id in (?t22_dog_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kacey"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Hipolito"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Mavis"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Houston"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jeffrey"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Merritt"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Narciso"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "George"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bessie"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Betty"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Holden"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jesus"
+        }
+      }
+    ]
+  }
+}

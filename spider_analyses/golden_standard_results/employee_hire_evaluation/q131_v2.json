@@ -1,0 +1,70 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 131,
+  "question_version": 2,
+  "question": "Count the number of employees for each city.",
+  "query": "select (count( *) as ?aggregation_all) ?t1_city where { ?t1 a :employee . ?t1 :employee\\#city ?t1_city .        } group by ?t1_city",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t1_city"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_city": {
+          "type": "literal",
+          "value": "Bristol"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_city": {
+          "type": "literal",
+          "value": "Bath"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_city": {
+          "type": "literal",
+          "value": "Wasps"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_city": {
+          "type": "literal",
+          "value": "Sale"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_city": {
+          "type": "literal",
+          "value": "Leicester"
+        }
+      }
+    ]
+  }
+}

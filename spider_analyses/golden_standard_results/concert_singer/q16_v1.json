@@ -1,0 +1,20 @@
+{
+  "kg": "concert_singer",
+  "query_id": 16,
+  "question_version": 1,
+  "question": "Show countries where a singer above age 40 and a singer below 30 are from.",
+  "query": "select distinct ?t1_country where { ?t1 a :singer . ?t1 :singer\\#country ?t1_country . ?t1 :singer\\#age ?t1_age . FILTER(?t1_age > 40) . FILTER (?t1_country in (?t2_country)) .   ?t2 a :singer . ?t2 :singer\\#country ?t2_country . ?t2 :singer\\#age ?t2_age .  FILTER(?t2_age < 30) .             }",
+  "results": {
+    "vars": [
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        }
+      }
+    ]
+  }
+}

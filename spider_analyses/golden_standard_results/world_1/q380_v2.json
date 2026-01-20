@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 380,
+  "question_version": 2,
+  "question": "What language is predominantly spoken in Aruba?",
+  "query": "select ?t1_language where { ?t1 a :countrylanguage . ?t2 a :country . ?t1 :countrylanguage\\#ref-countrycode ?t2 .  ?t1 :countrylanguage\\#language ?t1_language . ?t1 :countrylanguage\\#percentage ?t1_percentage . ?t2 :country\\#name ?t2_name . FILTER(?t2_name = 'Aruba') .        }   order by desc (?t1_percentage) limit 1",
+  "results": {
+    "vars": [
+      "t1_language"
+    ],
+    "rows": []
+  }
+}

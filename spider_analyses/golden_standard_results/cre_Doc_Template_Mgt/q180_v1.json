@@ -1,0 +1,13 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 180,
+  "question_version": 1,
+  "question": "Show paragraph details for paragraph with text 'Korea ' .",
+  "query": "select ?t1_other_details where { ?t1 a :paragraphs . ?t1 :paragraphs\\#other_details ?t1_other_details . ?t1 :paragraphs\\#paragraph_text ?t1_paragraph_text . FILTER(?t1_paragraph_text = 'Korea') .        }",
+  "results": {
+    "vars": [
+      "t1_other_details"
+    ],
+    "rows": []
+  }
+}

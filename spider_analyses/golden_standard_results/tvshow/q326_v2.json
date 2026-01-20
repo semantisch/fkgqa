@@ -1,0 +1,20 @@
+{
+  "kg": "tvshow",
+  "query_id": 326,
+  "question_version": 2,
+  "question": "When did the episode 'A Love of a Lifetime' air?",
+  "query": "select ?t1_air_date where { ?t1 a :tv_series . ?t1 :tv_series\\#air_date ?t1_air_date . ?t1 :tv_series\\#episode ?t1_episode . FILTER(?t1_episode = 'A Love of a Lifetime') .        }",
+  "results": {
+    "vars": [
+      "t1_air_date"
+    ],
+    "rows": [
+      {
+        "t1_air_date": {
+          "type": "literal",
+          "value": "September 24, 2007"
+        }
+      }
+    ]
+  }
+}

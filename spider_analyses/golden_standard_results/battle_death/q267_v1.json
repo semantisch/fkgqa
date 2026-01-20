@@ -1,0 +1,25 @@
+{
+  "kg": "battle_death",
+  "query_id": 267,
+  "question_version": 1,
+  "question": "List the name and date the battle that has lost the ship named 'Lettice' and the ship named 'HMS Atalanta'",
+  "query": "select distinct ?t1_name ?t1_date where { ?t1 a :battle . ?t2 a :ship . ?t2 :ship\\#ref-lost_in_battle ?t1 .  ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#date ?t1_date . ?t2 :ship\\#name ?t2_name . FILTER(?t2_name = 'Lettice') . FILTER (?t1_name in (?t3_name)) . FILTER (?t1_date in (?t3_date)) .   ?t3 a :battle . ?t4 a :ship . ?t4 :ship\\#ref-lost_in_battle ?t3 .  ?t3 :battle\\#name ?t3_name . ?t3 :battle\\#date ?t3_date . ?t4 :ship\\#name ?t4_name .  FILTER(?t4_name = 'HMS Atalanta') .             }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_date"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Siege of Constantinople"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "1235"
+        }
+      }
+    ]
+  }
+}

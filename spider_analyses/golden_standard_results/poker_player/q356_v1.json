@@ -1,0 +1,85 @@
+{
+  "kg": "poker_player",
+  "query_id": 356,
+  "question_version": 1,
+  "question": "List the names and birth dates of people in ascending alphabetical order of name.",
+  "query": "select ?t1_name ?t1_birth_date where { ?t1 a :people . ?t1 :people\\#name ?t1_name . ?t1 :people\\#birth_date ?t1_birth_date . ?t1 :people\\#name ?t1_name .        }  order by asc (?t1_name)",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_birth_date"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Aleksey Ostapenko"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "May 26, 1986"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Maksim Botin"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "July 14, 1983"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Roman Bragin"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "April 17, 1987"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Semen Poltavskiy"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "February 8, 1981"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Sergey Grankin"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "January 22, 1987"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Teodor Salparov"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "August 16, 1982"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Yevgeni Sivozhelez"
+        },
+        "t1_birth_date": {
+          "type": "literal",
+          "value": "August 8, 1986"
+        }
+      }
+    ]
+  }
+}

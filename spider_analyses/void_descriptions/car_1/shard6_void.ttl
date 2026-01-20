@@ -1,0 +1,83 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 1524 ;
+    void:distinctSubjects 441 ;
+    void:entities 441 ;
+    void:exampleResource <http://valuenet/ontop/cars_data/id=311> ;
+    void:properties 17 ;
+    void:propertyPartition [ void:distinctObjects 94 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#horsepower> ;
+            void:triples 406 ],
+        [ void:distinctObjects 33 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#makeid> ;
+            void:triples 33 ],
+        [ void:distinctObjects 32 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#make> ;
+            void:triples 33 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#countryname> ;
+            void:triples 2 ],
+        [ void:distinctObjects 130 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#mpg> ;
+            void:triples 406 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#ref-model> ;
+            void:triples 33 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#countryid> ;
+            void:triples 2 ],
+        [ void:distinctObjects 96 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#accelerate> ;
+            void:triples 406 ],
+        [ void:distinctObjects 406 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#id> ;
+            void:triples 406 ],
+        [ void:distinctObjects 13 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#year> ;
+            void:triples 406 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#cylinders> ;
+            void:triples 406 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#model> ;
+            void:triples 33 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#continent> ;
+            void:triples 2 ],
+        [ void:distinctObjects 83 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#edispl> ;
+            void:triples 406 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#ref-continent> ;
+            void:triples 2 ],
+        [ void:distinctObjects 356 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#weight> ;
+            void:triples 406 ],
+        [ void:distinctObjects 406 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#ref-id> ;
+            void:triples 406 ] ;
+    void:triples 3794 ;
+    void:vocabulary <http://valuenet/ontop/car_names#>,
+        <http://valuenet/ontop/cars_data#>,
+        <http://valuenet/ontop/countries#> .
+

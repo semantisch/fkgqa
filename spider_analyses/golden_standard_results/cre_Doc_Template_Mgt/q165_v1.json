@@ -1,0 +1,26 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 165,
+  "question_version": 1,
+  "question": "Which template type code has most number of templates?",
+  "query": "SELECT ?T1_template_type_code (count( *) as ?aggregation_all) WHERE { ?T1 a :templates . ?T1 :templates\\#template_type_code ?T1_template_type_code .        } GROUP BY ?T1_template_type_code  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_template_type_code",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_template_type_code": {
+          "type": "literal",
+          "value": "BK"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

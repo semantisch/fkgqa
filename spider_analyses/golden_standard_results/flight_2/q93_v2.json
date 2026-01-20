@@ -1,0 +1,20 @@
+{
+  "kg": "flight_2",
+  "query_id": 93,
+  "question_version": 2,
+  "question": "Which abbreviation corresponds to Jetblue Airways?",
+  "query": "select ?t1_abbreviation where { ?t1 a :airlines . ?t1 :airlines\\#abbreviation ?t1_abbreviation . ?t1 :airlines\\#airline ?t1_airline . FILTER(?t1_airline = 'JetBlue Airways') .        }",
+  "results": {
+    "vars": [
+      "t1_abbreviation"
+    ],
+    "rows": [
+      {
+        "t1_abbreviation": {
+          "type": "literal",
+          "value": "JetBlue"
+        }
+      }
+    ]
+  }
+}

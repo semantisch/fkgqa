@@ -1,0 +1,14 @@
+{
+  "kg": "orchestra",
+  "query_id": 450,
+  "question_version": 1,
+  "question": "List the record company shared by the most number of orchestras.",
+  "query": "SELECT ?T1_record_company (count( *) as ?aggregation_all) WHERE { ?T1 a :orchestra . ?T1 :orchestra\\#record_company ?T1_record_company .        } GROUP BY ?T1_record_company  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_record_company",
+      "aggregation_all"
+    ],
+    "rows": []
+  }
+}

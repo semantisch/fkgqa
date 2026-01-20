@@ -1,0 +1,39 @@
+{
+  "kg": "pets_1",
+  "query_id": 37,
+  "question_version": 1,
+  "question": "Find the id and weight of all pets whose age is older than 1.",
+  "query": "select ?t1_petid ?t1_weight where { ?t1 a :pets . ?t1 :pets\\#petid ?t1_petid . ?t1 :pets\\#weight ?t1_weight . ?t1 :pets\\#pet_age ?t1_pet_age . FILTER(?t1_pet_age > 1) .        }",
+  "results": {
+    "vars": [
+      "t1_petid",
+      "t1_weight"
+    ],
+    "rows": [
+      {
+        "t1_petid": {
+          "type": "literal",
+          "value": "2001",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_weight": {
+          "type": "literal",
+          "value": "12.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_petid": {
+          "type": "literal",
+          "value": "2002",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_weight": {
+          "type": "literal",
+          "value": "13.3999996",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kg": "course_teach",
+  "ttl": "dev_set_clean/materialized_triples/course_teach.ttl",
+  "triples": 111,
+  "distinct_subjects": 23,
+  "distinct_objects": 64,
+  "classes": 3,
+  "properties": 13,
+  "class_partitions": 3,
+  "property_partitions": 13,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/course#",
+    "http://valuenet/ontop/course_arrange#",
+    "http://valuenet/ontop/teacher#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

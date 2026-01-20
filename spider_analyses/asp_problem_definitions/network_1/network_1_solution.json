@@ -1,0 +1,272 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r6",
+        "r8",
+        "r10",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "vert:http://valuenet/ontop/friend#ref-friend_id",
+        "sem:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r6",
+        "r13",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "sem:http://valuenet/ontop/high_schooler",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r10",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r6",
+        "r9",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "sem:http://valuenet/ontop/friend",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r18",
+        "r20"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "vert:http://valuenet/ontop/likes#student_id",
+        "vert:http://valuenet/ontop/likes#ref-student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r16",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/likes",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r9",
+        "r18"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "vert:http://valuenet/ontop/likes#student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r6",
+        "r8",
+        "r10",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "vert:http://valuenet/ontop/friend#ref-friend_id",
+        "sem:http://valuenet/ontop/highschooler",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r10",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/highschooler",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r6",
+        "r9",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "sem:http://valuenet/ontop/friend",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r6",
+        "r13",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/friend#student_id",
+        "sem:http://valuenet/ontop/high_schooler",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r19",
+        "r20"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "horiz:http://valuenet/ontop/likes",
+        "vert:http://valuenet/ontop/likes#ref-student_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r7",
+        "r9",
+        "r16",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/likes",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r3",
+        "r4",
+        "r7",
+        "r9",
+        "r19"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/highschooler",
+        "vert:http://valuenet/ontop/highschooler#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/friend",
+        "sem:http://valuenet/ontop/friend",
+        "horiz:http://valuenet/ontop/likes"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

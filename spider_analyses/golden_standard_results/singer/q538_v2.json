@@ -1,0 +1,20 @@
+{
+  "kg": "singer",
+  "query_id": 538,
+  "question_version": 2,
+  "question": "What are the citizenships that are shared by singers with a birth year before 1945 and after 1955?",
+  "query": "select distinct ?t1_citizenship where { ?t1 a :singer . ?t1 :singer\\#citizenship ?t1_citizenship . ?t1 :singer\\#birth_year ?t1_birth_year . FILTER(?t1_birth_year < 1945) . FILTER (?t1_citizenship in (?t2_citizenship)) .   ?t2 a :singer . ?t2 :singer\\#citizenship ?t2_citizenship . ?t2 :singer\\#birth_year ?t2_birth_year .  FILTER(?t2_birth_year > 1955) .             }",
+  "results": {
+    "vars": [
+      "t1_citizenship"
+    ],
+    "rows": [
+      {
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        }
+      }
+    ]
+  }
+}

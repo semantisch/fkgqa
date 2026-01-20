@@ -1,0 +1,74 @@
+{
+  "optimization": "5",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r5",
+        "r17",
+        "r28"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/matches",
+        "vert:http://valuenet/ontop/players#first_name",
+        "sem:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/rankings"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r6",
+        "r17",
+        "r21"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/matches",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/players",
+        "vert:http://valuenet/ontop/rankings#tours"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r6",
+        "r17",
+        "r27"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/matches",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/players",
+        "vert:http://valuenet/ontop/rankings#ranking_date"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r2",
+        "r6",
+        "r17",
+        "r28"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/matches",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "sem:http://valuenet/ontop/players",
+        "horiz:http://valuenet/ontop/rankings"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

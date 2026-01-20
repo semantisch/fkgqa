@@ -1,0 +1,1 @@
+Records of individual voting submissions tied to telephone callers, time of submission, and geographic location within a televised-style contest.

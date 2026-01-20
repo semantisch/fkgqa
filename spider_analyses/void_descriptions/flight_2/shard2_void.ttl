@@ -1,0 +1,50 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:flight_2:shard2.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 52 ;
+    void:distinctSubjects 18 ;
+    void:entities 18 ;
+    void:exampleResource <http://valuenet/ontop/airlines/uid=10> ;
+    void:properties 9 ;
+    void:propertyPartition [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/airlines#airline> ;
+            void:triples 4 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 14 ;
+            void:property <http://valuenet/ontop/airports#countryabbrev> ;
+            void:triples 14 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/airlines#country> ;
+            void:triples 4 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 14 ;
+            void:property <http://valuenet/ontop/airports#airportname> ;
+            void:triples 14 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 14 ;
+            void:property <http://valuenet/ontop/airports#airportcode> ;
+            void:triples 14 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/airlines#abbreviation> ;
+            void:triples 4 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 14 ;
+            void:property <http://valuenet/ontop/airports#country> ;
+            void:triples 14 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 4 ;
+            void:property <http://valuenet/ontop/airlines#uid> ;
+            void:triples 4 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 14 ;
+            void:property <http://valuenet/ontop/airports#city> ;
+            void:triples 14 ] ;
+    void:triples 86 ;
+    void:vocabulary <http://valuenet/ontop/airlines#>,
+        <http://valuenet/ontop/airports#> .
+

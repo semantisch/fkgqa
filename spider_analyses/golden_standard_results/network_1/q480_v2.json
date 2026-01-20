@@ -1,0 +1,21 @@
+{
+  "kg": "network_1",
+  "query_id": 480,
+  "question_version": 2,
+  "question": "Return the number of likes that the high schooler named Kyle has.",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :likes . ?T2 a :highschooler . ?T1 :likes\\#ref-student_id ?T2 .  ?T2 :highschooler\\#name ?T2_name . FILTER(?T2_name = 'Kyle') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

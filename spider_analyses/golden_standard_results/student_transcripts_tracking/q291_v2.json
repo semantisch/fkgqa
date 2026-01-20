@@ -1,0 +1,20 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 291,
+  "question_version": 2,
+  "question": "What are the last name of the students who live in North Carolina but have not registered in any degree programs?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_last_name as ?col1) where { ?t1 a :students . ?t2 a :addresses . ?t1 :students\\#ref-permanent_address_id ?t2 .  ?t1 :students\\#last_name ?t1_last_name . ?t2 :addresses\\#state_province_county ?t2_state_province_county . FILTER(?t2_state_province_county = 'NorthCarolina') .   }}  MINUS {select distinct (?t3_last_name as ?col1) where { ?t3 a :students . ?t4 a :student_enrolment . ?t4 :student_enrolment\\#ref-student_id ?t3 .  ?t3 :students\\#last_name ?t3_last_name . ?t3 :students\\#student_id ?t3_student_id .        }     } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Jaskolski"
+        }
+      }
+    ]
+  }
+}

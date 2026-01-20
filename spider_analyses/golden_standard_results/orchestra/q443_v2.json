@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 443,
+  "question_version": 2,
+  "question": "What is the name of the conductor who has worked the greatest number of years?",
+  "query": "select ?t1_name where { ?t1 a :conductor . ?t1 :conductor\\#name ?t1_name . ?t1 :conductor\\#year_of_work ?t1_year_of_work .        }   order by desc (?t1_year_of_work) limit 1",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": []
+  }
+}

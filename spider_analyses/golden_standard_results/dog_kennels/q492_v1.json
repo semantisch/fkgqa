@@ -1,0 +1,32 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 492,
+  "question_version": 1,
+  "question": "Which owner has paid for the most treatments on his or her dogs? List the owner id and last name.",
+  "query": "SELECT ?T1_owner_id (count( *) as ?aggregation_all) ?T1_last_name WHERE { ?T1 a :owners . ?T2 a :dogs . ?T3 a :treatments . ?T1 :owners\\#owner_id ?T1_owner_id . ?T2 :dogs\\#dog_id ?T2_dog_id . ?T3 :treatments\\#ref-dog_id ?T2 . ?T2 :dogs\\#ref-owner_id ?T1 . ?T1 :owners\\#last_name ?T1_last_name . } GROUP BY ?T1_owner_id ?T1_last_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_owner_id",
+      "aggregation_all",
+      "T1_last_name"
+    ],
+    "rows": [
+      {
+        "T1_owner_id": {
+          "type": "literal",
+          "value": "14",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_last_name": {
+          "type": "literal",
+          "value": "Funk"
+        }
+      }
+    ]
+  }
+}

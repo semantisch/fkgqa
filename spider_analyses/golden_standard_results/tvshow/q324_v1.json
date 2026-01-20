@@ -1,0 +1,25 @@
+{
+  "kg": "tvshow",
+  "query_id": 324,
+  "question_version": 1,
+  "question": "List top 3 highest Rating  TV series. List the TV series's Episode and Rating.",
+  "query": "select ?t1_episode ?t1_rating where { ?t1 a :tv_series . ?t1 :tv_series\\#episode ?t1_episode . ?t1 :tv_series\\#rating ?t1_rating . ?t1 :tv_series\\#rating ?t1_rating .        }   order by desc (?t1_rating) limit 1",
+  "results": {
+    "vars": [
+      "t1_episode",
+      "t1_rating"
+    ],
+    "rows": [
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "A Love of a Lifetime"
+        },
+        "t1_rating": {
+          "type": "literal",
+          "value": "5.8"
+        }
+      }
+    ]
+  }
+}

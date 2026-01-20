@@ -1,0 +1,1 @@
+Academic administration data covering university departments, course information, and student transcript records.

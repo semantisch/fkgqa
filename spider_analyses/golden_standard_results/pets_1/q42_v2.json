@@ -1,0 +1,39 @@
+{
+  "kg": "pets_1",
+  "query_id": 42,
+  "question_version": 2,
+  "question": "For students who have pets , how many pets does each student have ? list their ids instead of names .",
+  "query": "select (count( *) as ?aggregation_all) ?t2_stuid where { ?t13 a :has_pet . ?t2 a :student . ?t13 :has_pet\\#ref-stuid ?t2 .  ?t2 :student\\#stuid ?t2_stuid .        } group by ?t2_stuid",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t2_stuid"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_stuid": {
+          "type": "literal",
+          "value": "1001",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t2_stuid": {
+          "type": "literal",
+          "value": "1002",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

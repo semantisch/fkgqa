@@ -1,0 +1,26 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 505,
+  "question_version": 2,
+  "question": "What are the emails of the professionals living in either the state of Hawaii or the state of Wisconsin?",
+  "query": "select ?t1_email_address where { ?t1 a :professionals . ?t1 :professionals\\#email_address ?t1_email_address . ?t1 :professionals\\#state ?t1_state . ?t1 :professionals\\#state ?t1_state . FILTER(?t1_state = 'Hawaii' || ?t1_state = 'Wisconsin') .        }",
+  "results": {
+    "vars": [
+      "t1_email_address"
+    ],
+    "rows": [
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "uboehm@example.org"
+        }
+      },
+      {
+        "t1_email_address": {
+          "type": "literal",
+          "value": "mekhi.little@example.org"
+        }
+      }
+    ]
+  }
+}

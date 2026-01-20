@@ -1,0 +1,30 @@
+@prefix ns1: <http://valuenet/ontop/stadium#> .
+@prefix ns2: <http://valuenet/ontop/singer#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer/singer_id=3> ns2:age 29 ;
+    ns2:country "France" ;
+    ns2:is_male true ;
+    ns2:name "Justin Brown" ;
+    ns2:singer_id 3 ;
+    ns2:song_name "Hey Oh" ;
+    ns2:song_release_year "2013" .
+
+<http://valuenet/ontop/stadium/stadium_id=1> ns1:capacity 10104 .
+
+<http://valuenet/ontop/stadium/stadium_id=10> ns1:capacity 3960 .
+
+<http://valuenet/ontop/stadium/stadium_id=2> ns1:capacity 11998 .
+
+<http://valuenet/ontop/stadium/stadium_id=3> ns1:capacity 2000 .
+
+<http://valuenet/ontop/stadium/stadium_id=4> ns1:capacity 52500 .
+
+<http://valuenet/ontop/stadium/stadium_id=5> ns1:capacity 3808 .
+
+<http://valuenet/ontop/stadium/stadium_id=6> ns1:capacity 4125 .
+
+<http://valuenet/ontop/stadium/stadium_id=7> ns1:capacity 3100 .
+
+<http://valuenet/ontop/stadium/stadium_id=9> ns1:capacity 4000 .
+

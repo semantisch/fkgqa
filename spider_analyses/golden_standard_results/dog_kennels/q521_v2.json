@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 521,
+  "question_version": 2,
+  "question": "What is the charge amount of the most expensive charge type?",
+  "query": "select (max( ?t1_charge_amount) as ?aggregation_t1_charge_amount_72 ) where { ?t1 a :charges . ?t1 :charges\\#charge_amount ?t1_charge_amount .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_charge_amount_72"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_charge_amount_72": {
+          "type": "literal",
+          "value": "640.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

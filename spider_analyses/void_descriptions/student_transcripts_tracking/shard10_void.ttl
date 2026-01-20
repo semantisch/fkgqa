@@ -1,0 +1,78 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:student_transcripts_tracking:shard10.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 163 ;
+    void:distinctSubjects 16 ;
+    void:entities 16 ;
+    void:exampleResource <http://valuenet/ontop/students/student_id=9> ;
+    void:properties 16 ;
+    void:propertyPartition [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#ssn> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#email_address> ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#ref-permanent_address_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#ref-current_address_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#student_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#last_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#date_left> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#current_address_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#cell_mobile_number> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#date_first_registered> ;
+            void:triples 15 ],
+        [ void:distinctObjects 14 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#other_student_details> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#middle_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/courses#course_description> ;
+            void:triples 1 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#permanent_address_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/students#first_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/courses#course_id> ;
+            void:triples 1 ] ;
+    void:triples 212 ;
+    void:vocabulary <http://valuenet/ontop/courses#>,
+        <http://valuenet/ontop/students#> .
+

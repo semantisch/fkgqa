@@ -1,0 +1,21 @@
+{
+  "kg": "concert_singer",
+  "query_id": 24,
+  "question_version": 2,
+  "question": "What are the number of concerts that occurred in the stadium with the largest capacity ?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :concert . ?t2 a :stadium . ?t1 :concert\\#ref-stadium_id ?t2 .  ?t2 :stadium\\#capacity ?t2_capacity .        }   order by desc (?t2_capacity) limit 1",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

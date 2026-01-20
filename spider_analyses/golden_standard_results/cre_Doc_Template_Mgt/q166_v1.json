@@ -1,0 +1,20 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 166,
+  "question_version": 1,
+  "question": "Show all template type codes with less than three templates.",
+  "query": "select ?t1_template_type_code where { ?t1 a :templates . ?t1 :templates\\#template_type_code ?t1_template_type_code .        } group by ?t1_template_type_code   having(count( *)  < 3)",
+  "results": {
+    "vars": [
+      "t1_template_type_code"
+    ],
+    "rows": [
+      {
+        "t1_template_type_code": {
+          "type": "literal",
+          "value": "CV"
+        }
+      }
+    ]
+  }
+}

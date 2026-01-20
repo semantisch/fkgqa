@@ -1,0 +1,1 @@
+A compact reference dataset about U.S. telephone area codes by state alongside minimal election contestant information.

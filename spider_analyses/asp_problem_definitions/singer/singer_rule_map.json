@@ -1,0 +1,14 @@
+{
+  "r1": "horiz:http://valuenet/ontop/singer",
+  "r2": "vert:http://valuenet/ontop/singer#name",
+  "r3": "vert:http://valuenet/ontop/singer#net_worth_millions",
+  "r4": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r5": "vert:http://valuenet/ontop/singer#birth_year",
+  "r6": "vert:http://valuenet/ontop/singer#citizenship",
+  "r7": "vert:http://valuenet/ontop/song#ref-singer_id",
+  "r8": "vert:http://valuenet/ontop/song#title",
+  "r9": "sem:http://valuenet/ontop/singer",
+  "r10": "sem:http://valuenet/ontop/song",
+  "r11": "vert:http://valuenet/ontop/song#sales",
+  "r12": "vert:http://valuenet/ontop/singer#singer_id"
+}

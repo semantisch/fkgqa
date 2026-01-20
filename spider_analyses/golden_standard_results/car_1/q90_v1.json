@@ -1,0 +1,92 @@
+{
+  "kg": "car_1",
+  "query_id": 90,
+  "question_version": 1,
+  "question": "Which are the car makers which produce at least 2 models and more than 3 car makers ? List the id and the maker .",
+  "query": "select distinct ?t1_id ?t1_maker where { ?t1 a :car_makers . ?t2 a :model_list . ?t2 :model_list\\#ref-maker ?t1 .  ?t1 :car_makers\\#id ?t1_id . ?t1 :car_makers\\#maker ?t1_maker . ?t1 :car_makers\\#id ?t1_id .\n    ?t3 a :car_makers . ?t4 a :model_list . ?t4 :model_list\\#ref-maker ?t3 .  ?t3 :car_makers\\#id ?t3_id . ?t3 :car_makers\\#maker ?t3_maker . ?t3 :car_makers\\#id ?t3_id .      FILTER (?t1_id in (?t3_id)) . \n    FILTER (?t1_maker in (?t3_maker)) .    } group by ?t1_id ?t1_maker having(count(?t1_id)>=2 && (count(?t3_maker) > 3))",
+  "results": {
+    "vars": [
+      "t1_id",
+      "t1_maker"
+    ],
+    "rows": [
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "volkswagen"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "gm"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "ford"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "nissan"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "13",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "daimler benz"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_maker": {
+          "type": "literal",
+          "value": "toyota"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 523,
+  "question_version": 1,
+  "question": "What are all the possible breed type and size type combinations?",
+  "query": "select distinct ?t1_breed_code ?t1_size_code where { ?t1 a :dogs . ?t1 :dogs\\#breed_code ?t1_breed_code . ?t1 :dogs\\#size_code ?t1_size_code .        }",
+  "results": {
+    "vars": [
+      "t1_breed_code",
+      "t1_size_code"
+    ],
+    "rows": [
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "ESK"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "BUL"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "LGE"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "BUL"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "HUS"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "ESK"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "SML"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "HUS"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "SML"
+        }
+      },
+      {
+        "t1_breed_code": {
+          "type": "literal",
+          "value": "ESK"
+        },
+        "t1_size_code": {
+          "type": "literal",
+          "value": "MED"
+        }
+      }
+    ]
+  }
+}

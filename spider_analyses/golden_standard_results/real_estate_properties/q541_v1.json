@@ -1,0 +1,62 @@
+{
+  "kg": "real_estate_properties",
+  "query_id": 541,
+  "question_version": 1,
+  "question": "What are the names of properties that are either houses or apartments with more than 1 room?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_property_name as ?col1) where { ?t1 a :properties . ?t1 :properties\\#property_name ?t1_property_name . ?t1 :properties\\#property_type_code ?t1_property_type_code . FILTER(?t1_property_type_code = 'House') .   }} UNION {select (?t1_property_name as ?col1) where { ?t1 a :properties . ?t1 :properties\\#property_name ?t1_property_name . ?t1 :properties\\#property_type_code ?t1_property_type_code . ?t1 :properties\\#room_count ?t1_room_count . FILTER(?t1_property_type_code = 'Apartment' && ?t1_room_count > 1) .        }      } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "park"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "the cole"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "parc east"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "vogue"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "longacre"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "renoir"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "ten tower"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "parc coliseum"
+        }
+      }
+    ]
+  }
+}

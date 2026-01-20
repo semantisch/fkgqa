@@ -1,0 +1,37 @@
+{
+  "kg": "pets_1",
+  "query_id": 35,
+  "question_version": 1,
+  "question": "Find the first name and age of students who have a dog but do not have a cat as a pet.",
+  "query": "select ?t1_fname ?t1_age where { ?t1 a :student . ?t2 a :has_pet . ?t2 :has_pet\\#ref-stuid ?t1 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#age ?t1_age . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pettype ?t3_pettype . ?t1 :student\\#stuid ?t1_stuid . ?t3 a :pets . ?t2 :has_pet\\#ref-petid ?t3 .  ?t1 :student\\#fname ?t1_fname . ?t1 :student\\#age ?t1_age . ?t1 :student\\#stuid ?t1_stuid . ?t3 :pets\\#pettype ?t3_pettype . ?t1 :student\\#stuid ?t1_stuid . FILTER(?t3_pettype = 'dog') .     Filter not exists {{select ?t24_stuid where { ?t24 a :student . ?t25 a :has_pet . ?t25 :has_pet\\#ref-stuid ?t24 .  ?t24 :student\\#stuid ?t24_stuid . ?t24 :student\\#stuid ?t24_stuid . ?t26 :pets\\#pettype ?t26_pettype . ?t26 a :pets . ?t25 :has_pet\\#ref-petid ?t26 .  ?t24 :student\\#stuid ?t24_stuid . ?t24 :student\\#stuid ?t24_stuid . ?t26 :pets\\#pettype ?t26_pettype . FILTER(?t26_pettype = 'cat') .        }    } FILTER (?t1_stuid in (?t24_stuid))}  }",
+  "results": {
+    "vars": [
+      "t1_fname",
+      "t1_age"
+    ],
+    "rows": [
+      {
+        "t1_fname": {
+          "type": "literal",
+          "value": "Tracy"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_fname": {
+          "type": "literal",
+          "value": "Tracy"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "19",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

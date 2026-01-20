@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 515,
+  "question_version": 2,
+  "question": "Find the number of owners who do not own any dogs at this moment.",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :owners . ?T1 :owners\\#owner_id ?T1_owner_id .   FILTER NOT EXISTS    {{SELECT ?T22_owner_id WHERE { ?T22 a :dogs . ?T22 :dogs\\#owner_id ?T22_owner_id .        }}   FILTER(?T1_owner_id in (?T22_owner_id))   } }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

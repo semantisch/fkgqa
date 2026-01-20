@@ -1,0 +1,26 @@
+{
+  "kg": "course_teach",
+  "query_id": 198,
+  "question_version": 2,
+  "question": "What is the most commmon hometowns for teachers?",
+  "query": "SELECT ?T1_hometown (count( *) as ?aggregation_all) WHERE { ?T1 a :teacher . ?T1 :teacher\\#hometown ?T1_hometown .        } GROUP BY ?T1_hometown  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_hometown",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_hometown": {
+          "type": "literal",
+          "value": "Blackrod Urban District"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

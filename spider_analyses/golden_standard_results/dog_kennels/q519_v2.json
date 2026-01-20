@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 519,
+  "question_version": 2,
+  "question": "Tell me the age of the oldest dog.",
+  "query": "SELECT (max( ?T1_age) as ?aggregation_T1_age_59 ) WHERE { ?T1 a :dogs . ?T1 :dogs\\#age ?T1_age .        }",
+  "results": {
+    "vars": [
+      "aggregation_T1_age_59"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_age_59": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

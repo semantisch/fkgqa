@@ -1,0 +1,272 @@
+{
+  "optimization": "6",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r8",
+        "r10",
+        "r14",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/stadium#capacity",
+        "vert:http://valuenet/ontop/stadium#name",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r8",
+        "r10",
+        "r13",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "vert:http://valuenet/ontop/stadium#capacity",
+        "vert:http://valuenet/ontop/stadium#name",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r14",
+        "r15",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "vert:http://valuenet/ontop/concert#ref-stadium_id",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r14",
+        "r17",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/stadium",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r13",
+        "r15",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "vert:http://valuenet/ontop/concert#ref-stadium_id",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r13",
+        "r17",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/stadium",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r13",
+        "r16",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/concert",
+        "vert:http://valuenet/ontop/singer_in_concert#ref-singer_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r5",
+        "r11",
+        "r13",
+        "r16"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/singer#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r14",
+        "r16",
+        "r23"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/concert",
+        "vert:http://valuenet/ontop/singer_in_concert#ref-singer_id"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r5",
+        "r11",
+        "r14",
+        "r16"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://valuenet/ontop/singer#name",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r13",
+        "r16",
+        "r24"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/singer"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r14",
+        "r16",
+        "r24"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/singer"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r13",
+        "r16",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "vert:http://valuenet/ontop/concert#year",
+        "sem:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r5",
+        "r11",
+        "r14",
+        "r16",
+        "r22"
+      ],
+      "optimization": "6",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/singer",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/stadium",
+        "horiz:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/concert",
+        "sem:http://valuenet/ontop/singer_in_concert"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

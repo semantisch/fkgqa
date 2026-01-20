@@ -1,0 +1,125 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:museum_visit:shard1.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/museum> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 1 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#museum_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#num_of_staff> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#open_year> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/museum#name> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property rdf:type ;
+                    void:triples 1 ] ;
+            void:triples 5 ] ;
+    void:classes 1 ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 1 ;
+    void:entities 1 ;
+    void:exampleResource <http://valuenet/ontop/museum/museum_id=5> ;
+    void:properties 5 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#open_year> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property rdf:type ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#museum_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#num_of_staff> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/museum#name> ;
+            void:triples 1 ] ;
+    void:triples 5 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/museum#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/museum#open_year> ;
+    void:objectsTarget <urn:void:museum_visit:shard6.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/museum#num_of_staff> ;
+    void:objectsTarget <urn:void:museum_visit:shard6.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:museum_visit:shard3.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/museum#museum_id> ;
+    void:objectsTarget <urn:void:museum_visit:shard4.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:museum_visit:shard5.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/museum#museum_id> ;
+    void:objectsTarget <urn:void:museum_visit:shard3.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:museum_visit:shard4.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:museum_visit:shard6.ttl> ;
+    void:subjectsTarget <urn:void:museum_visit:shard1.ttl> ;
+    void:triples 1 .
+

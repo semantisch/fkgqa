@@ -1,0 +1,26 @@
+@prefix ns1: <http://valuenet/ontop/other_available_features#> .
+@prefix ns2: <http://valuenet/ontop/properties#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/other_available_features/feature_id=2> ns1:feature_name "AirCon" .
+
+<http://valuenet/ontop/other_available_features/feature_id=3> ns1:feature_name "Pool" .
+
+<http://valuenet/ontop/other_available_features/feature_id=4> ns1:feature_name "BurglarAlarm" .
+
+<http://valuenet/ontop/properties/property_id=15> a <http://valuenet/ontop/properties> ;
+    ns2:agreed_selling_price 2574.0000 ;
+    ns2:apt_feature_1 "aut" ;
+    ns2:apt_feature_2 "iusto" ;
+    ns2:buyer_offered_price 27537286.0000 ;
+    ns2:date_on_market "1993-08-04T10:49:04"^^xsd:dateTime ;
+    ns2:date_sold "1984-02-01T19:54:54"^^xsd:dateTime ;
+    ns2:property_address """986 Hagenes Drives
+Draketon, UT 83411-3393""" ;
+    ns2:property_id 15 ;
+    ns2:property_name "parc coliseum" ;
+    ns2:property_type_code "Apartment" ;
+    ns2:ref-property_type_code <http://valuenet/ontop/ref_property_types/property_type_code=Apartment> ;
+    ns2:room_count 3 ;
+    ns2:vendor_requested_price 331.0000 .
+

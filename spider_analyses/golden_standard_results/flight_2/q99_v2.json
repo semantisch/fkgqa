@@ -1,0 +1,20 @@
+{
+  "kg": "flight_2",
+  "query_id": 99,
+  "question_version": 2,
+  "question": "Give the airline with abbreviation 'UAL'.",
+  "query": "select ?t1_airline where { ?t1 a :airlines . ?t1 :airlines\\#airline ?t1_airline . ?t1 :airlines\\#abbreviation ?t1_abbreviation . FILTER(?t1_abbreviation = 'UAL') .        }",
+  "results": {
+    "vars": [
+      "t1_airline"
+    ],
+    "rows": [
+      {
+        "t1_airline": {
+          "type": "literal",
+          "value": "United Airlines"
+        }
+      }
+    ]
+  }
+}

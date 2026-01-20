@@ -1,0 +1,14 @@
+{
+  "kg": "orchestra",
+  "query_id": 440,
+  "question_version": 1,
+  "question": "What are the maximum and minimum share of performances whose type is not 'Live final'.",
+  "query": "select (max( ?t1_share) as ?aggregation_t1_share_107 ) (min( ?t1_share) as ?aggregation_t1_share_137 ) where { ?t1 a :performance . ?t1 :performance\\#share ?t1_share . ?t1 :performance\\#share ?t1_share . ?t1 :performance\\#type ?t1_type . FILTER(?t1_type != 'Live final') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_share_107",
+      "aggregation_t1_share_137"
+    ],
+    "rows": []
+  }
+}

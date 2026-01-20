@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 28,
+  "question_version": 1,
+  "question": "Find number of pets owned by students who are older than 20.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t13 a :has_pet . ?t2 a :student . ?t13 :has_pet\\#ref-stuid ?t2 .  ?t2 :student\\#age ?t2_age . FILTER(?t2_age > 20) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

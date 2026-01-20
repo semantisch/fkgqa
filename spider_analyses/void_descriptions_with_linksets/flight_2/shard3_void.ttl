@@ -1,0 +1,218 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:flight_2:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 75 ;
+    void:distinctSubjects 29 ;
+    void:entities 29 ;
+    void:exampleResource <http://valuenet/ontop/airports/airportcode=ATS> ;
+    void:properties 9 ;
+    void:propertyPartition [ void:distinctObjects 26 ;
+            void:distinctSubjects 26 ;
+            void:property <http://valuenet/ontop/airports#airportcode> ;
+            void:triples 26 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/airlines#uid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 26 ;
+            void:property <http://valuenet/ontop/airports#country> ;
+            void:triples 26 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/airlines#airline> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/airlines#country> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/airlines#abbreviation> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 26 ;
+            void:property <http://valuenet/ontop/airports#countryabbrev> ;
+            void:triples 26 ],
+        [ void:distinctObjects 25 ;
+            void:distinctSubjects 26 ;
+            void:property <http://valuenet/ontop/airports#city> ;
+            void:triples 26 ],
+        [ void:distinctObjects 24 ;
+            void:distinctSubjects 26 ;
+            void:property <http://valuenet/ontop/airports#airportname> ;
+            void:triples 26 ] ;
+    void:triples 142 ;
+    void:vocabulary <http://valuenet/ontop/airlines#>,
+        <http://valuenet/ontop/airports#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airports#airportname> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#countryabbrev> ;
+    void:objectsTarget <urn:void:flight_2:shard2.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#country> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airlines#uid> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#countryabbrev> ;
+    void:objectsTarget <urn:void:flight_2:shard1.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/airports#city> ;
+    void:objectsTarget <urn:void:flight_2:shard1.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/airports#city> ;
+    void:objectsTarget <urn:void:flight_2:shard4.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/airports#city> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airlines#country> ;
+    void:objectsTarget <urn:void:flight_2:shard1.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airlines#country> ;
+    void:objectsTarget <urn:void:flight_2:shard2.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airports#airportname> ;
+    void:objectsTarget <urn:void:flight_2:shard1.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airlines#country> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#country> ;
+    void:objectsTarget <urn:void:flight_2:shard4.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airports#airportname> ;
+    void:objectsTarget <urn:void:flight_2:shard4.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/airlines#country> ;
+    void:objectsTarget <urn:void:flight_2:shard4.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#countryabbrev> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 26 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#airportcode> ;
+    void:objectsTarget <urn:void:flight_2:shard5.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#country> ;
+    void:objectsTarget <urn:void:flight_2:shard1.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#country> ;
+    void:objectsTarget <urn:void:flight_2:shard2.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/airports#countryabbrev> ;
+    void:objectsTarget <urn:void:flight_2:shard4.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/airports#city> ;
+    void:objectsTarget <urn:void:flight_2:shard2.ttl> ;
+    void:subjectsTarget <urn:void:flight_2:shard3.ttl> ;
+    void:triples 1 .
+

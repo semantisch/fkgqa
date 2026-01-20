@@ -1,0 +1,48 @@
+{
+  "kg": "car_1",
+  "query_id": 55,
+  "question_version": 1,
+  "question": "How many car makers are there in each continents? List the continent name and the count.",
+  "query": "select ?t1_continent (count( *) as ?aggregation_all) where { ?t1 a :continents . ?t13 a :countries . ?t13 :countries\\#ref-continent ?t1 .  ?t1 :continents\\#continent ?t1_continent . ?t2 a :car_makers . ?t2 :car_makers\\#ref-country ?t13 .  ?t1 :continents\\#continent ?t1_continent .        } group by ?t1_continent",
+  "results": {
+    "vars": [
+      "t1_continent",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_continent": {
+          "type": "literal",
+          "value": "america"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_continent": {
+          "type": "literal",
+          "value": "europe"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_continent": {
+          "type": "literal",
+          "value": "asia"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

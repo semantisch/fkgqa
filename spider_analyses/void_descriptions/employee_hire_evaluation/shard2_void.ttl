@@ -1,0 +1,137 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:employee_hire_evaluation:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/shop> ;
+            void:distinctObjects 7 ;
+            void:distinctSubjects 9 ;
+            void:properties 7 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#name> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#manager_name> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#number_products> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#shop_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 9 ;
+                    void:property rdf:type ;
+                    void:triples 9 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#location> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/shop#district> ;
+                    void:triples 1 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/employee> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 10 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/employee#city> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/employee#age> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 10 ;
+                    void:property rdf:type ;
+                    void:triples 10 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/employee#employee_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/employee#name> ;
+                    void:triples 1 ] ;
+            void:triples 14 ],
+        [ void:class <http://valuenet/ontop/hiring> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 7 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 7 ;
+                    void:property rdf:type ;
+                    void:triples 7 ] ;
+            void:triples 7 ],
+        [ void:class <http://valuenet/ontop/evaluation> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 6 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 6 ;
+                    void:property rdf:type ;
+                    void:triples 6 ] ;
+            void:triples 6 ] ;
+    void:classes 4 ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 32 ;
+    void:entities 32 ;
+    void:exampleResource <http://valuenet/ontop/employee/employee_id=2> ;
+    void:properties 11 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#number_products> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#location> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#age> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#manager_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#city> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/employee#employee_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#district> ;
+            void:triples 1 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 32 ;
+            void:property rdf:type ;
+            void:triples 32 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/shop#shop_id> ;
+            void:triples 1 ] ;
+    void:triples 42 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/employee#>,
+        <http://valuenet/ontop/shop#>,
+        rdf: .
+

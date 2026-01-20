@@ -1,0 +1,13 @@
+{
+  "kg": "museum_visit",
+  "query_id": 213,
+  "question_version": 2,
+  "question": "What are the id, name and membership level of visitors who have spent the largest amount of money in total in all museum tickets?",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :museum . ?T1 :museum\\#name ?T1_name . ?T1 :museum\\#num_of_staff ?T1_num_of_staff . FILTER(?T1_num_of_staff > ?aggregation_T22_num_of_staff_182) .       {SELECT (min( ?T22_num_of_staff) as ?aggregation_T22_num_of_staff_182 ) WHERE { ?T22 a :museum . ?T22 :museum\\#num_of_staff ?T22_num_of_staff . ?T22 :museum\\#open_year ?T22_open_year . FILTER(?T22_open_year > '2010') .        }    } }",
+  "results": {
+    "vars": [
+      "T1_name"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,19 @@
+@prefix ns1: <http://valuenet/ontop/singer#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/singer/singer_id=1> ns1:age 52 ;
+    ns1:country "Netherlands" ;
+    ns1:is_male false ;
+    ns1:name "Joe Sharp" ;
+    ns1:singer_id 1 ;
+    ns1:song_name "You" ;
+    ns1:song_release_year "1992" .
+
+<http://valuenet/ontop/singer/singer_id=5> ns1:age 43 ;
+    ns1:country "France" ;
+    ns1:is_male true ;
+    ns1:name "John Nizinik" ;
+    ns1:singer_id 5 ;
+    ns1:song_name "Gentleman" ;
+    ns1:song_release_year "2014" .
+

@@ -1,0 +1,14 @@
+{
+  "kg": "network_1",
+  "query_id": 467,
+  "question_version": 2,
+  "question": "Return the name of the high school student with the most friends.",
+  "query": "select ?t1_name (count( *) as ?aggregation_all) where { ?t1 a :high_schooler . ?t2 a :friend . ?t2 :friend\\#ref-friend_id ?t1 .  ?t1 :high_schooler\\#name ?t1_name . ?t1 :high_schooler\\#id ?t1_id .        } group by ?t1_name  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_name",
+      "aggregation_all"
+    ],
+    "rows": []
+  }
+}

@@ -1,0 +1,165 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:dog_kennels:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/professionals> ;
+            void:distinctObjects 151 ;
+            void:distinctSubjects 15 ;
+            void:properties 12 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#home_phone> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#zip_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 13 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#state> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#last_name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#cell_number> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#city> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#role_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#street> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#first_name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#professional_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/professionals#email_address> ;
+                    void:triples 15 ] ;
+            void:triples 180 ] ;
+    void:classes 1 ;
+    void:distinctObjects 151 ;
+    void:distinctSubjects 15 ;
+    void:entities 15 ;
+    void:exampleResource <http://valuenet/ontop/professionals/professional_id=3> ;
+    void:properties 12 ;
+    void:propertyPartition [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#zip_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property rdf:type ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#cell_number> ;
+            void:triples 15 ],
+        [ void:distinctObjects 13 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#state> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#role_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#city> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#email_address> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#home_phone> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#first_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#professional_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#street> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/professionals#last_name> ;
+            void:triples 15 ] ;
+    void:triples 180 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/professionals#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard3.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard1.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard7.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard11.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/professionals#state> ;
+    void:objectsTarget <urn:void:dog_kennels:shard1.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:triples 4 .
+

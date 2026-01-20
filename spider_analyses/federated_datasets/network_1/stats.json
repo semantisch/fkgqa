@@ -1,0 +1,36 @@
+{
+  "kg": "network_1",
+  "input_ttl": "dev_set_clean/materialized_triples/network_1.ttl",
+  "total_triples": 214,
+  "shards_total_triples": 214,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/highschooler",
+      "triple_count": 0
+    },
+    "2": {
+      "rule": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "triple_count": 46
+    },
+    "3": {
+      "rule": "vert:http://valuenet/ontop/friend#student_id",
+      "triple_count": 20
+    },
+    "4": {
+      "rule": "vert:http://valuenet/ontop/friend#ref-friend_id",
+      "triple_count": 20
+    },
+    "5": {
+      "rule": "sem:http://valuenet/ontop/highschooler",
+      "triple_count": 48
+    },
+    "6": {
+      "rule": "vert:http://valuenet/ontop/likes#student_id",
+      "triple_count": 10
+    }
+  },
+  "base_shard": {
+    "triple_count": 70,
+    "path": "shard_base.ttl"
+  }
+}

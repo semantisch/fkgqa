@@ -1,0 +1,21 @@
+{
+  "kg": "concert_singer",
+  "query_id": 11,
+  "question_version": 2,
+  "question": "How many concerts occurred in 2014 or 2015?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :concert . ?t1 :concert\\#year ?t1_year . ?t1 :concert\\#year ?t1_year . FILTER(?t1_year = '2014' || ?t1_year = '2015') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 152,
+  "question_version": 1,
+  "question": "How many different templates do all document use?",
+  "query": "select distinct (count(distinct ?t1_template_id) as ?aggregation_t1_template_id_87 ) where { ?t1 a :documents . ?t1 :documents\\#template_id ?t1_template_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_template_id_87"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_template_id_87": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

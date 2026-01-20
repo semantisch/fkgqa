@@ -1,0 +1,48 @@
+{
+  "kg": "battle_death",
+  "query_id": 262,
+  "question_version": 1,
+  "question": "What are the ids and names of the battles that led to more than 10 people killed in total.",
+  "query": "select ?t1_id ?t1_name where { ?t1 a :battle . ?t2 a :ship . ?t2 :ship\\#ref-lost_in_battle ?t1 .  ?t1 :battle\\#id ?t1_id . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#id ?t1_id . ?t3 :death\\#killed ?t3_killed . ?t3 a :death . ?t3 :death\\#ref-caused_by_ship_id ?t2 .  ?t1 :battle\\#id ?t1_id . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#id ?t1_id . ?t3 :death\\#killed ?t3_killed .        } group by ?t1_id ?t1_name   having(sum( ?t3_killed)  > 10)",
+  "results": {
+    "vars": [
+      "t1_id",
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Messinopolis"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Boruy"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Siege of Constantinople"
+        }
+      }
+    ]
+  }
+}

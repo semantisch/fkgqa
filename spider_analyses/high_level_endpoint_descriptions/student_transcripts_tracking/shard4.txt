@@ -1,0 +1,1 @@
+Academic course offerings and brief catalog-style information used in a student transcript tracking context.

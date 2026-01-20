@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 430,
+  "question_version": 2,
+  "question": "Give the total population and average surface area corresponding to countries in North America that have a surface area greater than 3000 .",
+  "query": "select (sum( ?t1_population) as ?aggregation_t1_population_135 ) (avg( ?t1_surfacearea) as ?aggregation_t1_surfacearea_76 ) where { ?t1 a :country . ?t1 :country\\#population ?t1_population . ?t1 :country\\#surfacearea ?t1_surfacearea . ?t1 :country\\#continent ?t1_continent . ?t1 :country\\#surfacearea ?t1_surfacearea . FILTER(?t1_continent = 'North America' && ?t1_surfacearea > 3000) .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

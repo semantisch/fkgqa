@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 431,
+  "question_version": 2,
+  "question": "Return the names of cities that have a population between 160000 and 900000 .",
+  "query": "SELECT ?T1_name WHERE { ?T1 a :city . ?T1 :city\\#name ?T1_name . ?T1 :city\\#population ?T1_population . FILTER(?T1_population >= 160000 && ?T1_population <= 900000) .        }    ",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

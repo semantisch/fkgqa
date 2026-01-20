@@ -1,0 +1,17 @@
+{
+  "r1": "horiz:http://valuenet/ontop/poker_player",
+  "r2": "vert:http://valuenet/ontop/poker_player#earnings",
+  "r3": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r4": "vert:http://valuenet/ontop/poker_player#best_finish",
+  "r5": "vert:http://valuenet/ontop/poker_player#final_table_made",
+  "r6": "vert:http://valuenet/ontop/poker_player#money_rank",
+  "r7": "vert:http://valuenet/ontop/people#name",
+  "r8": "vert:http://valuenet/ontop/people#people_id",
+  "r9": "vert:http://valuenet/ontop/poker_player#ref-people_id",
+  "r10": "sem:http://valuenet/ontop/people",
+  "r11": "sem:http://valuenet/ontop/poker_player",
+  "r12": "vert:http://valuenet/ontop/people#birth_date",
+  "r13": "vert:http://valuenet/ontop/people#height",
+  "r14": "vert:http://valuenet/ontop/people#nationality",
+  "r15": "horiz:http://valuenet/ontop/people"
+}

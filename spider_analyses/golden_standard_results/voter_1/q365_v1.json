@@ -1,0 +1,74 @@
+{
+  "kg": "voter_1",
+  "query_id": 365,
+  "question_version": 1,
+  "question": "What are the names of the contestants whose names are not 'Jessie Alloway'",
+  "query": "SELECT ?T1_contestant_name WHERE { ?T1 a :contestants . ?T1 :contestants\\#contestant_name ?T1_contestant_name . ?T1 :contestants\\#contestant_name ?T1_contestant_name . FILTER(?T1_contestant_name != 'Jessie Alloway') .        }",
+  "results": {
+    "vars": [
+      "T1_contestant_name"
+    ],
+    "rows": [
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Edwina Burnam"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Tabatha Gehling"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kelly Clauss"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Alana Bregman"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Jessie Eichman"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Allie Rogalski"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Nita Coster"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Kurt Walser"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Ericka Dieter"
+        }
+      },
+      {
+        "T1_contestant_name": {
+          "type": "literal",
+          "value": "Loraine NygrenTania Mattioli"
+        }
+      }
+    ]
+  }
+}

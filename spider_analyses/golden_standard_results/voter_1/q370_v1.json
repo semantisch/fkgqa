@@ -1,0 +1,21 @@
+{
+  "kg": "voter_1",
+  "query_id": 370,
+  "question_version": 1,
+  "question": "How many contestants did not get voted?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :contestants . ?T1 :contestants\\#contestant_number ?T1_contestant_number .   FILTER NOT EXISTS {{SELECT ?T22_contestant_number WHERE { ?T22 a :votes . ?T22 :votes\\#contestant_number ?T22_contestant_number .        }  }  FILTER(?T1_contestant_number in (?T22_contestant_number)) . } }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

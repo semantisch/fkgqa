@@ -1,0 +1,91 @@
+{
+  "kg": "flight_2",
+  "query_id": 124,
+  "question_version": 1,
+  "question": "What are flight numbers of flights departing from Airport 'APG'?",
+  "query": "select ?t1_flightno where { ?t1 a :flights . ?t1 :flights\\#flightno ?t1_flightno . ?t1 :flights\\#sourceairport ?t1_sourceairport . FILTER(?t1_sourceairport = 'APG') .        }",
+  "results": {
+    "vars": [
+      "t1_flightno"
+    ],
+    "rows": [
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "28",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "1275",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "489",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "1377",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "101",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "743",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "478",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "382",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "1172",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_flightno": {
+          "type": "literal",
+          "value": "143",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

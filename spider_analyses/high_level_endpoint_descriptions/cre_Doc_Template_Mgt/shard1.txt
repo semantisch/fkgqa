@@ -1,0 +1,1 @@
+Management metadata for reusable document templates and their associated text fragments with versioning and effective-date lifecycles.

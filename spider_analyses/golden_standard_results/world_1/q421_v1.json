@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 421,
+  "question_version": 1,
+  "question": "Return the country name and the numbers of languages spoken for each country that speaks at least 3 languages.",
+  "query": "select (count( ?t1_language) as ?aggregation_t1_language_137 ) ?t2_name where { ?t1 a :countrylanguage . ?t2 a :country . ?t1 :countrylanguage\\#ref-countrycode ?t2 .  ?t1 :countrylanguage\\#language ?t1_language . ?t2 :country\\#name ?t2_name .        } group by ?t2_name   having(count( *)  >= 3)",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

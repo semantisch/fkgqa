@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 45,
+  "question_version": 2,
+  "question": "What is the average age for all students who do not own any pets ?",
+  "query": "select (avg( ?t1_age) as ?aggregation_t1_age_47 ) where { ?t1 a :student . ?t1 :student\\#age ?t1_age . ?t1 :student\\#stuid ?t1_stuid .     Filter not exists {{select ?t22_stuid where { ?t22 a :student . ?t23 a :has_pet . ?t23 :has_pet\\#ref-stuid ?t22 .  ?t22 :student\\#stuid ?t22_stuid . ?t22 :student\\#stuid ?t22_stuid .        }    } FILTER (?t1_stuid in (?t22_stuid))}  }",
+  "results": {
+    "vars": [
+      "aggregation_t1_age_47"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_age_47": {
+          "type": "literal",
+          "value": "19.625",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

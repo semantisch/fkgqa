@@ -1,0 +1,8 @@
+@prefix ns1: <http://valuenet/ontop/charges#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/charges/charge_id=1> a <http://valuenet/ontop/charges> ;
+    ns1:charge_amount 98.0000 ;
+    ns1:charge_id 1 ;
+    ns1:charge_type "Daily Accommodation" .
+

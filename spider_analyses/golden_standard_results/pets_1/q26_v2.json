@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 26,
+  "question_version": 2,
+  "question": "How much does the youngest dog weigh?",
+  "query": "select ?t1_weight where { ?t1 a :pets . ?t1 :pets\\#weight ?t1_weight . ?t1 :pets\\#pet_age ?t1_pet_age .        }   order by asc (?t1_pet_age) limit 1",
+  "results": {
+    "vars": [
+      "t1_weight"
+    ],
+    "rows": [
+      {
+        "t1_weight": {
+          "type": "literal",
+          "value": "9.30000019",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

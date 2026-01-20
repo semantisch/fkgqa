@@ -1,0 +1,21 @@
+{
+  "kg": "network_1",
+  "query_id": 458,
+  "question_version": 2,
+  "question": "Return the grade for the high schooler named Kyle.",
+  "query": "SELECT ?T1_grade WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade . ?T1 :highschooler\\#name ?T1_name . FILTER(?T1_name = 'Kyle') .        }",
+  "results": {
+    "vars": [
+      "T1_grade"
+    ],
+    "rows": [
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

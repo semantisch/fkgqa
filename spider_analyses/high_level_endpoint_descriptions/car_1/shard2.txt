@@ -1,0 +1,1 @@
+A compact reference dataset describing automobile makes and models alongside basic geographic context for countries and continents.

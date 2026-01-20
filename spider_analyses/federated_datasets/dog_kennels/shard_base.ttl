@@ -1,0 +1,27 @@
+@prefix ns1: <http://valuenet/ontop/sizes#> .
+@prefix ns2: <http://valuenet/ontop/breeds#> .
+
+<http://valuenet/ontop/breeds/breed_code=BUL> a <http://valuenet/ontop/breeds> ;
+    ns2:breed_code "BUL" ;
+    ns2:breed_name "Bulldog" .
+
+<http://valuenet/ontop/breeds/breed_code=ESK> a <http://valuenet/ontop/breeds> ;
+    ns2:breed_code "ESK" ;
+    ns2:breed_name "Eskimo" .
+
+<http://valuenet/ontop/breeds/breed_code=HUS> a <http://valuenet/ontop/breeds> ;
+    ns2:breed_code "HUS" ;
+    ns2:breed_name "Husky" .
+
+<http://valuenet/ontop/sizes/size_code=LGE> a <http://valuenet/ontop/sizes> ;
+    ns1:size_code "LGE" ;
+    ns1:size_description "Large" .
+
+<http://valuenet/ontop/sizes/size_code=MED> a <http://valuenet/ontop/sizes> ;
+    ns1:size_code "MED" ;
+    ns1:size_description "Medium" .
+
+<http://valuenet/ontop/sizes/size_code=SML> a <http://valuenet/ontop/sizes> ;
+    ns1:size_code "SML" ;
+    ns1:size_description "Small" .
+

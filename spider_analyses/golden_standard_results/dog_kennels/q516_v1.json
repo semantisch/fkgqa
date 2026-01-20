@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 516,
+  "question_version": 1,
+  "question": "How many professionals did not operate any treatment on dogs?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :professionals . ?T1 :professionals\\#professional_id ?T1_professional_id .  FILTER NOT EXISTS      {{SELECT ?T22_professional_id WHERE { ?T22 a :treatments . ?T22 :treatments\\#professional_id ?T22_professional_id .        }    }FILTER(?T1_professional_id in (?T22_professional_id)) .} }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

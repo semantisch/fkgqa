@@ -1,0 +1,25 @@
+{
+  "kg": "concert_singer",
+  "query_id": 22,
+  "question_version": 2,
+  "question": "What is the name and country of origin of every singer who has a song with the word 'Hey' in its title?",
+  "query": "select ?t1_name ?t1_country where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#country ?t1_country . ?t1 :singer\\#song_name ?t1_song_name . FILTER(contains (?t1_song_name, 'Hey')) .        }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_country"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Justin Brown"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        }
+      }
+    ]
+  }
+}

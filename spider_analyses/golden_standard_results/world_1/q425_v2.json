@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 425,
+  "question_version": 2,
+  "question": "Return the names and surface areas of the 5 largest countries.",
+  "query": "select ?t1_name ?t1_surfacearea where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#surfacearea ?t1_surfacearea . ?t1 :country\\#surfacearea ?t1_surfacearea .        }   order by desc (?t1_surfacearea) limit 1",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

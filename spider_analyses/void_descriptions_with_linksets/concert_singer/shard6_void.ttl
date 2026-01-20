@@ -1,0 +1,286 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:concert_singer:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 21 ;
+    void:distinctSubjects 11 ;
+    void:entities 11 ;
+    void:exampleResource <http://valuenet/ontop/singer_in_concert/concert_id=1;singer_id=3> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 6 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/singer_in_concert#ref-concert_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#ref-stadium_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#concert_name> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#theme> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#year> ;
+            void:triples 1 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/singer_in_concert#singer_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#concert_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/singer_in_concert#ref-singer_id> ;
+            void:triples 10 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/concert#stadium_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/singer_in_concert#concert_id> ;
+            void:triples 10 ] ;
+    void:triples 46 ;
+    void:vocabulary <http://valuenet/ontop/concert#>,
+        <http://valuenet/ontop/singer_in_concert#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#year> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#ref-stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#ref-stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 10 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 5 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 5 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 5 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 5 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard5.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 10 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 5 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard5.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 5 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#year> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard5.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#ref-stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 10 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#year> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard4.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 10 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/concert#ref-stadium_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard2.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 5 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#concert_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 5 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/singer_in_concert#ref-singer_id> ;
+    void:objectsTarget <urn:void:concert_singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:concert_singer:shard6.ttl> ;
+    void:triples 3 .
+

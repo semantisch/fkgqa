@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 276,
+  "question_version": 2,
+  "question": "How many different degrees are offered?",
+  "query": "select distinct (count(distinct ?t1_degree_summary_name) as ?aggregation_t1_degree_summary_name_44 ) where { ?t1 a :degree_programs . ?t1 :degree_programs\\#degree_summary_name ?t1_degree_summary_name .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_degree_summary_name_44"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_degree_summary_name_44": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

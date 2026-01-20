@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 518,
+  "question_version": 1,
+  "question": "What is the average age of all the dogs?",
+  "query": "SELECT (avg( ?T1_age) as ?aggregation_T1_age_71 ) WHERE { ?T1 a :dogs . ?T1 :dogs\\#age ?T1_age .        }",
+  "results": {
+    "vars": [
+      "aggregation_T1_age_71"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_age_71": {
+          "type": "literal",
+          "value": "5.066666666666666666666666667",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

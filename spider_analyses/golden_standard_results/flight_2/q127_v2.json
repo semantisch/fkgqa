@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 127,
+  "question_version": 2,
+  "question": "How many flights land in Aberdeen or Abilene?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :flights . ?t2 a :airports . ?t1 :flights\\#ref-destairport ?t2 .  ?t2 :airports\\#city ?t2_city . ?t2 :airports\\#city ?t2_city . FILTER(?t2_city = 'Aberdeen' || ?t2_city = 'Abilene') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "47",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

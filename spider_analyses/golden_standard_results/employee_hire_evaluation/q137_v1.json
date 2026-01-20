@@ -1,0 +1,32 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 137,
+  "question_version": 1,
+  "question": "Find the names of stores whose number products is more than the average number of products.",
+  "query": "select ?t1_name where { ?t1 a :shop . ?t1 :shop\\#name ?t1_name . ?t1 :shop\\#number_products ?t1_number_products . FILTER(?t1_number_products > ?aggregation_t22_number_products_63) .       {select (avg( ?t22_number_products) as ?aggregation_t22_number_products_63 ) where { ?t22 a :shop . ?t22 :shop\\#number_products ?t22_number_products .        }    } }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "HJK"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Inter"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "FC Lahti"
+        }
+      }
+    ]
+  }
+}

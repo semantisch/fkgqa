@@ -1,0 +1,1 @@
+Academic record tracking data covering course offerings, term identifiers, and associated student transcript and address information.

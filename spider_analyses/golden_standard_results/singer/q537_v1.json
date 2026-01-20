@@ -1,0 +1,26 @@
+{
+  "kg": "singer",
+  "query_id": 537,
+  "question_version": 1,
+  "question": "List the name of singers that do not have any song.",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#singer_id ?t1_singer_id .     Filter not exists {{select ?t22_singer_id where { ?t22 a :song . ?t22 :song\\#singer_id ?t22_singer_id .        }    } FILTER (?t1_singer_id in (?t22_singer_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Alice Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Abigail Johnson"
+        }
+      }
+    ]
+  }
+}

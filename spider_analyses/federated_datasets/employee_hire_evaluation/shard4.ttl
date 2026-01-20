@@ -1,0 +1,41 @@
+@prefix ns1: <http://valuenet/ontop/shop#> .
+@prefix ns2: <http://valuenet/ontop/employee#> .
+@prefix ns3: <http://valuenet/ontop/evaluation#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/employee/employee_id=8> ns2:age 40 ;
+    ns2:city "Wasps" ;
+    ns2:employee_id 8 ;
+    ns2:name "Phil Vickery" .
+
+<http://valuenet/ontop/evaluation/employee_id=10;year_awarded=2016> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=10> .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2011> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=1> .
+
+<http://valuenet/ontop/evaluation/employee_id=1;year_awarded=2016> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=1> .
+
+<http://valuenet/ontop/evaluation/employee_id=2;year_awarded=2015> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=2> .
+
+<http://valuenet/ontop/evaluation/employee_id=4;year_awarded=2017> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=4> .
+
+<http://valuenet/ontop/evaluation/employee_id=7;year_awarded=2018> ns3:ref-employee_id <http://valuenet/ontop/employee/employee_id=7> .
+
+<http://valuenet/ontop/shop/shop_id=1> ns1:district "Tehtaan kenttä" ;
+    ns1:location "Valkeakoski" ;
+    ns1:manager_name "Olli Huttunen" ;
+    ns1:name "FC Haka" ;
+    ns1:number_products 3516 ;
+    ns1:shop_id 1 .
+
+<http://valuenet/ontop/shop/shop_id=6> ns1:district "Arto Tolsa Areena" ;
+    ns1:location "Kotka" ;
+    ns1:manager_name "Tommi Kautonen" ;
+    ns1:name "FC KooTeePee" ;
+    ns1:number_products 4780 ;
+    ns1:shop_id 6 .
+
+<http://valuenet/ontop/employee/employee_id=2> ns2:age 29 ;
+    ns2:city "Bath" ;
+    ns2:employee_id 2 ;
+    ns2:name "Lee Mears" .
+

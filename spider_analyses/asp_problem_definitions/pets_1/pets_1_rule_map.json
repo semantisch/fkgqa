@@ -1,0 +1,21 @@
+{
+  "r1": "vert:http://valuenet/ontop/pets#weight",
+  "r2": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r3": "horiz:http://valuenet/ontop/pets",
+  "r4": "vert:http://valuenet/ontop/pets#pet_age",
+  "r5": "vert:http://valuenet/ontop/pets#pettype",
+  "r6": "vert:http://valuenet/ontop/has_pet#ref-stuid",
+  "r7": "vert:http://valuenet/ontop/student#age",
+  "r8": "sem:http://valuenet/ontop/has_pet",
+  "r9": "sem:http://valuenet/ontop/student",
+  "r10": "vert:http://valuenet/ontop/has_pet#ref-petid",
+  "r11": "vert:http://valuenet/ontop/student#sex",
+  "r12": "sem:http://valuenet/ontop/pets",
+  "r13": "vert:http://valuenet/ontop/student#fname",
+  "r14": "vert:http://valuenet/ontop/student#stuid",
+  "r15": "vert:http://valuenet/ontop/student#major",
+  "r16": "horiz:http://valuenet/ontop/student",
+  "r17": "vert:http://valuenet/ontop/pets#petid",
+  "r18": "vert:http://valuenet/ontop/has_pet#petid",
+  "r19": "vert:http://valuenet/ontop/student#lname"
+}

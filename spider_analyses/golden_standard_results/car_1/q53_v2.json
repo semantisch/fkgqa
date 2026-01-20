@@ -1,0 +1,400 @@
+{
+  "kg": "car_1",
+  "query_id": 53,
+  "question_version": 2,
+  "question": "What is the maker of the carr produced in the earliest year and what year was it?",
+  "query": "select ?t1_make ?t2_year where { ?t1 a :car_names . ?t2 a :cars_data . ?t2 :cars_data\\#ref-id ?t1 .  ?t1 :car_names\\#make ?t1_make . ?t2 :cars_data\\#year ?t2_year . ?t2 :cars_data\\#year ?t2_year . FILTER(?t2_year = ?aggregation_t23_year_172) .       {select (min( ?t23_year) as ?aggregation_t23_year_172 ) where { ?t23 a :cars_data . ?t23 :cars_data\\#year ?t23_year .        }    } }",
+  "results": {
+    "vars": [
+      "t1_make",
+      "t2_year"
+    ],
+    "rows": [
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "chevrolet chevelle malibu"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "buick skylark 320"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "plymouth satellite"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "amc rebel sst"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford torino"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford galaxie 500"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "chevrolet impala"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "plymouth fury iii"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "pontiac catalina"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "amc ambassador dpl"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "dodge challenger se"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "plymouth cuda 340"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "chevrolet monte carlo"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "buick estate wagon (sw)"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "toyota corona mark ii"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "plymouth duster"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "amc hornet"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford maverick"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "datsun pl510"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "volkswagen 1131 deluxe sedan"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "peugeot 504"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "audi 100 ls"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "saab 99e"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "bmw 2002"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "amc gremlin"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford f250"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "chevy c20"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "dodge d200"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "hi 1200d"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford torino (sw)"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "chevrolet chevelle concours (sw)"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "amc rebel sst (sw)"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "plymouth satellite (sw)"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "citroen ds-21 pallas"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_make": {
+          "type": "literal",
+          "value": "ford mustang boss 302"
+        },
+        "t2_year": {
+          "type": "literal",
+          "value": "1970",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

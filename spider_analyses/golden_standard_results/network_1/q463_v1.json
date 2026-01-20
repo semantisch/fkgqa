@@ -1,0 +1,27 @@
+{
+  "kg": "network_1",
+  "query_id": 463,
+  "question_version": 1,
+  "question": "Which grade has the most high schoolers?",
+  "query": "SELECT ?T1_grade (count( *) as ?aggregation_all) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade .        } GROUP BY ?T1_grade  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_grade",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 147,
+  "question_version": 2,
+  "question": "Count the number of distinct store locations.",
+  "query": "select distinct (count(distinct ?t1_location) as ?aggregation_t1_location_78 ) where { ?t1 a :shop . ?t1 :shop\\#location ?t1_location .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_location_78"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_location_78": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

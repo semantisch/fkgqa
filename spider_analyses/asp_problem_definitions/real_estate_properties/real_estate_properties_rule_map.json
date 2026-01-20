@@ -1,0 +1,13 @@
+{
+  "r1": "horiz:http://valuenet/ontop/other_available_features",
+  "r2": "vert:http://valuenet/ontop/other_available_features#feature_name",
+  "r3": "vert:http://valuenet/ontop/other_available_features#ref-feature_type_code",
+  "r4": "vert:http://valuenet/ontop/reference_feature_types#feature_type_name",
+  "r5": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r6": "sem:http://valuenet/ontop/other_available_features",
+  "r7": "sem:http://valuenet/ontop/reference_feature_types",
+  "r8": "vert:http://valuenet/ontop/properties#property_name",
+  "r9": "vert:http://valuenet/ontop/properties#property_type_code",
+  "r10": "vert:http://valuenet/ontop/properties#room_count",
+  "r11": "horiz:http://valuenet/ontop/properties"
+}

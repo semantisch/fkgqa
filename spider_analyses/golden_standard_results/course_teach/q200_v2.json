@@ -1,0 +1,75 @@
+{
+  "kg": "course_teach",
+  "query_id": 200,
+  "question_version": 2,
+  "question": "What is the name of each teacher and what course they teach?",
+  "query": "select ?t1_name ?t2_course where { ?t1 a :teacher . ?t3 a :course_arrange . ?t3 :course_arrange\\#ref-teacher_id ?t1 .  ?t1 :teacher\\#name ?t1_name . ?t2 :course\\#course ?t2_course . ?t2 :course\\#course_id ?t2_course_id . ?t2 a :course . ?t3 :course_arrange\\#ref-course_id ?t2 .  ?t1 :teacher\\#name ?t1_name . ?t2 :course\\#course ?t2_course . ?t2 :course\\#course_id ?t2_course_id .        }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t2_course"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Vicente Carretero"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "Math"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kearsley Brown"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "Math"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gustaaf Deloor"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "Science"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Anne Walker"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "History"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Anne Walker"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "Bible"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lucy Wong"
+        },
+        "t2_course": {
+          "type": "literal",
+          "value": "Music"
+        }
+      }
+    ]
+  }
+}

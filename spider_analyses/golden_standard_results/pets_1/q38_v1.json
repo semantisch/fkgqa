@@ -1,0 +1,48 @@
+{
+  "kg": "pets_1",
+  "query_id": 38,
+  "question_version": 1,
+  "question": "Find the average and maximum age for each type of pet.",
+  "query": "select (avg( ?t1_pet_age) as ?aggregation_t1_pet_age_2 ) (max( ?t1_pet_age) as ?aggregation_t1_pet_age_13 ) ?t1_pettype where { ?t1 a :pets . ?t1 :pets\\#pet_age ?t1_pet_age . ?t1 :pets\\#pet_age ?t1_pet_age . ?t1 :pets\\#pettype ?t1_pettype .        } group by ?t1_pettype",
+  "results": {
+    "vars": [
+      "aggregation_t1_pet_age_2",
+      "aggregation_t1_pet_age_13",
+      "t1_pettype"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_pet_age_2": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "aggregation_t1_pet_age_13": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_pettype": {
+          "type": "literal",
+          "value": "cat"
+        }
+      },
+      {
+        "aggregation_t1_pet_age_2": {
+          "type": "literal",
+          "value": "1.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "aggregation_t1_pet_age_13": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_pettype": {
+          "type": "literal",
+          "value": "dog"
+        }
+      }
+    ]
+  }
+}

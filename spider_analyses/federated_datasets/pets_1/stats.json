@@ -1,0 +1,28 @@
+{
+  "kg": "pets_1",
+  "input_ttl": "dev_set_clean/materialized_triples/pets_1.ttl",
+  "total_triples": 336,
+  "shards_total_triples": 336,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/pets",
+      "triple_count": 0
+    },
+    "2": {
+      "rule": "sem:http://valuenet/ontop/has_pet",
+      "triple_count": 0
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/student",
+      "triple_count": 321
+    },
+    "4": {
+      "rule": "horiz:http://valuenet/ontop/student",
+      "triple_count": 0
+    }
+  },
+  "base_shard": {
+    "triple_count": 15,
+    "path": "shard_base.ttl"
+  }
+}

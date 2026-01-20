@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 106,
+  "question_version": 2,
+  "question": "Return the number of flights departing from Aberdeen.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :flights . ?t2 a :airports . ?t1 :flights\\#ref-destairport ?t2 .  ?t2 :airports\\#city ?t2_city . FILTER(?t2_city = 'Aberdeen') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "21",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

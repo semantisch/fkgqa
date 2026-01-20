@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 58,
+  "question_version": 2,
+  "question": "How much does the car accelerate that makes amc hornet sportabout (sw)?",
+  "query": "select ?t1_accelerate where { ?t1 a :cars_data . ?t2 a :car_names . ?t1 :cars_data\\#ref-id ?t2 .  ?t1 :cars_data\\#accelerate ?t1_accelerate . ?t2 :car_names\\#make ?t2_make . FILTER(?t2_make = 'amc hornet sportabout (sw)') .        }",
+  "results": {
+    "vars": [
+      "t1_accelerate"
+    ],
+    "rows": [
+      {
+        "t1_accelerate": {
+          "type": "literal",
+          "value": "13.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "kg": "tvshow",
+  "query_id": 323,
+  "question_version": 1,
+  "question": "List the Episode of all TV series sorted by rating.",
+  "query": "select ?t1_episode where { ?t1 a :tv_series . ?t1 :tv_series\\#episode ?t1_episode . ?t1 :tv_series\\#rating ?t1_rating .        }  order by asc (?t1_rating)",
+  "results": {
+    "vars": [
+      "t1_episode"
+    ],
+    "rows": [
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "The Hanged Man"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Double Down"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Home By Another Way"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Keepers"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Emily"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Blowback"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "The Legend of Dylan McCleen"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Winterland"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "The Year of the Rabbit"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Game Three"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "Friendly Skies"
+        }
+      },
+      {
+        "t1_episode": {
+          "type": "literal",
+          "value": "A Love of a Lifetime"
+        }
+      }
+    ]
+  }
+}

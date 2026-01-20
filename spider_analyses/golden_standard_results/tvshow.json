@@ -1,0 +1,18 @@
+{
+  "kg": "tvshow",
+  "ttl": "dev_set_clean/materialized_triples/tvshow.ttl",
+  "triples": 390,
+  "distinct_subjects": 39,
+  "distinct_objects": 185,
+  "classes": 3,
+  "properties": 28,
+  "class_partitions": 3,
+  "property_partitions": 28,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/cartoon#",
+    "http://valuenet/ontop/tv_channel#",
+    "http://valuenet/ontop/tv_series#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

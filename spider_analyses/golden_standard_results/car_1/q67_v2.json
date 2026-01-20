@@ -1,0 +1,26 @@
+{
+  "kg": "car_1",
+  "query_id": 67,
+  "question_version": 2,
+  "question": "What are the names of all European countries with at least 3 manufacturers?",
+  "query": "SELECT ?T1_countryname WHERE { ?T1 a :countries . ?T2 a :car_makers . ?T2 :car_makers\\#ref-country ?T1 .  ?T1 :countries\\#countryname ?T1_countryname . ?T1 :countries\\#countryid ?T1_countryid . ?T3 :continents\\#continent ?T3_continent . ?T3 a :continents . ?T1 :countries\\#ref-continent ?T3 .  ?T1 :countries\\#countryname ?T1_countryname . ?T1 :countries\\#countryid ?T1_countryid . ?T3 :continents\\#continent ?T3_continent . FILTER(?T3_continent = 'europe') .        } GROUP BY ?T1_countryname   HAVING(count( *)  >= 3)",
+  "results": {
+    "vars": [
+      "T1_countryname"
+    ],
+    "rows": [
+      {
+        "T1_countryname": {
+          "type": "literal",
+          "value": "germany"
+        }
+      },
+      {
+        "T1_countryname": {
+          "type": "literal",
+          "value": "france"
+        }
+      }
+    ]
+  }
+}

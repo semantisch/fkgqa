@@ -1,0 +1,77 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:battle_death:shard6.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/battle> ;
+            void:distinctObjects 36 ;
+            void:distinctSubjects 8 ;
+            void:properties 7 ;
+            void:propertyPartition [ void:distinctObjects 7 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#date> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 6 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#latin_commander> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#id> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#result> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#bulgarian_commander> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 8 ;
+                    void:property <http://valuenet/ontop/battle#name> ;
+                    void:triples 8 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 8 ;
+                    void:property rdf:type ;
+                    void:triples 8 ] ;
+            void:triples 56 ] ;
+    void:classes 1 ;
+    void:distinctObjects 36 ;
+    void:distinctSubjects 8 ;
+    void:entities 8 ;
+    void:exampleResource <http://valuenet/ontop/battle/id=4> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#result> ;
+            void:triples 8 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#latin_commander> ;
+            void:triples 8 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 8 ;
+            void:property rdf:type ;
+            void:triples 8 ],
+        [ void:distinctObjects 7 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#date> ;
+            void:triples 8 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#bulgarian_commander> ;
+            void:triples 8 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#id> ;
+            void:triples 8 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/battle#name> ;
+            void:triples 8 ] ;
+    void:triples 56 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/battle#>,
+        rdf: .
+

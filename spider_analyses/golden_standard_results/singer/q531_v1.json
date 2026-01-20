@@ -1,0 +1,26 @@
+{
+  "kg": "singer",
+  "query_id": 531,
+  "question_version": 1,
+  "question": "Please show the most common citizenship of singers.",
+  "query": "SELECT ?T1_citizenship (count( *) as ?aggregation_all) WHERE { ?T1 a :singer . ?T1 :singer\\#citizenship ?T1_citizenship .        } GROUP BY ?T1_citizenship  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_citizenship",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

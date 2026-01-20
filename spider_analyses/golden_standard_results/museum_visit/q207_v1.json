@@ -1,0 +1,32 @@
+{
+  "kg": "museum_visit",
+  "query_id": 207,
+  "question_version": 1,
+  "question": "Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low.",
+  "query": "select ?T1_name WHERE { ?T1 a :visitor . ?T1 :visitor\\#name ?T1_name . ?T1 :visitor\\#level_of_membership ?T1_level_of_membership . FILTER(?T1_level_of_membership > 4) . } ORDER BY DESC (?T1_level_of_membership)",
+  "results": {
+    "vars": [
+      "T1_name"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gonzalo Higua\u00edn "
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Fernando Gago"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Guti Midfielder"
+        }
+      }
+    ]
+  }
+}

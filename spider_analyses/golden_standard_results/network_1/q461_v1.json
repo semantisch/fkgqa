@@ -1,0 +1,21 @@
+{
+  "kg": "network_1",
+  "query_id": 461,
+  "question_version": 1,
+  "question": "How many high schoolers are there in grade 9 or 10?",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade . ?T1 :highschooler\\#grade ?T1_grade . FILTER(?T1_grade = 9 || ?T1_grade = 10) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

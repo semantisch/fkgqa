@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 359,
+  "question_version": 1,
+  "question": "How many distinct nationalities are there?",
+  "query": "select distinct (count(distinct ?t1_nationality) as ?aggregation_t1_nationality_43 ) where { ?t1 a :people . ?t1 :people\\#nationality ?t1_nationality .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_nationality_43"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_nationality_43": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

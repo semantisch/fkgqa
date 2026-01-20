@@ -1,0 +1,1992 @@
+@prefix ns1: <http://valuenet/ontop/countries#> .
+@prefix ns2: <http://valuenet/ontop/car_names#> .
+@prefix ns3: <http://valuenet/ontop/continents#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/car_makers/id=1> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=10> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=11> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=12> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=13> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=14> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=15> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=16> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=17> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=18> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=19> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=2> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=20> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=21> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=22> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=23> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=3> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=4> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=5> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=6> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=7> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=8> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_makers/id=9> a <http://valuenet/ontop/car_makers> .
+
+<http://valuenet/ontop/car_names/makeid=1> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=10> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=100> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=101> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=102> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=103> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=104> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=105> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=106> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=107> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=108> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=109> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=11> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=110> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volkswagen super beetle" ;
+    ns2:makeid 110 ;
+    ns2:model "volkswagen" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=31> .
+
+<http://valuenet/ontop/car_names/makeid=111> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=112> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=113> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=114> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=115> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=116> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=117> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=118> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=119> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=12> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=120> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=121> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=122> a <http://valuenet/ontop/car_names> ;
+    ns2:make "fiat 124 sport coupe" ;
+    ns2:makeid 122 ;
+    ns2:model "fiat" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=12> .
+
+<http://valuenet/ontop/car_names/makeid=123> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=124> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=125> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=126> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=127> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=128> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=129> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=13> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=130> a <http://valuenet/ontop/car_names> ;
+    ns2:make "saab 99le" ;
+    ns2:makeid 130 ;
+    ns2:model "saab" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=27> .
+
+<http://valuenet/ontop/car_names/makeid=131> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=132> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=133> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=134> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=135> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=136> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=137> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=138> a <http://valuenet/ontop/car_names> ;
+    ns2:make "ford pinto" ;
+    ns2:makeid 138 ;
+    ns2:model "ford" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=139> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=14> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=140> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=141> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chevrolet chevelle malibu classic" ;
+    ns2:makeid 141 ;
+    ns2:model "chevrolet" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=142> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=143> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=144> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=145> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=146> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=147> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=148> a <http://valuenet/ontop/car_names> ;
+    ns2:make "amc matador (sw)" ;
+    ns2:makeid 148 ;
+    ns2:model "amc" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=149> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=15> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=150> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volkswagen dasher" ;
+    ns2:makeid 150 ;
+    ns2:model "volkswagen" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=31> .
+
+<http://valuenet/ontop/car_names/makeid=151> a <http://valuenet/ontop/car_names> ;
+    ns2:make "opel manta" ;
+    ns2:makeid 151 ;
+    ns2:model "opel" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=22> .
+
+<http://valuenet/ontop/car_names/makeid=152> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=153> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=154> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=155> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=156> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=157> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=158> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=159> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=16> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=160> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=161> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=162> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=163> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=164> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=165> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=166> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=167> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=168> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=169> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=17> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=170> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=171> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=172> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=173> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=174> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=175> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=176> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=177> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=178> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=179> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=18> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=180> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=181> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=182> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=183> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=184> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=185> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=186> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=187> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=188> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=189> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=19> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chevrolet monte carlo" ;
+    ns2:makeid 19 ;
+    ns2:model "chevrolet" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=190> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=191> a <http://valuenet/ontop/car_names> ;
+    ns2:make "opel 1900" ;
+    ns2:makeid 191 ;
+    ns2:model "opel" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=22> .
+
+<http://valuenet/ontop/car_names/makeid=192> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=193> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=194> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=195> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=196> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=197> a <http://valuenet/ontop/car_names> ;
+    ns2:make "amc matador" ;
+    ns2:makeid 197 ;
+    ns2:model "amc" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=198> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=199> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=2> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=20> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=200> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=201> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=202> a <http://valuenet/ontop/car_names> ;
+    ns2:make "amc hornet" ;
+    ns2:makeid 202 ;
+    ns2:model "amc" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=203> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=204> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=205> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=206> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=207> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=208> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=209> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=21> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=210> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=211> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=212> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=213> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=214> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=215> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volvo 245" ;
+    ns2:makeid 215 ;
+    ns2:model "volvo" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=32> .
+
+<http://valuenet/ontop/car_names/makeid=216> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=217> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=218> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=219> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=22> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=220> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=221> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=222> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=223> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=224> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=225> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=226> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=227> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=228> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=229> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=23> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=230> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=231> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=232> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=233> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=234> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=235> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=236> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=237> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=238> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=239> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chrysler cordoba" ;
+    ns2:makeid 239 ;
+    ns2:model "chrysler" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=8> .
+
+<http://valuenet/ontop/car_names/makeid=24> a <http://valuenet/ontop/car_names> ;
+    ns2:make "ford maverick" ;
+    ns2:makeid 24 ;
+    ns2:model "ford" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=240> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=241> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=242> a <http://valuenet/ontop/car_names> ;
+    ns2:make "pontiac sunbird coupe" ;
+    ns2:makeid 242 ;
+    ns2:model "pontiac" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=25> .
+
+<http://valuenet/ontop/car_names/makeid=243> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=244> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=245> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=246> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=247> a <http://valuenet/ontop/car_names> ;
+    ns2:make "subaru dl" ;
+    ns2:makeid 247 ;
+    ns2:model "subaru" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=28> .
+
+<http://valuenet/ontop/car_names/makeid=248> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=249> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=25> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=250> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=251> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=252> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volkswagen rabbit custom diesel" ;
+    ns2:makeid 252 ;
+    ns2:model "volkswagen" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=31> .
+
+<http://valuenet/ontop/car_names/makeid=253> a <http://valuenet/ontop/car_names> ;
+    ns2:make "ford fiesta" ;
+    ns2:makeid 253 ;
+    ns2:model "ford" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=254> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=255> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=256> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=257> a <http://valuenet/ontop/car_names> ;
+    ns2:make "oldsmobile cutlass salon brougham" ;
+    ns2:makeid 257 ;
+    ns2:model "oldsmobile" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=21> .
+
+<http://valuenet/ontop/car_names/makeid=258> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=259> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=26> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=260> a <http://valuenet/ontop/car_names> ;
+    ns2:make "pontiac phoenix lj" ;
+    ns2:makeid 260 ;
+    ns2:model "pontiac" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=25> .
+
+<http://valuenet/ontop/car_names/makeid=261> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=262> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=263> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=264> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=265> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=266> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=267> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=268> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=269> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=27> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=270> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=271> a <http://valuenet/ontop/car_names> ;
+    ns2:make "buick regal sport coupe (turbo)" ;
+    ns2:makeid 271 ;
+    ns2:model "buick" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=4> .
+
+<http://valuenet/ontop/car_names/makeid=272> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=273> a <http://valuenet/ontop/car_names> ;
+    ns2:make "dodge magnum xe" ;
+    ns2:makeid 273 ;
+    ns2:model "dodge" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=11> .
+
+<http://valuenet/ontop/car_names/makeid=274> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=275> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=276> a <http://valuenet/ontop/car_names> ;
+    ns2:make "datsun 510" ;
+    ns2:makeid 276 ;
+    ns2:model "datsun" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=277> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=278> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=279> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=28> a <http://valuenet/ontop/car_names> ;
+    ns2:make "audi 100 ls" ;
+    ns2:makeid 28 ;
+    ns2:model "audi" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=2> .
+
+<http://valuenet/ontop/car_names/makeid=280> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=281> a <http://valuenet/ontop/car_names> ;
+    ns2:make "datsun 200-sx" ;
+    ns2:makeid 281 ;
+    ns2:model "datsun" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=282> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=283> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=284> a <http://valuenet/ontop/car_names> ;
+    ns2:make "saab 99gle" ;
+    ns2:makeid 284 ;
+    ns2:model "saab" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=27> .
+
+<http://valuenet/ontop/car_names/makeid=285> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=286> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=287> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=288> a <http://valuenet/ontop/car_names> ;
+    ns2:make "pontiac lemans v6" ;
+    ns2:makeid 288 ;
+    ns2:model "pontiac" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=25> .
+
+<http://valuenet/ontop/car_names/makeid=289> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=29> a <http://valuenet/ontop/car_names> ;
+    ns2:make "saab 99e" ;
+    ns2:makeid 29 ;
+    ns2:model "saab" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=27> .
+
+<http://valuenet/ontop/car_names/makeid=290> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=291> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=292> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=293> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=294> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=295> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=296> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=297> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=298> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=299> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=3> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=30> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=300> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=301> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=302> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=303> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=304> a <http://valuenet/ontop/car_names> ;
+    ns2:make "amc spirit dl" ;
+    ns2:makeid 304 ;
+    ns2:model "amc" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=305> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=306> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=307> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=308> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=309> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=31> a <http://valuenet/ontop/car_names> ;
+    ns2:make "amc gremlin" ;
+    ns2:makeid 31 ;
+    ns2:model "amc" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=310> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=311> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=312> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=313> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=314> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=315> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=316> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=317> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=318> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=319> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chevrolet chevette" ;
+    ns2:makeid 319 ;
+    ns2:model "chevrolet" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=32> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=320> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=321> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=322> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=323> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=324> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=325> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=326> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=327> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=328> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=329> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=33> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=330> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=331> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=332> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=333> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=334> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=335> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=336> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=337> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=338> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=339> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=34> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=340> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=341> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=342> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=343> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=344> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=345> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=346> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=347> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=348> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=349> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=35> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=350> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=351> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=352> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=353> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=354> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=355> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=356> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=357> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=358> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=359> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=36> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=360> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=361> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=362> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=363> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=364> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=365> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=366> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=367> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=368> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=369> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volvo diesel" ;
+    ns2:makeid 369 ;
+    ns2:model "volvo" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=32> .
+
+<http://valuenet/ontop/car_names/makeid=37> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=370> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=371> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=372> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=373> a <http://valuenet/ontop/car_names> ;
+    ns2:make "oldsmobile cutlass ls" ;
+    ns2:makeid 373 ;
+    ns2:model "oldsmobile" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=21> .
+
+<http://valuenet/ontop/car_names/makeid=374> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=375> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=376> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=377> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chevrolet cavalier wagon" ;
+    ns2:makeid 377 ;
+    ns2:model "chevrolet" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=378> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=379> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=38> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=380> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=381> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=382> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=383> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=384> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=385> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=386> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=387> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=388> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=389> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=39> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=390> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=391> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=392> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=393> a <http://valuenet/ontop/car_names> ;
+    ns2:make "honda civic (auto)" ;
+    ns2:makeid 393 ;
+    ns2:model "honda" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=15> .
+
+<http://valuenet/ontop/car_names/makeid=394> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=395> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=396> a <http://valuenet/ontop/car_names> ;
+    ns2:make "oldsmobile cutlass ciera (diesel)" ;
+    ns2:makeid 396 ;
+    ns2:model "oldsmobile" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=21> .
+
+<http://valuenet/ontop/car_names/makeid=397> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=398> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=399> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=4> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=40> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=400> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=401> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=402> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=403> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=404> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=405> a <http://valuenet/ontop/car_names> ;
+    ns2:make "ford ranger" ;
+    ns2:makeid 405 ;
+    ns2:model "ford" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=406> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=41> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=42> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=43> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=44> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=45> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=46> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=47> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=48> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=49> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=5> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=50> a <http://valuenet/ontop/car_names> ;
+    ns2:make "dodge monaco (sw)" ;
+    ns2:makeid 50 ;
+    ns2:model "dodge" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=11> .
+
+<http://valuenet/ontop/car_names/makeid=51> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=52> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=53> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=54> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=55> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=56> a <http://valuenet/ontop/car_names> ;
+    ns2:make "ford mustang" ;
+    ns2:makeid 56 ;
+    ns2:model "ford" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=57> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=58> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=59> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=6> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=60> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=61> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=62> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=63> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=64> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=65> a <http://valuenet/ontop/car_names> ;
+    ns2:make "toyota corona hardtop" ;
+    ns2:makeid 65 ;
+    ns2:model "toyota" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=29> .
+
+<http://valuenet/ontop/car_names/makeid=66> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=67> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=68> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=69> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=7> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=70> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=71> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=72> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=73> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=74> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=75> a <http://valuenet/ontop/car_names> ;
+    ns2:make "mercury marquis" ;
+    ns2:makeid 75 ;
+    ns2:model "mercury" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=19> .
+
+<http://valuenet/ontop/car_names/makeid=76> a <http://valuenet/ontop/car_names> ;
+    ns2:make "buick lesabre custom" ;
+    ns2:makeid 76 ;
+    ns2:model "buick" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=4> .
+
+<http://valuenet/ontop/car_names/makeid=77> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=78> a <http://valuenet/ontop/car_names> ;
+    ns2:make "chrysler newport royal" ;
+    ns2:makeid 78 ;
+    ns2:model "chrysler" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=8> .
+
+<http://valuenet/ontop/car_names/makeid=79> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=8> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=80> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=81> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=82> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=83> a <http://valuenet/ontop/car_names> ;
+    ns2:make "plymouth satellite custom (sw)" ;
+    ns2:makeid 83 ;
+    ns2:model "plymouth" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=24> .
+
+<http://valuenet/ontop/car_names/makeid=84> a <http://valuenet/ontop/car_names> ;
+    ns2:make "volvo 145e (sw)" ;
+    ns2:makeid 84 ;
+    ns2:model "volvo" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=32> .
+
+<http://valuenet/ontop/car_names/makeid=85> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=86> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=87> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=88> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=89> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=9> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=90> a <http://valuenet/ontop/car_names> ;
+    ns2:make "toyota corona mark ii (sw)" ;
+    ns2:makeid 90 ;
+    ns2:model "toyota" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=29> .
+
+<http://valuenet/ontop/car_names/makeid=91> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=92> a <http://valuenet/ontop/car_names> ;
+    ns2:make "toyota corolla 1600 (sw)" ;
+    ns2:makeid 92 ;
+    ns2:model "toyota" ;
+    ns2:ref-model <http://valuenet/ontop/model_list/modelid=29> .
+
+<http://valuenet/ontop/car_names/makeid=93> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=94> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=95> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=96> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=97> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=98> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/car_names/makeid=99> a <http://valuenet/ontop/car_names> .
+
+<http://valuenet/ontop/cars_data/id=1> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=10> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=100> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=101> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=102> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=103> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=104> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=105> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=106> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=107> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=108> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=109> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=11> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=110> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=111> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=112> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=113> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=114> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=115> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=116> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=117> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=118> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=119> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=12> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=120> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=121> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=122> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=123> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=124> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=125> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=126> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=127> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=128> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=129> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=13> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=130> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=131> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=132> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=133> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=134> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=135> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=136> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=137> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=138> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=139> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=14> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=140> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=141> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=142> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=143> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=144> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=145> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=146> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=147> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=148> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=149> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=15> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=150> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=151> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=152> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=153> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=154> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=155> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=156> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=157> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=158> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=159> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=16> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=160> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=161> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=162> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=163> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=164> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=165> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=166> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=167> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=168> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=169> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=17> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=170> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=171> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=172> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=173> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=174> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=175> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=176> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=177> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=178> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=179> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=18> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=180> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=181> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=182> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=183> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=184> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=185> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=186> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=187> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=188> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=189> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=19> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=190> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=191> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=192> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=193> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=194> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=195> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=196> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=197> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=198> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=199> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=2> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=20> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=200> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=201> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=202> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=203> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=204> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=205> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=206> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=207> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=208> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=209> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=21> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=210> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=211> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=212> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=213> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=214> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=215> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=216> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=217> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=218> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=219> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=22> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=220> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=221> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=222> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=223> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=224> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=225> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=226> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=227> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=228> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=229> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=23> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=230> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=231> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=232> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=233> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=234> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=235> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=236> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=237> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=238> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=239> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=24> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=240> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=241> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=242> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=243> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=244> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=245> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=246> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=247> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=248> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=249> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=25> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=250> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=251> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=252> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=253> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=254> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=255> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=256> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=257> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=258> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=259> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=26> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=260> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=261> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=262> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=263> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=264> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=265> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=266> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=267> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=268> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=269> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=27> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=270> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=271> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=272> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=273> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=274> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=275> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=276> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=277> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=278> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=279> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=28> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=280> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=281> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=282> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=283> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=284> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=285> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=286> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=287> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=288> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=289> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=29> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=290> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=291> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=292> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=293> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=294> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=295> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=296> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=297> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=298> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=299> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=3> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=30> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=300> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=301> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=302> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=303> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=304> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=305> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=306> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=307> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=308> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=309> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=31> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=310> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=311> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=312> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=313> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=314> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=315> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=316> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=317> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=318> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=319> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=32> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=320> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=321> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=322> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=323> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=324> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=325> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=326> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=327> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=328> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=329> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=33> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=330> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=331> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=332> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=333> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=334> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=335> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=336> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=337> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=338> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=339> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=34> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=340> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=341> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=342> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=343> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=344> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=345> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=346> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=347> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=348> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=349> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=35> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=350> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=351> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=352> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=353> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=354> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=355> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=356> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=357> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=358> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=359> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=36> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=360> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=361> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=362> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=363> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=364> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=365> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=366> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=367> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=368> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=369> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=37> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=370> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=371> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=372> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=373> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=374> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=375> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=376> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=377> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=378> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=379> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=38> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=380> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=381> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=382> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=383> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=384> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=385> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=386> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=387> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=388> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=389> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=39> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=390> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=391> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=392> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=393> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=394> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=395> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=396> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=397> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=398> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=399> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=4> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=40> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=400> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=401> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=402> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=403> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=404> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=405> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=406> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=41> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=42> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=43> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=44> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=45> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=46> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=47> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=48> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=49> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=5> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=50> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=51> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=52> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=53> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=54> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=55> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=56> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=57> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=58> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=59> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=6> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=60> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=61> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=62> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=63> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=64> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=65> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=66> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=67> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=68> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=69> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=7> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=70> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=71> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=72> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=73> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=74> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=75> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=76> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=77> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=78> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=79> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=8> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=80> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=81> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=82> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=83> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=84> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=85> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=86> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=87> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=88> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=89> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=9> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=90> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=91> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=92> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=93> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=94> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=95> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=96> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=97> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=98> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/cars_data/id=99> a <http://valuenet/ontop/cars_data> .
+
+<http://valuenet/ontop/continents/contid=3> a <http://valuenet/ontop/continents> .
+
+<http://valuenet/ontop/continents/contid=5> a <http://valuenet/ontop/continents> ;
+    ns3:contid 5 .
+
+<http://valuenet/ontop/countries/countryid=1> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=10> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=11> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=12> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=13> a <http://valuenet/ontop/countries> ;
+    ns1:continent 4 ;
+    ns1:countryid 13 ;
+    ns1:countryname "egypt" ;
+    ns1:ref-continent <http://valuenet/ontop/continents/contid=4> .
+
+<http://valuenet/ontop/countries/countryid=14> a <http://valuenet/ontop/countries> ;
+    ns1:continent 1 ;
+    ns1:countryid 14 ;
+    ns1:countryname "mexico" ;
+    ns1:ref-continent <http://valuenet/ontop/continents/contid=1> .
+
+<http://valuenet/ontop/countries/countryid=15> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=2> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=3> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=4> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=5> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=6> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=7> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=8> a <http://valuenet/ontop/countries> .
+
+<http://valuenet/ontop/countries/countryid=9> a <http://valuenet/ontop/countries> ;
+    ns1:continent 2 ;
+    ns1:countryid 9 ;
+    ns1:countryname "russia" ;
+    ns1:ref-continent <http://valuenet/ontop/continents/contid=2> .
+
+<http://valuenet/ontop/model_list/modelid=14> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=16> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=17> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=18> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=20> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=23> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=26> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=3> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=30> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=33> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=34> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=35> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=36> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=5> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=6> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=9> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/continents/contid=1> a <http://valuenet/ontop/continents> .
+
+<http://valuenet/ontop/continents/contid=2> a <http://valuenet/ontop/continents> .
+
+<http://valuenet/ontop/continents/contid=4> a <http://valuenet/ontop/continents> .
+
+<http://valuenet/ontop/model_list/modelid=12> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=15> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=19> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=2> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=24> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=28> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=10> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=11> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=22> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=4> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=8> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=21> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=25> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=27> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=29> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=31> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=32> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=7> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=1> a <http://valuenet/ontop/model_list> .
+
+<http://valuenet/ontop/model_list/modelid=13> a <http://valuenet/ontop/model_list> .
+

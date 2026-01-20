@@ -1,0 +1,26 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 138,
+  "question_version": 1,
+  "question": "find the name of employee who was awarded the most times in the evaluation.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :employee . ?T3 a :evaluation . ?T3 :evaluation\\#ref-employee_id ?T1 .  ?T1 :employee\\#name ?T1_name . ?T1 :employee\\#employee_id ?T1_employee_id .        } GROUP BY ?T1_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "George Chuter"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

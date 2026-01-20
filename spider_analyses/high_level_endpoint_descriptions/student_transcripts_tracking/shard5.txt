@@ -1,0 +1,1 @@
+Academic administration data covering student transcript records alongside course offerings, degree program organization, and associated location information.

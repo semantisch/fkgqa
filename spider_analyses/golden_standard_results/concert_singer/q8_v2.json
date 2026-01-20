@@ -1,0 +1,14 @@
+{
+  "kg": "concert_singer",
+  "query_id": 8,
+  "question_version": 2,
+  "question": "What are the locations and names of all stations with capacity between 5000 and 10000?",
+  "query": "select ?t1_location ?t1_name where { ?t1 a :stadium . ?t1 :stadium\\#location ?t1_location . ?t1 :stadium\\#name ?t1_name . ?t1 :stadium\\#capacity ?t1_capacity . ?t1 :stadium\\#capacity ?t1_capacity . FILTER(?t1_capacity >= 5000 && ?t1_capacity <= 10000) .        }",
+  "results": {
+    "vars": [
+      "t1_location",
+      "t1_name"
+    ],
+    "rows": []
+  }
+}

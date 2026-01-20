@@ -1,0 +1,1 @@
+Management metadata for document templates and their textual content over time, including versioning and validity periods.

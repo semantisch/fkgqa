@@ -1,0 +1,26 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 290,
+  "question_version": 2,
+  "question": "What is the name of the course with the most students enrolled?",
+  "query": "SELECT ?T1_course_name (count( *) as ?aggregation_all) WHERE { ?T1 a :courses . ?T2 a :student_enrolment_courses . ?T2 :student_enrolment_courses\\#ref-course_id ?T1 .  ?T1 :courses\\#course_name ?T1_course_name . ?T1 :courses\\#course_id ?T1_course_id .        } GROUP BY ?T1_course_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_course_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_course_name": {
+          "type": "literal",
+          "value": "math"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

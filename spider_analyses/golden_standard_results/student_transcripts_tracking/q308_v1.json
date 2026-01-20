@@ -1,0 +1,38 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 308,
+  "question_version": 1,
+  "question": "Find the first name of the students who permanently live in the country Haiti or have the cell phone number 09700166582 .",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_first_name as ?col1) where { ?t1 a :students . ?t2 a :addresses . ?t1 :students\\#ref-permanent_address_id ?t2 .  ?t1 :students\\#first_name ?t1_first_name . ?t2 :addresses\\#country ?t2_country . FILTER(?t2_country = 'Haiti') .   }} UNION {select (?t1_first_name as ?col1) where { ?t1 a :students . ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#cell_mobile_number ?t1_cell_mobile_number . FILTER(?t1_cell_mobile_number = '09700166582') .        }      } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Hobart"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Warren"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Delaney"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Jarvis"
+        }
+      }
+    ]
+  }
+}

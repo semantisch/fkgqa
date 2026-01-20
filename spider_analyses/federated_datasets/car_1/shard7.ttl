@@ -1,0 +1,270 @@
+@prefix ns1: <http://valuenet/ontop/car_names#> .
+@prefix ns2: <http://valuenet/ontop/model_list#> .
+@prefix ns3: <http://valuenet/ontop/countries#> .
+@prefix ns4: <http://valuenet/ontop/continents#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/car_names/makeid=10> ns1:make "amc ambassador dpl" ;
+    ns1:makeid 10 ;
+    ns1:model "amc" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=100> ns1:make "ford ltd" ;
+    ns1:makeid 100 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=107> ns1:make "amc hornet" ;
+    ns1:makeid 107 ;
+    ns1:model "amc" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=112> ns1:make "ford country" ;
+    ns1:makeid 112 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=133> ns1:make "plymouth duster" ;
+    ns1:makeid 133 ;
+    ns1:model "plymouth" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=24> .
+
+<http://valuenet/ontop/car_names/makeid=137> ns1:make "datsun b210" ;
+    ns1:makeid 137 ;
+    ns1:model "datsun" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=164> ns1:make "pontiac catalina" ;
+    ns1:makeid 164 ;
+    ns1:model "pontiac" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=25> .
+
+<http://valuenet/ontop/car_names/makeid=166> ns1:make "plymouth grand fury" ;
+    ns1:makeid 166 ;
+    ns1:model "plymouth" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=24> .
+
+<http://valuenet/ontop/car_names/makeid=183> ns1:make "volkswagen rabbit" ;
+    ns1:makeid 183 ;
+    ns1:model "volkswagen" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=31> .
+
+<http://valuenet/ontop/car_names/makeid=190> ns1:make "fiat 131" ;
+    ns1:makeid 190 ;
+    ns1:model "fiat" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=12> .
+
+<http://valuenet/ontop/car_names/makeid=204> ns1:make "chevrolet woody" ;
+    ns1:makeid 204 ;
+    ns1:model "chevrolet" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=212> ns1:make "datsun b-210" ;
+    ns1:makeid 212 ;
+    ns1:model "datsun" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=213> ns1:make "toyota corolla" ;
+    ns1:makeid 213 ;
+    ns1:model "toyota" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=29> .
+
+<http://valuenet/ontop/car_names/makeid=229> ns1:make "chevrolet caprice classic" ;
+    ns1:makeid 229 ;
+    ns1:model "chevrolet" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=248> ns1:make "volkswagen dasher" ;
+    ns1:makeid 248 ;
+    ns1:model "volkswagen" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=31> .
+
+<http://valuenet/ontop/car_names/makeid=249> ns1:make "datsun 810" ;
+    ns1:makeid 249 ;
+    ns1:model "datsun" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=25> ns1:make "datsun pl510" ;
+    ns1:makeid 25 ;
+    ns1:model "datsun" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=255> ns1:make "datsun b210 gx" ;
+    ns1:makeid 255 ;
+    ns1:model "datsun" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=10> .
+
+<http://valuenet/ontop/car_names/makeid=272> ns1:make "ford futura" ;
+    ns1:makeid 272 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=279> ns1:make "plymouth sapporo" ;
+    ns1:makeid 279 ;
+    ns1:model "plymouth" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=24> .
+
+<http://valuenet/ontop/car_names/makeid=280> ns1:make "oldsmobile starfire sx" ;
+    ns1:makeid 280 ;
+    ns1:model "oldsmobile" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=21> .
+
+<http://valuenet/ontop/car_names/makeid=305> ns1:make "mercedes benz 300d" ;
+    ns1:makeid 305 ;
+    ns1:model "mercedes" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=17> .
+
+<http://valuenet/ontop/car_names/makeid=318> ns1:make "toyota corolla tercel" ;
+    ns1:makeid 318 ;
+    ns1:model "toyota" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=29> .
+
+<http://valuenet/ontop/car_names/makeid=322> ns1:make "ford fairmont" ;
+    ns1:makeid 322 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=347> ns1:make "buick skylark" ;
+    ns1:makeid 347 ;
+    ns1:model "buick" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=4> .
+
+<http://valuenet/ontop/car_names/makeid=354> ns1:make "subaru" ;
+    ns1:makeid 354 ;
+    ns1:model "subaru" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=28> .
+
+<http://valuenet/ontop/car_names/makeid=359> ns1:make "ford escort 4w" ;
+    ns1:makeid 359 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=382> ns1:make "ford fairmont futura" ;
+    ns1:makeid 382 ;
+    ns1:model "ford" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=13> .
+
+<http://valuenet/ontop/car_names/makeid=386> ns1:make "mazda glc custom" ;
+    ns1:makeid 386 ;
+    ns1:model "mazda" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=16> .
+
+<http://valuenet/ontop/car_names/makeid=387> ns1:make "plymouth horizon miser" ;
+    ns1:makeid 387 ;
+    ns1:model "plymouth" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=24> .
+
+<http://valuenet/ontop/car_names/makeid=389> ns1:make "nissan stanza xe" ;
+    ns1:makeid 389 ;
+    ns1:model "nissan" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=20> .
+
+<http://valuenet/ontop/car_names/makeid=392> ns1:make "honda civic" ;
+    ns1:makeid 392 ;
+    ns1:model "honda" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=15> .
+
+<http://valuenet/ontop/car_names/makeid=41> ns1:make "amc gremlin" ;
+    ns1:makeid 41 ;
+    ns1:model "amc" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=1> .
+
+<http://valuenet/ontop/car_names/makeid=60> ns1:make "fiat 124b" ;
+    ns1:makeid 60 ;
+    ns1:model "fiat" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=12> .
+
+<http://valuenet/ontop/car_names/makeid=7> ns1:make "chevrolet impala" ;
+    ns1:makeid 7 ;
+    ns1:model "chevrolet" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=7> .
+
+<http://valuenet/ontop/car_names/makeid=71> ns1:make "pontiac catalina" ;
+    ns1:makeid 71 ;
+    ns1:model "pontiac" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=25> .
+
+<http://valuenet/ontop/car_names/makeid=87> ns1:make "renault 12 (sw)" ;
+    ns1:makeid 87 ;
+    ns1:model "renault" ;
+    ns1:ref-model <http://valuenet/ontop/model_list/modelid=26> .
+
+<http://valuenet/ontop/continents/contid=3> ns4:contid 3 .
+
+<http://valuenet/ontop/countries/countryid=2> ns3:continent 2 ;
+    ns3:countryid 2 ;
+    ns3:countryname "germany" ;
+    ns3:ref-continent <http://valuenet/ontop/continents/contid=2> .
+
+<http://valuenet/ontop/model_list/modelid=11> ns2:model "dodge" .
+
+<http://valuenet/ontop/model_list/modelid=14> ns2:model "hi" .
+
+<http://valuenet/ontop/model_list/modelid=18> ns2:model "mercedes-benz" .
+
+<http://valuenet/ontop/model_list/modelid=19> ns2:model "mercury" .
+
+<http://valuenet/ontop/model_list/modelid=2> ns2:model "audi" .
+
+<http://valuenet/ontop/model_list/modelid=22> ns2:model "opel" .
+
+<http://valuenet/ontop/model_list/modelid=23> ns2:model "peugeot" .
+
+<http://valuenet/ontop/model_list/modelid=27> ns2:model "saab" .
+
+<http://valuenet/ontop/model_list/modelid=3> ns2:model "bmw" .
+
+<http://valuenet/ontop/model_list/modelid=30> ns2:model "triumph" .
+
+<http://valuenet/ontop/model_list/modelid=32> ns2:model "volvo" .
+
+<http://valuenet/ontop/model_list/modelid=33> ns2:model "kia" .
+
+<http://valuenet/ontop/model_list/modelid=34> ns2:model "hyundai" .
+
+<http://valuenet/ontop/model_list/modelid=35> ns2:model "jeep" .
+
+<http://valuenet/ontop/model_list/modelid=36> ns2:model "scion" .
+
+<http://valuenet/ontop/model_list/modelid=5> ns2:model "cadillac" .
+
+<http://valuenet/ontop/model_list/modelid=6> ns2:model "capri" .
+
+<http://valuenet/ontop/model_list/modelid=8> ns2:model "chrysler" .
+
+<http://valuenet/ontop/model_list/modelid=9> ns2:model "citroen" .
+
+<http://valuenet/ontop/model_list/modelid=15> ns2:model "honda" .
+
+<http://valuenet/ontop/model_list/modelid=16> ns2:model "mazda" .
+
+<http://valuenet/ontop/model_list/modelid=17> ns2:model "mercedes" .
+
+<http://valuenet/ontop/model_list/modelid=20> ns2:model "nissan" .
+
+<http://valuenet/ontop/model_list/modelid=21> ns2:model "oldsmobile" .
+
+<http://valuenet/ontop/model_list/modelid=26> ns2:model "renault" .
+
+<http://valuenet/ontop/model_list/modelid=28> ns2:model "subaru" .
+
+<http://valuenet/ontop/model_list/modelid=4> ns2:model "buick" .
+
+<http://valuenet/ontop/model_list/modelid=12> ns2:model "fiat" .
+
+<http://valuenet/ontop/model_list/modelid=25> ns2:model "pontiac" .
+
+<http://valuenet/ontop/model_list/modelid=29> ns2:model "toyota" .
+
+<http://valuenet/ontop/model_list/modelid=31> ns2:model "volkswagen" .
+
+<http://valuenet/ontop/model_list/modelid=1> ns2:model "amc" .
+
+<http://valuenet/ontop/model_list/modelid=7> ns2:model "chevrolet" .
+
+<http://valuenet/ontop/model_list/modelid=24> ns2:model "plymouth" .
+
+<http://valuenet/ontop/model_list/modelid=10> ns2:model "datsun" .
+
+<http://valuenet/ontop/model_list/modelid=13> ns2:model "ford" .
+

@@ -1,0 +1,1 @@
+Assignments of instructors to academic courses along with the associated grade or level context.

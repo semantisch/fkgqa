@@ -1,0 +1,20 @@
+{
+  "kg": "world_1",
+  "query_id": 384,
+  "question_version": 1,
+  "question": "What is the name of country that has the shortest life expectancy in Asia?",
+  "query": "select ?t1_name where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#lifeexpectancy ?t1_lifeexpectancy . ?t1 :country\\#continent ?t1_continent . FILTER(?t1_continent = 'Asia') .        }   order by asc (?t1_lifeexpectancy) limit 1",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Afghanistan                                         "
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kg": "orchestra",
+  "query_id": 448,
+  "question_version": 1,
+  "question": "Please show the different record companies and the corresponding number of orchestras.",
+  "query": "select ?t1_record_company (count( *) as ?aggregation_all) where { ?t1 a :orchestra . ?t1 :orchestra\\#record_company ?t1_record_company .        } group by ?t1_record_company",
+  "results": {
+    "vars": [
+      "t1_record_company",
+      "aggregation_all"
+    ],
+    "rows": []
+  }
+}

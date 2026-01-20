@@ -1,0 +1,20 @@
+{
+  "kg": "course_teach",
+  "query_id": 196,
+  "question_version": 1,
+  "question": "What is the hometown of the youngest teacher?",
+  "query": "select ?t1_hometown where { ?t1 a :teacher . ?t1 :teacher\\#hometown ?t1_hometown . ?t1 :teacher\\#age ?t1_age .        }   order by asc (?t1_age) limit 1",
+  "results": {
+    "vars": [
+      "t1_hometown"
+    ],
+    "rows": [
+      {
+        "t1_hometown": {
+          "type": "literal",
+          "value": "Farnworth Municipal Borough"
+        }
+      }
+    ]
+  }
+}

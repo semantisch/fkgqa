@@ -1,0 +1,81 @@
+{
+  "kg": "singer",
+  "query_id": 536,
+  "question_version": 1,
+  "question": "Show the names of singers and the total sales of their songs.",
+  "query": "select ?t1_name (sum( ?t2_sales) as ?aggregation_t2_sales_149 ) where { ?t1 a :singer . ?t2 a :song . ?t2 :song\\#ref-singer_id ?t1 .  ?t1 :singer\\#name ?t1_name . ?t2 :song\\#sales ?t2_sales .        } group by ?t1_name",
+  "results": {
+    "vars": [
+      "t1_name",
+      "aggregation_t2_sales_149"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "1646407.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "651421.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Iris Fontbona"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "335000.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Jacqueline Mars"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "275000.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gina Rinehart"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "292000.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Susanne Klatten"
+        },
+        "aggregation_t2_sales_149": {
+          "type": "literal",
+          "value": "261000.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

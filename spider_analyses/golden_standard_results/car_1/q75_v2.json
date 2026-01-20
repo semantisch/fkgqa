@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 75,
+  "question_version": 2,
+  "question": "In 1980, how many cars were made?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :cars_data . ?t1 :cars_data\\#year ?t1_year . FILTER(?t1_year = 1980) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

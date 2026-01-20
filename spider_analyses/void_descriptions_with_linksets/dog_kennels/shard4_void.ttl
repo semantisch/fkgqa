@@ -1,0 +1,245 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:dog_kennels:shard4.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/treatments> ;
+            void:distinctObjects 69 ;
+            void:distinctSubjects 15 ;
+            void:properties 10 ;
+            void:propertyPartition [ void:distinctObjects 9 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#dog_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#ref-professional_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#treatment_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#treatment_type_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#cost_of_treatment> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 9 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#ref-dog_id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#date_of_treatment> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#ref-treatment_type_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/treatments#professional_id> ;
+                    void:triples 15 ] ;
+            void:triples 150 ] ;
+    void:classes 1 ;
+    void:distinctObjects 69 ;
+    void:distinctSubjects 15 ;
+    void:entities 15 ;
+    void:exampleResource <http://valuenet/ontop/treatments/treatment_id=7> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#treatment_type_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#ref-treatment_type_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#treatment_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#professional_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#ref-professional_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#date_of_treatment> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property rdf:type ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#ref-dog_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#cost_of_treatment> ;
+            void:triples 15 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/treatments#dog_id> ;
+            void:triples 15 ] ;
+    void:triples 150 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/treatments#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard3.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard7.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard1.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard1.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#ref-treatment_type_code> ;
+    void:objectsTarget <urn:void:dog_kennels:shard7.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard11.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard3.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard11.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_type_code> ;
+    void:objectsTarget <urn:void:dog_kennels:shard7.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#ref-dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard3.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#ref-dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard6.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#treatment_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard3.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#dog_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard7.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard1.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+
+[] a void:Linkset ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 15 ;
+    void:linkPredicate <http://valuenet/ontop/treatments#ref-professional_id> ;
+    void:objectsTarget <urn:void:dog_kennels:shard2.ttl> ;
+    void:subjectsTarget <urn:void:dog_kennels:shard4.ttl> ;
+    void:triples 15 .
+

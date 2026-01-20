@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 97,
+  "question_version": 2,
+  "question": "Return the number of  airports.",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :airports .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "100",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

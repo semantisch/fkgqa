@@ -1,0 +1,26 @@
+{
+  "kg": "singer",
+  "query_id": 528,
+  "question_version": 2,
+  "question": "What are the names of the singers whose birth years are either 1948 or 1949?",
+  "query": "select ?t1_name where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#birth_year ?t1_birth_year . ?t1 :singer\\#birth_year ?t1_birth_year . FILTER(?t1_birth_year = 1948 || ?t1_birth_year = 1949) .        }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Alice Walton"
+        }
+      }
+    ]
+  }
+}

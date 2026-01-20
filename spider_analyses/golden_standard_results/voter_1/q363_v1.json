@@ -1,0 +1,27 @@
+{
+  "kg": "voter_1",
+  "query_id": 363,
+  "question_version": 1,
+  "question": "What are the maximum and minimum values of area codes?",
+  "query": "SELECT (max( ?T1_area_code) as ?aggregation_T1_area_code_50 ) (min( ?T1_area_code) as ?aggregation_T1_area_code_29 ) WHERE { ?T1 a :area_code_state . ?T1 :area_code_state\\#area_code ?T1_area_code . ?T1 :area_code_state\\#area_code ?T1_area_code .        }",
+  "results": {
+    "vars": [
+      "aggregation_T1_area_code_50",
+      "aggregation_T1_area_code_29"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_area_code_50": {
+          "type": "literal",
+          "value": "989",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "aggregation_T1_area_code_29": {
+          "type": "literal",
+          "value": "201",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

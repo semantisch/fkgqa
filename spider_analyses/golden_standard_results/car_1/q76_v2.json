@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 76,
+  "question_version": 2,
+  "question": "What is the number of car models created by the car maker American Motor Company?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :model_list . ?t2 a :car_makers . ?t1 :model_list\\#ref-maker ?t2 .  ?t2 :car_makers\\#fullname ?t2_fullname . FILTER(?t2_fullname = 'American Motor Company') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

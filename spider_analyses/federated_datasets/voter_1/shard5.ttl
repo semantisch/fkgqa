@@ -1,0 +1,172 @@
+@prefix ns1: <http://valuenet/ontop/contestants#> .
+@prefix ns2: <http://valuenet/ontop/area_code_state#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/area_code_state/area_code=208> ns2:area_code 208 ;
+    ns2:state "ID" .
+
+<http://valuenet/ontop/area_code_state/area_code=216> ns2:area_code 216 ;
+    ns2:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=228> ns2:area_code 228 ;
+    ns2:state "MS" .
+
+<http://valuenet/ontop/area_code_state/area_code=248> ns2:area_code 248 ;
+    ns2:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=252> ns2:area_code 252 ;
+    ns2:state "NC" .
+
+<http://valuenet/ontop/area_code_state/area_code=253> ns2:area_code 253 ;
+    ns2:state "WA" .
+
+<http://valuenet/ontop/area_code_state/area_code=269> ns2:area_code 269 ;
+    ns2:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=281> ns2:area_code 281 ;
+    ns2:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=301> ns2:area_code 301 ;
+    ns2:state "MD" .
+
+<http://valuenet/ontop/area_code_state/area_code=305> ns2:area_code 305 ;
+    ns2:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=316> ns2:area_code 316 ;
+    ns2:state "KS" .
+
+<http://valuenet/ontop/area_code_state/area_code=321> ns2:area_code 321 ;
+    ns2:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=401> ns2:area_code 401 ;
+    ns2:state "RI" .
+
+<http://valuenet/ontop/area_code_state/area_code=419> ns2:area_code 419 ;
+    ns2:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=480> ns2:area_code 480 ;
+    ns2:state "AZ" .
+
+<http://valuenet/ontop/area_code_state/area_code=518> ns2:area_code 518 ;
+    ns2:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=551> ns2:area_code 551 ;
+    ns2:state "NJ" .
+
+<http://valuenet/ontop/area_code_state/area_code=559> ns2:area_code 559 ;
+    ns2:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=563> ns2:area_code 563 ;
+    ns2:state "IA" .
+
+<http://valuenet/ontop/area_code_state/area_code=574> ns2:area_code 574 ;
+    ns2:state "IN" .
+
+<http://valuenet/ontop/area_code_state/area_code=575> ns2:area_code 575 ;
+    ns2:state "NM" .
+
+<http://valuenet/ontop/area_code_state/area_code=580> ns2:area_code 580 ;
+    ns2:state "OK" .
+
+<http://valuenet/ontop/area_code_state/area_code=585> ns2:area_code 585 ;
+    ns2:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=608> ns2:area_code 608 ;
+    ns2:state "WI" .
+
+<http://valuenet/ontop/area_code_state/area_code=612> ns2:area_code 612 ;
+    ns2:state "MN" .
+
+<http://valuenet/ontop/area_code_state/area_code=614> ns2:area_code 614 ;
+    ns2:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=618> ns2:area_code 618 ;
+    ns2:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=620> ns2:area_code 620 ;
+    ns2:state "KS" .
+
+<http://valuenet/ontop/area_code_state/area_code=623> ns2:area_code 623 ;
+    ns2:state "AZ" .
+
+<http://valuenet/ontop/area_code_state/area_code=628> ns2:area_code 628 ;
+    ns2:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=702> ns2:area_code 702 ;
+    ns2:state "NV" .
+
+<http://valuenet/ontop/area_code_state/area_code=714> ns2:area_code 714 ;
+    ns2:state "CA" .
+
+<http://valuenet/ontop/area_code_state/area_code=715> ns2:area_code 715 ;
+    ns2:state "WI" .
+
+<http://valuenet/ontop/area_code_state/area_code=716> ns2:area_code 716 ;
+    ns2:state "NY" .
+
+<http://valuenet/ontop/area_code_state/area_code=717> ns2:area_code 717 ;
+    ns2:state "PA" .
+
+<http://valuenet/ontop/area_code_state/area_code=734> ns2:area_code 734 ;
+    ns2:state "MI" .
+
+<http://valuenet/ontop/area_code_state/area_code=740> ns2:area_code 740 ;
+    ns2:state "OH" .
+
+<http://valuenet/ontop/area_code_state/area_code=765> ns2:area_code 765 ;
+    ns2:state "IN" .
+
+<http://valuenet/ontop/area_code_state/area_code=773> ns2:area_code 773 ;
+    ns2:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=775> ns2:area_code 775 ;
+    ns2:state "NV" .
+
+<http://valuenet/ontop/area_code_state/area_code=832> ns2:area_code 832 ;
+    ns2:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=862> ns2:area_code 862 ;
+    ns2:state "NJ" .
+
+<http://valuenet/ontop/area_code_state/area_code=870> ns2:area_code 870 ;
+    ns2:state "AR" .
+
+<http://valuenet/ontop/area_code_state/area_code=872> ns2:area_code 872 ;
+    ns2:state "IL" .
+
+<http://valuenet/ontop/area_code_state/area_code=903> ns2:area_code 903 ;
+    ns2:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=915> ns2:area_code 915 ;
+    ns2:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=918> ns2:area_code 918 ;
+    ns2:state "OK" .
+
+<http://valuenet/ontop/area_code_state/area_code=927> ns2:area_code 927 ;
+    ns2:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=954> ns2:area_code 954 ;
+    ns2:state "FL" .
+
+<http://valuenet/ontop/area_code_state/area_code=970> ns2:area_code 970 ;
+    ns2:state "CO" .
+
+<http://valuenet/ontop/area_code_state/area_code=972> ns2:area_code 972 ;
+    ns2:state "TX" .
+
+<http://valuenet/ontop/area_code_state/area_code=984> ns2:area_code 984 ;
+    ns2:state "NC" .
+
+<http://valuenet/ontop/contestants/contestant_number=2> ns1:contestant_name "Tabatha Gehling" ;
+    ns1:contestant_number 2 .
+
+<http://valuenet/ontop/contestants/contestant_number=3> ns1:contestant_name "Kelly Clauss" ;
+    ns1:contestant_number 3 .
+
+<http://valuenet/ontop/contestants/contestant_number=4> ns1:contestant_name "Jessie Alloway" ;
+    ns1:contestant_number 4 .
+
+<http://valuenet/ontop/contestants/contestant_number=5> ns1:contestant_name "Alana Bregman" ;
+    ns1:contestant_number 5 .
+

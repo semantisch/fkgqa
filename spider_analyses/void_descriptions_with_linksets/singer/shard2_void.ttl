@@ -1,0 +1,102 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:singer:shard2.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/singer> ;
+            void:distinctObjects 16 ;
+            void:distinctSubjects 8 ;
+            void:properties 6 ;
+            void:propertyPartition [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/singer#name> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/singer#birth_year> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 8 ;
+                    void:property rdf:type ;
+                    void:triples 8 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/singer#citizenship> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/singer#singer_id> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/singer#net_worth_millions> ;
+                    void:triples 3 ] ;
+            void:triples 23 ],
+        [ void:class <http://valuenet/ontop/song> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 8 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 8 ;
+                    void:property rdf:type ;
+                    void:triples 8 ] ;
+            void:triples 8 ] ;
+    void:classes 2 ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 16 ;
+    void:entities 16 ;
+    void:exampleResource <http://valuenet/ontop/singer/singer_id=2> ;
+    void:properties 6 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/singer#net_worth_millions> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/singer#singer_id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/singer#birth_year> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/singer#citizenship> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 16 ;
+            void:property rdf:type ;
+            void:triples 16 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/singer#name> ;
+            void:triples 3 ] ;
+    void:triples 31 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/singer#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#citizenship> ;
+    void:objectsTarget <urn:void:singer:shard1.ttl> ;
+    void:subjectsTarget <urn:void:singer:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/singer#citizenship> ;
+    void:objectsTarget <urn:void:singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:singer:shard2.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/singer#singer_id> ;
+    void:objectsTarget <urn:void:singer:shard3.ttl> ;
+    void:subjectsTarget <urn:void:singer:shard2.ttl> ;
+    void:triples 3 .
+

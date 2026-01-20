@@ -1,0 +1,21 @@
+{
+  "kg": "battle_death",
+  "query_id": 254,
+  "question_version": 1,
+  "question": "How many ships ended up being 'Captured'?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :ship . ?t1 :ship\\#disposition_of_ship ?t1_disposition_of_ship . FILTER(?t1_disposition_of_ship = 'Captured') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kg": "concert_singer",
+  "query_id": 23,
+  "question_version": 2,
+  "question": "What are the names and locations of the stadiums that had concerts that occurred in both 2014 and 2015?",
+  "query": "select distinct ?t1_name ?t1_location where { ?t1 a :stadium . ?t2 a :concert . ?t2 :concert\\#ref-stadium_id ?t1 .  ?t1 :stadium\\#name ?t1_name . ?t1 :stadium\\#location ?t1_location . ?t2 :concert\\#year ?t2_year . FILTER(?t2_year = '2014') . FILTER (?t1_name in (?t3_name)) . FILTER (?t1_location in (?t3_location)) .   ?t3 a :stadium . ?t4 a :concert . ?t4 :concert\\#ref-stadium_id ?t3 .  ?t3 :stadium\\#name ?t3_name . ?t3 :stadium\\#location ?t3_location . ?t4 :concert\\#year ?t4_year .  FILTER(?t4_year = '2015') .             }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_location"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Somerset Park"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Ayr United"
+        }
+      }
+    ]
+  }
+}

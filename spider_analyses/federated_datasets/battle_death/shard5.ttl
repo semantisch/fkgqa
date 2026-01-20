@@ -1,0 +1,95 @@
+@prefix ns1: <http://valuenet/ontop/death#> .
+@prefix ns2: <http://valuenet/ontop/ship#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/death/id=11> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 2 ;
+    ns1:id 11 ;
+    ns1:injured 0 ;
+    ns1:killed 0 ;
+    ns1:note "Bastar, Chattisgarh" .
+
+<http://valuenet/ontop/death/id=3> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 3 ;
+    ns1:id 3 ;
+    ns1:injured 0 ;
+    ns1:killed 2 ;
+    ns1:note "East Champaran, Bihar" .
+
+<http://valuenet/ontop/death/id=6> a <http://valuenet/ontop/death> ;
+    ns1:caused_by_ship_id 5 ;
+    ns1:id 6 ;
+    ns1:injured 0 ;
+    ns1:killed 0 ;
+    ns1:note "Dantewada, Chhattisgarh" .
+
+<http://valuenet/ontop/ship/id=1> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Captured" ;
+    ns2:id 1 ;
+    ns2:location "English Channel" ;
+    ns2:lost_in_battle 8 ;
+    ns2:name "Lettice" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=8> ;
+    ns2:ship_type "Brig" ;
+    ns2:tonnage "t" .
+
+<http://valuenet/ontop/ship/id=2> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Captured" ;
+    ns2:id 2 ;
+    ns2:location "English Channel" ;
+    ns2:lost_in_battle 7 ;
+    ns2:name "Bon Accord" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=7> ;
+    ns2:ship_type "Brig" ;
+    ns2:tonnage "t" .
+
+<http://valuenet/ontop/ship/id=3> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Captured" ;
+    ns2:id 3 ;
+    ns2:location "English Channel" ;
+    ns2:lost_in_battle 6 ;
+    ns2:name "Mary" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=6> ;
+    ns2:ship_type "Brig" ;
+    ns2:tonnage "t" .
+
+<http://valuenet/ontop/ship/id=4> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Wrecked" ;
+    ns2:id 4 ;
+    ns2:location "English Channel" ;
+    ns2:lost_in_battle 5 ;
+    ns2:name "HMS Avon" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=5> ;
+    ns2:ship_type "18-gun Brig" ;
+    ns2:tonnage "391" .
+
+<http://valuenet/ontop/ship/id=5> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Scuttled" ;
+    ns2:id 5 ;
+    ns2:location "SW Approaches" ;
+    ns2:lost_in_battle 5 ;
+    ns2:name "Three Brothers" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=5> ;
+    ns2:ship_type "Brig" ;
+    ns2:tonnage "t" .
+
+<http://valuenet/ontop/ship/id=6> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Sank" ;
+    ns2:id 6 ;
+    ns2:location "English Channel" ;
+    ns2:lost_in_battle 4 ;
+    ns2:name "Bacchus" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=4> ;
+    ns2:ship_type "Brig" ;
+    ns2:tonnage "t" .
+
+<http://valuenet/ontop/ship/id=7> a <http://valuenet/ontop/ship> ;
+    ns2:disposition_of_ship "Captured" ;
+    ns2:id 7 ;
+    ns2:location "Mid-Atlantic" ;
+    ns2:lost_in_battle 8 ;
+    ns2:name "HMS Atalanta" ;
+    ns2:ref-lost_in_battle <http://valuenet/ontop/battle/id=8> ;
+    ns2:ship_type "8 gun Brig" ;
+    ns2:tonnage "225" .
+

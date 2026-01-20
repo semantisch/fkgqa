@@ -1,0 +1,123 @@
+{
+  "kg": "concert_singer",
+  "query_id": 9,
+  "question_version": 2,
+  "question": "What is the average and maximum capacities for all stadiums ?",
+  "query": "SELECT (max( ?T1_capacity) as ?aggregation_T1_capacity_127 ) ?T1_average WHERE { ?T1 a :stadium . ?T1 :stadium\\#capacity ?T1_capacity . ?T1 :stadium\\#average ?T1_average .        } GROUP BY ?T1_average",
+  "results": {
+    "vars": [
+      "aggregation_T1_capacity_127",
+      "T1_average"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "10104",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "2106",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "11998",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "1477",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "2000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "864",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "52500",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "730",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "3808",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "642",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "4125",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "638",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "3100",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "637",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "4000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "615",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "aggregation_T1_capacity_127": {
+          "type": "literal",
+          "value": "3960",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T1_average": {
+          "type": "literal",
+          "value": "552",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

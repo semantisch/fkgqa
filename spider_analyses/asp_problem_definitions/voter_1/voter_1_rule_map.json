@@ -1,0 +1,19 @@
+{
+  "r1": "horiz:http://valuenet/ontop/area_code_state",
+  "r2": "vert:http://valuenet/ontop/contestants#contestant_name",
+  "r3": "vert:http://valuenet/ontop/contestants#contestant_number",
+  "r4": "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+  "r5": "horiz:http://valuenet/ontop/contestants",
+  "r6": "vert:http://valuenet/ontop/votes#phone_number",
+  "r7": "vert:http://valuenet/ontop/votes#state",
+  "r8": "vert:http://valuenet/ontop/votes#vote_id",
+  "r9": "horiz:http://valuenet/ontop/votes",
+  "r10": "vert:http://valuenet/ontop/area_code_state#area_code",
+  "r11": "vert:http://valuenet/ontop/votes#created",
+  "r12": "vert:http://valuenet/ontop/votes#ref-contestant_number",
+  "r13": "sem:http://valuenet/ontop/contestants",
+  "r14": "sem:http://valuenet/ontop/votes",
+  "r15": "vert:http://valuenet/ontop/area_code_state#state",
+  "r16": "sem:http://valuenet/ontop/area_code_state",
+  "r17": "vert:http://valuenet/ontop/votes#ref-state"
+}

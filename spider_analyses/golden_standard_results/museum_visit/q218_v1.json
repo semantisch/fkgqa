@@ -1,0 +1,27 @@
+{
+  "kg": "museum_visit",
+  "query_id": 218,
+  "question_version": 1,
+  "question": "What are the average and maximum number of tickets bought in all visits?",
+  "query": "select (avg( ?t1_num_of_ticket) as ?aggregation_t1_num_of_ticket_174 ) (max( ?t1_num_of_ticket) as ?aggregation_t1_num_of_ticket_183 ) where { ?t1 a :visit . ?t1 :visit\\#num_of_ticket ?t1_num_of_ticket . ?t1 :visit\\#num_of_ticket ?t1_num_of_ticket .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_num_of_ticket_174",
+      "aggregation_t1_num_of_ticket_183"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_num_of_ticket_174": {
+          "type": "literal",
+          "value": "10.5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        },
+        "aggregation_t1_num_of_ticket_183": {
+          "type": "literal",
+          "value": "24",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

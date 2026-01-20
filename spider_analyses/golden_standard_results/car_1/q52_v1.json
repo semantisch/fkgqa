@@ -1,0 +1,86 @@
+{
+  "kg": "car_1",
+  "query_id": 52,
+  "question_version": 1,
+  "question": "Find the name of the makers that produced some cars in the year of 1970?",
+  "query": "SELECT DISTINCT ?T1_maker WHERE { ?T1 a :car_makers . ?T13 a :model_list . ?T13 :model_list\\#ref-maker ?T1 .  ?T1 :car_makers\\#maker ?T1_maker . ?T2 :cars_data\\#year ?T2_year . ?T14 a :car_names . ?T14 :car_names\\#ref-model ?T13 .  ?T1 :car_makers\\#maker ?T1_maker . ?T2 :cars_data\\#year ?T2_year . ?T2 a :cars_data . ?T2 :cars_data\\#ref-id ?T14 .  ?T1 :car_makers\\#maker ?T1_maker . ?T2 :cars_data\\#year ?T2_year . FILTER(?T2_year = 1970) .        }",
+  "results": {
+    "vars": [
+      "T1_maker"
+    ],
+    "rows": [
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "amc"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "volkswagen"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "bmw"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "gm"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "ford"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "chrysler"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "citroen"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "nissan"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "datsun"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "peugeaut"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "saab"
+        }
+      },
+      {
+        "T1_maker": {
+          "type": "literal",
+          "value": "toyota"
+        }
+      }
+    ]
+  }
+}

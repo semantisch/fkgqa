@@ -1,0 +1,21 @@
+@prefix ns1: <http://valuenet/ontop/treatment_types#> .
+@prefix ns2: <http://valuenet/ontop/charges#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/charges/charge_id=2> a <http://valuenet/ontop/charges> ;
+    ns2:charge_amount 322.0000 ;
+    ns2:charge_id 2 ;
+    ns2:charge_type "Drugs" .
+
+<http://valuenet/ontop/treatment_types/treatment_type_code=EXAM> a <http://valuenet/ontop/treatment_types> ;
+    ns1:treatment_type_code "EXAM" ;
+    ns1:treatment_type_description "Physical examination" .
+
+<http://valuenet/ontop/treatment_types/treatment_type_code=VAC> a <http://valuenet/ontop/treatment_types> ;
+    ns1:treatment_type_code "VAC" ;
+    ns1:treatment_type_description "Vaccination" .
+
+<http://valuenet/ontop/treatment_types/treatment_type_code=WALK> a <http://valuenet/ontop/treatment_types> ;
+    ns1:treatment_type_code "WALK" ;
+    ns1:treatment_type_description "Take for a Walk" .
+

@@ -1,0 +1,56 @@
+{
+  "kg": "course_teach",
+  "query_id": 192,
+  "question_version": 1,
+  "question": "List the names of teachers in ascending order of age.",
+  "query": "select ?t1_name where { ?t1 a :teacher . ?t1 :teacher\\#name ?t1_name . ?t1 :teacher\\#age ?t1_age .        }  order by asc (?t1_age)",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Vicente Carretero"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gustaaf Deloor"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Joseph Huts"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "John Deloor"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Lucy Wong"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Anne Walker"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Kearsley Brown"
+        }
+      }
+    ]
+  }
+}

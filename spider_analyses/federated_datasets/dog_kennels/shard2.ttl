@@ -1,0 +1,198 @@
+@prefix ns1: <http://valuenet/ontop/professionals#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/professionals/professional_id=1> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "(275)939-2435x80863" ;
+    ns1:city "West Heidi" ;
+    ns1:email_address "deanna.schuster@example.com" ;
+    ns1:first_name "Taryn" ;
+    ns1:home_phone " + 71(6)2898266914" ;
+    ns1:last_name "Braun" ;
+    ns1:professional_id 1 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Indiana" ;
+    ns1:street "6915 Oberbrunner Point Suite 491 Gleasonville, LA " ;
+    ns1:zip_code "06646" .
+
+<http://valuenet/ontop/professionals/professional_id=10> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "461-801-2600 " ;
+    ns1:city "New Maryjane" ;
+    ns1:email_address "jerrod.bahringer@example.org" ;
+    ns1:first_name "Domenica" ;
+    ns1:home_phone "(230)338-3342x585" ;
+    ns1:last_name "Jacobs" ;
+    ns1:professional_id 10 ;
+    ns1:role_code "Employee" ;
+    ns1:state "California" ;
+    ns1:street "7284 Torphy Flats Apt. 610 Diannaburgh, SC 78560 " ;
+    ns1:zip_code "54312" .
+
+<http://valuenet/ontop/professionals/professional_id=11> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "609- 405- 2990 " ;
+    ns1:city "Raynorfort" ;
+    ns1:email_address "west.eula@example.net" ;
+    ns1:first_name "Brady" ;
+    ns1:home_phone "(920)304-4499x59146" ;
+    ns1:last_name "Pouros" ;
+    ns1:professional_id 11 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Alabama" ;
+    ns1:street "09615 McKenzie Stravenue Apt. 128 West Elliottview" ;
+    ns1:zip_code "07412" .
+
+<http://valuenet/ontop/professionals/professional_id=12> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "1-181-670-9466 " ;
+    ns1:city "Juddton" ;
+    ns1:email_address "marquardt.furman@example.org" ;
+    ns1:first_name "Winfield" ;
+    ns1:home_phone "246-951-0080x76716" ;
+    ns1:last_name "Christiansen" ;
+    ns1:professional_id 12 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "Utah" ;
+    ns1:street "92912 Langworth Valleys Apt. 743 Thompsonborough, " ;
+    ns1:zip_code "34041" .
+
+<http://valuenet/ontop/professionals/professional_id=13> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "880-659-7577x736" ;
+    ns1:city "Borisside" ;
+    ns1:email_address "delphine29@example.com" ;
+    ns1:first_name "Ericka" ;
+    ns1:home_phone "346.594.3739 " ;
+    ns1:last_name "Murazik" ;
+    ns1:professional_id 13 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "Wyoming" ;
+    ns1:street "7783 Abraham Alley Port Madelynhaven, KY 59172-273" ;
+    ns1:zip_code "17902" .
+
+<http://valuenet/ontop/professionals/professional_id=14> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "1-185-137-1945x409" ;
+    ns1:city "East Ila" ;
+    ns1:email_address "cole.margarita@example.org" ;
+    ns1:first_name "Sigurd" ;
+    ns1:home_phone "971.048.3763x9404" ;
+    ns1:last_name "Frami" ;
+    ns1:professional_id 14 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Connecticut" ;
+    ns1:street "390 Bryce Drive North Dock, LA 65357-7228" ;
+    ns1:zip_code "41215" .
+
+<http://valuenet/ontop/professionals/professional_id=15> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "1-258-285-4707x8020" ;
+    ns1:city "North Adelberttown" ;
+    ns1:email_address "jeichmann@example.com" ;
+    ns1:first_name "Lesly" ;
+    ns1:home_phone "1-138-287-3775 " ;
+    ns1:last_name "Walter" ;
+    ns1:professional_id 15 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Montana" ;
+    ns1:street "63949 Keeling Landing Apt. 502 Johnsview, SD 06780" ;
+    ns1:zip_code "98844" .
+
+<http://valuenet/ontop/professionals/professional_id=2> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "889- 940- 2676 " ;
+    ns1:city "North Odellfurt" ;
+    ns1:email_address "lucile.shanahan@example.org" ;
+    ns1:first_name "Jayson" ;
+    ns1:home_phone " + 02(1)0259033559" ;
+    ns1:last_name "Ullrich" ;
+    ns1:professional_id 2 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Connecticut" ;
+    ns1:street "88665 Terence Lodge Apt. 904 Corneliusfort, NC 194" ;
+    ns1:zip_code "43129" .
+
+<http://valuenet/ontop/professionals/professional_id=3> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "(369)908-7311x065" ;
+    ns1:city "Jaceton" ;
+    ns1:email_address "uboehm@example.org" ;
+    ns1:first_name "Olaf" ;
+    ns1:home_phone "325- 155- 0801x7005" ;
+    ns1:last_name "Watsica" ;
+    ns1:professional_id 3 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Wisconsin" ;
+    ns1:street "68589 Bradly Manor New Audrey, IN 91497 " ;
+    ns1:zip_code "77129" .
+
+<http://valuenet/ontop/professionals/professional_id=4> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "00230569697" ;
+    ns1:city "Domenickton" ;
+    ns1:email_address "lourdes.lowe@example.net" ;
+    ns1:first_name "Vernice" ;
+    ns1:home_phone "312.216.3352 " ;
+    ns1:last_name "Tillman" ;
+    ns1:professional_id 4 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "Mississippi" ;
+    ns1:street "72532 Hane Course Lake Berylland, ND 95283 " ;
+    ns1:zip_code "02281" .
+
+<http://valuenet/ontop/professionals/professional_id=5> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "011.193.9081x3186" ;
+    ns1:city "New Laurytown" ;
+    ns1:email_address "mekhi.little@example.org" ;
+    ns1:first_name "Danny" ;
+    ns1:home_phone "1-609-566-2752x25197" ;
+    ns1:last_name "Considine" ;
+    ns1:professional_id 5 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "Hawaii" ;
+    ns1:street "188 VonRueden Tunnel Suite 630 North Macibury, NV " ;
+    ns1:zip_code "84515" .
+
+<http://valuenet/ontop/professionals/professional_id=6> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "139- 321- 7313 " ;
+    ns1:city "Baileymouth" ;
+    ns1:email_address "jacynthe.mclaughlin@example.net" ;
+    ns1:first_name "Ruben" ;
+    ns1:home_phone " + 43(5)1132733868" ;
+    ns1:last_name "O'Reilly" ;
+    ns1:professional_id 6 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "NewMexico" ;
+    ns1:street "17286 Waters Green East Bernadinefort, CA 89573 " ;
+    ns1:zip_code "52476" .
+
+<http://valuenet/ontop/professionals/professional_id=7> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "499- 434- 0215x1628" ;
+    ns1:city "McLaughlinfort" ;
+    ns1:email_address "lambert62@example.org" ;
+    ns1:first_name "Velva" ;
+    ns1:home_phone "022.529.0550x1319" ;
+    ns1:last_name "Hayes" ;
+    ns1:professional_id 7 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "NorthCarolina" ;
+    ns1:street "44234 Marvin Shoals Suite 659 North Frances, AL 23" ;
+    ns1:zip_code "67980" .
+
+<http://valuenet/ontop/professionals/professional_id=8> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "328.842.3792 " ;
+    ns1:city "Kirastad" ;
+    ns1:email_address "goyette.roosevelt@example.net" ;
+    ns1:first_name "Karley" ;
+    ns1:home_phone "891.475.2256 " ;
+    ns1:last_name "Hyatt" ;
+    ns1:professional_id 8 ;
+    ns1:role_code "Employee" ;
+    ns1:state "Indiana" ;
+    ns1:street "36895 Eli Ferry Port Marcelle, FL 45712 " ;
+    ns1:zip_code "33020" .
+
+<http://valuenet/ontop/professionals/professional_id=9> a <http://valuenet/ontop/professionals> ;
+    ns1:cell_number "962-983-8109x3509" ;
+    ns1:city "South Rockyport" ;
+    ns1:email_address "schneider.kathryne@example.org" ;
+    ns1:first_name "Monte" ;
+    ns1:home_phone "320-508-6023 " ;
+    ns1:last_name "Kshlerin" ;
+    ns1:professional_id 9 ;
+    ns1:role_code "Veterenarian" ;
+    ns1:state "South Carolina" ;
+    ns1:street "07073 Brenna Ways Suite 089 Lowehaven, KY 93275-96" ;
+    ns1:zip_code "80775" .
+

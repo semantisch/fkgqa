@@ -1,0 +1,86 @@
+{
+  "kg": "tvshow",
+  "query_id": 309,
+  "question_version": 2,
+  "question": "What are the titles of the cartoons sorted alphabetically?",
+  "query": "select ?t1_title where { ?t1 a :cartoon . ?t1 :cartoon\\#title ?t1_title . ?t1 :cartoon\\#title ?t1_title .        }  order by asc (?t1_title)",
+  "results": {
+    "vars": [
+      "t1_title"
+    ],
+    "rows": [
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Dawn of the Dead Man!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Day of the Dark Knight!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Deep Cover for Batman!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Enter the Outsiders!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Evil Under the Sea!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Fall of the Blue Beetle!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Invasion of the Secret Santas!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Journey to the Center of the Bat!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Return of the Fearsome Fangs!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Terror on Dinosaur Island!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Eyes of Despero!"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "The Rise of the Blue Beetle!"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "kg": "concert_singer",
+  "query_id": 2,
+  "question_version": 1,
+  "question": "Show name, country, age for all singers ordered by age from the oldest to the youngest.",
+  "query": "select ?t1_name ?t1_country ?t1_age where { ?t1 a :singer . ?t1 :singer\\#name ?t1_name . ?t1 :singer\\#country ?t1_country . ?t1 :singer\\#age ?t1_age . ?t1 :singer\\#age ?t1_age .        }  order by desc (?t1_age)",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_country",
+      "t1_age"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Joe Sharp"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "Netherlands"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "52",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "John Nizinik"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "43",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Rose White"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "41",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Timbaland"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "United States"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "32",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Justin Brown"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "29",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Tribal King"
+        },
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        },
+        "t1_age": {
+          "type": "literal",
+          "value": "25",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

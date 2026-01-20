@@ -1,0 +1,35 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 509,
+  "question_version": 2,
+  "question": "Find the role, street, city and state of the professionals living in a city that contains the substring 'West'.",
+  "query": "SELECT ?T1_role_code ?T1_street ?T1_city ?T1_state WHERE { ?T1 a :professionals . ?T1 :professionals\\#role_code ?T1_role_code . ?T1 :professionals\\#street ?T1_street . ?T1 :professionals\\#city ?T1_city . ?T1 :professionals\\#state ?T1_state . ?T1 :professionals\\#city ?T1_city . FILTER(contains (?T1_city, 'West')) .        }",
+  "results": {
+    "vars": [
+      "T1_role_code",
+      "T1_street",
+      "T1_city",
+      "T1_state"
+    ],
+    "rows": [
+      {
+        "T1_role_code": {
+          "type": "literal",
+          "value": "Employee"
+        },
+        "T1_street": {
+          "type": "literal",
+          "value": "6915 Oberbrunner Point Suite 491 Gleasonville, LA "
+        },
+        "T1_city": {
+          "type": "literal",
+          "value": "West Heidi"
+        },
+        "T1_state": {
+          "type": "literal",
+          "value": "Indiana"
+        }
+      }
+    ]
+  }
+}

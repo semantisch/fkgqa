@@ -1,0 +1,26 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 491,
+  "question_version": 1,
+  "question": "What is the name of the breed with the most dogs?",
+  "query": "SELECT ?T1_breed_name (count( *) as ?aggregation_all) WHERE { ?T1 a :breeds . ?T3 a :dogs . ?T3 :dogs\\#ref-breed_code ?T1 .  ?T1 :breeds\\#breed_name ?T1_breed_name . ?T1 :breeds\\#breed_code ?T1_breed_code .        } GROUP BY ?T1_breed_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_breed_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_breed_name": {
+          "type": "literal",
+          "value": "Bulldog"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

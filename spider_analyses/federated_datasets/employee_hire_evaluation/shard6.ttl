@@ -1,0 +1,66 @@
+@prefix ns1: <http://valuenet/ontop/hiring#> .
+@prefix ns2: <http://valuenet/ontop/shop#> .
+@prefix ns3: <http://valuenet/ontop/employee#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/hiring/employee_id=1> ns1:employee_id 1 ;
+    ns1:is_full_time true ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=1> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=1> ;
+    ns1:shop_id 1 ;
+    ns1:start_from "2009" .
+
+<http://valuenet/ontop/hiring/employee_id=2> ns1:employee_id 2 ;
+    ns1:is_full_time true ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=2> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=1> ;
+    ns1:shop_id 1 ;
+    ns1:start_from "2003" .
+
+<http://valuenet/ontop/hiring/employee_id=3> ns1:employee_id 3 ;
+    ns1:is_full_time false ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=3> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=8> ;
+    ns1:shop_id 8 ;
+    ns1:start_from "2011" .
+
+<http://valuenet/ontop/hiring/employee_id=4> ns1:employee_id 4 ;
+    ns1:is_full_time true ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=4> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=4> ;
+    ns1:shop_id 4 ;
+    ns1:start_from "2012" .
+
+<http://valuenet/ontop/hiring/employee_id=5> ns1:employee_id 5 ;
+    ns1:is_full_time true ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=5> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=5> ;
+    ns1:shop_id 5 ;
+    ns1:start_from "2013" .
+
+<http://valuenet/ontop/hiring/employee_id=6> ns1:employee_id 6 ;
+    ns1:is_full_time false ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=6> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=2> ;
+    ns1:shop_id 2 ;
+    ns1:start_from "2010" .
+
+<http://valuenet/ontop/hiring/employee_id=7> ns1:employee_id 7 ;
+    ns1:is_full_time true ;
+    ns1:ref-employee_id <http://valuenet/ontop/employee/employee_id=7> ;
+    ns1:ref-shop_id <http://valuenet/ontop/shop/shop_id=6> ;
+    ns1:shop_id 6 ;
+    ns1:start_from "2008" .
+
+<http://valuenet/ontop/shop/shop_id=7> ns2:district "Magnum Areena" ;
+    ns2:location "Kuopio" ;
+    ns2:manager_name "Kai Nyyssönen" ;
+    ns2:name "KuPS" ;
+    ns2:number_products 3500 ;
+    ns2:shop_id 7 .
+
+<http://valuenet/ontop/employee/employee_id=3> ns3:age 43 ;
+    ns3:city "Bristol" ;
+    ns3:employee_id 3 ;
+    ns3:name "Mark Regan" .
+

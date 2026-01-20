@@ -1,0 +1,64 @@
+@prefix ns1: <http://valuenet/ontop/visitor#> .
+@prefix ns2: <http://valuenet/ontop/museum#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/museum/museum_id=2> a <http://valuenet/ontop/museum> ;
+    ns2:museum_id 2 ;
+    ns2:name "Capital Plaza Museum" ;
+    ns2:num_of_staff 25 ;
+    ns2:open_year 2012 .
+
+<http://valuenet/ontop/museum/museum_id=3> a <http://valuenet/ontop/museum> ;
+    ns2:museum_id 3 ;
+    ns2:name "Jefferson Development Museum" ;
+    ns2:num_of_staff 18 ;
+    ns2:open_year 2010 .
+
+<http://valuenet/ontop/museum/museum_id=4> a <http://valuenet/ontop/museum> ;
+    ns2:museum_id 4 ;
+    ns2:name "Willow Grande Museum" ;
+    ns2:num_of_staff 17 ;
+    ns2:open_year 2011 .
+
+<http://valuenet/ontop/museum/museum_id=7> a <http://valuenet/ontop/museum> ;
+    ns2:museum_id 7 ;
+    ns2:name "Central City District Residential Museum" ;
+    ns2:num_of_staff 15 ;
+    ns2:open_year 2010 .
+
+<http://valuenet/ontop/visitor/id=1> a <http://valuenet/ontop/visitor> ;
+    ns1:age 35 ;
+    ns1:id 1 ;
+    ns1:level_of_membership 8 ;
+    ns1:name "Gonzalo Higuaín " .
+
+<http://valuenet/ontop/visitor/id=2> a <http://valuenet/ontop/visitor> ;
+    ns1:age 28 ;
+    ns1:id 2 ;
+    ns1:level_of_membership 5 ;
+    ns1:name "Guti Midfielder" .
+
+<http://valuenet/ontop/visitor/id=3> a <http://valuenet/ontop/visitor> ;
+    ns1:age 27 ;
+    ns1:id 3 ;
+    ns1:level_of_membership 1 ;
+    ns1:name "Arjen Robben" .
+
+<http://valuenet/ontop/visitor/id=4> a <http://valuenet/ontop/visitor> ;
+    ns1:age 56 ;
+    ns1:id 4 ;
+    ns1:level_of_membership 2 ;
+    ns1:name "Raúl Brown" .
+
+<http://valuenet/ontop/visitor/id=5> a <http://valuenet/ontop/visitor> ;
+    ns1:age 36 ;
+    ns1:id 5 ;
+    ns1:level_of_membership 6 ;
+    ns1:name "Fernando Gago" .
+
+<http://valuenet/ontop/visitor/id=6> a <http://valuenet/ontop/visitor> ;
+    ns1:age 25 ;
+    ns1:id 6 ;
+    ns1:level_of_membership 1 ;
+    ns1:name "Rafael van der Vaart" .
+

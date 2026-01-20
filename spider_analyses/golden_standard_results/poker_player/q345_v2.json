@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 345,
+  "question_version": 2,
+  "question": "Return the maximum final tables made across all poker players who have earnings below 200000.",
+  "query": "select (max( ?t1_final_table_made) as ?aggregation_t1_final_table_made_10 ) where { ?t1 a :poker_player . ?t1 :poker_player\\#final_table_made ?t1_final_table_made . ?t1 :poker_player\\#earnings ?t1_earnings . FILTER(?t1_earnings < 200000) .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_final_table_made_10"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_final_table_made_10": {
+          "type": "literal",
+          "value": "26.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

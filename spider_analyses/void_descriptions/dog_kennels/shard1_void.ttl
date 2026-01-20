@@ -1,0 +1,143 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:dog_kennels:shard1.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/charges> ;
+            void:distinctObjects 4 ;
+            void:distinctSubjects 1 ;
+            void:properties 4 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/charges#charge_type> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/charges#charge_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/charges#charge_amount> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property rdf:type ;
+                    void:triples 1 ] ;
+            void:triples 4 ],
+        [ void:class <http://valuenet/ontop/owners> ;
+            void:distinctObjects 150 ;
+            void:distinctSubjects 15 ;
+            void:properties 11 ;
+            void:propertyPartition [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#city> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#first_name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#cell_number> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#home_phone> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 14 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#state> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#street> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#last_name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#zip_code> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#email_address> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/owners#owner_id> ;
+                    void:triples 15 ] ;
+            void:triples 165 ] ;
+    void:classes 2 ;
+    void:distinctObjects 153 ;
+    void:distinctSubjects 16 ;
+    void:entities 16 ;
+    void:exampleResource <http://valuenet/ontop/owners/owner_id=9> ;
+    void:properties 14 ;
+    void:propertyPartition [ void:distinctObjects 14 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#state> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#owner_id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#cell_number> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#email_address> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#last_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/charges#charge_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#street> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#first_name> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 16 ;
+            void:property rdf:type ;
+            void:triples 16 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#city> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#home_phone> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/charges#charge_type> ;
+            void:triples 1 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/owners#zip_code> ;
+            void:triples 15 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/charges#charge_amount> ;
+            void:triples 1 ] ;
+    void:triples 169 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/charges#>,
+        <http://valuenet/ontop/owners#>,
+        rdf: .
+

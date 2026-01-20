@@ -1,0 +1,26 @@
+{
+  "kg": "network_1",
+  "query_id": 477,
+  "question_version": 2,
+  "question": "Give the name of the student with the most likes.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :highschooler . ?T3 a :likes . ?T3 :likes\\#ref-student_id ?T1 .  ?T1 :highschooler\\#name ?T1_name . ?T1 :highschooler\\#id ?T1_id .        } GROUP BY ?T1_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gabriel"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

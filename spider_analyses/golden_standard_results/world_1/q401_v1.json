@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 401,
+  "question_version": 1,
+  "question": "What are the countries where either English or Dutch is the official language ?",
+  "query": "SELECT distinct?col1 WHERE { { SELECT (?T1_name as ?col1) WHERE { ?T1 a :country . ?T2 a :countrylanguage . ?T2 :countrylanguage\\#ref-countrycode ?T1 .  ?T1 :country\\#name ?T1_name . ?T2 :countrylanguage\\#language ?T2_language . ?T2 :countrylanguage\\#isofficial ?T2_isofficial . FILTER(?T2_language = 'english' && ?T2_isofficial = 't') .   }} UNION {SELECT (?T1_name as ?col1) WHERE { ?T1 a :country . ?T2 a :countrylanguage . ?T2 :countrylanguage\\#ref-countrycode ?T1 .  ?T1 :country\\#name ?T1_name . ?T2 :countrylanguage\\#language ?T2_language . ?T2 :countrylanguage\\#isofficial ?T2_isofficial . FILTER(?T2_language = 'dutch' && ?T2_isofficial = 't') .        }      } }",
+  "results": {
+    "vars": [
+      "?col1"
+    ],
+    "rows": []
+  }
+}

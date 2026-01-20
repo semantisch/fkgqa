@@ -1,0 +1,70 @@
+{
+  "kg": "battle_death",
+  "query_id": 261,
+  "question_version": 1,
+  "question": "What are the different ids and names of the battles that lost any 'Brig' type shipes?",
+  "query": "select distinct ?t1_id ?t1_name where { ?t1 a :battle . ?t2 a :ship . ?t2 :ship\\#ref-lost_in_battle ?t1 .  ?t1 :battle\\#id ?t1_id . ?t1 :battle\\#name ?t1_name . ?t2 :ship\\#ship_type ?t2_ship_type . FILTER(?t2_ship_type = 'Brig') .        }",
+  "results": {
+    "vars": [
+      "t1_id",
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Rodosto"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Messinopolis"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Boruy"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "7",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Philippopolis"
+        }
+      },
+      {
+        "t1_id": {
+          "type": "literal",
+          "value": "8",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_name": {
+          "type": "literal",
+          "value": "Siege of Constantinople"
+        }
+      }
+    ]
+  }
+}

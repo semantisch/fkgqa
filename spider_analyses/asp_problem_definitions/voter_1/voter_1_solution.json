@@ -1,0 +1,57 @@
+{
+  "optimization": "5",
+  "solutions": [
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r5",
+        "r9",
+        "r14"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/area_code_state",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/contestants",
+        "horiz:http://valuenet/ontop/votes",
+        "sem:http://valuenet/ontop/votes"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r5",
+        "r7",
+        "r13"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/area_code_state",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/contestants",
+        "vert:http://valuenet/ontop/votes#state",
+        "sem:http://valuenet/ontop/contestants"
+      ]
+    },
+    {
+      "selected_rules": [
+        "r1",
+        "r4",
+        "r5",
+        "r7",
+        "r14"
+      ],
+      "optimization": "5",
+      "selected_rule_labels": [
+        "horiz:http://valuenet/ontop/area_code_state",
+        "vert:http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "horiz:http://valuenet/ontop/contestants",
+        "vert:http://valuenet/ontop/votes#state",
+        "sem:http://valuenet/ontop/votes"
+      ]
+    }
+  ],
+  "note": "forbidden common rules applied"
+}

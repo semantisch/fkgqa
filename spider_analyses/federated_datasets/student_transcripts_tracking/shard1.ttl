@@ -1,0 +1,359 @@
+@prefix ns1: <http://valuenet/ontop/addresses#> .
+@prefix ns2: <http://valuenet/ontop/courses#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/addresses/address_id=1> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=10> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=11> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=12> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=13> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=14> a <http://valuenet/ontop/addresses> ;
+    ns1:address_id 14 ;
+    ns1:city "Lake Careyberg" ;
+    ns1:country "New Caledonia" ;
+    ns1:line_1 "186 Evan Motorway Apt. 409" ;
+    ns1:line_2 "Suite 079" ;
+    ns1:state_province_county "Kentucky" ;
+    ns1:zip_postcode "895" .
+
+<http://valuenet/ontop/addresses/address_id=15> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=2> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=3> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=4> a <http://valuenet/ontop/addresses> ;
+    ns1:address_id 4 ;
+    ns1:city "Port Evanston" ;
+    ns1:country "Angola" ;
+    ns1:line_1 "0144 Lamar Plaza Apt. 346" ;
+    ns1:line_2 "Suite 703" ;
+    ns1:state_province_county "Washington" ;
+    ns1:zip_postcode "847" .
+
+<http://valuenet/ontop/addresses/address_id=5> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=6> a <http://valuenet/ontop/addresses> ;
+    ns1:address_id 6 ;
+    ns1:city "North Omer" ;
+    ns1:country "Gibraltar" ;
+    ns1:line_1 "16998 Mraz Lodge" ;
+    ns1:line_2 "Apt. 689" ;
+    ns1:state_province_county "Kentucky" ;
+    ns1:zip_postcode "902" .
+
+<http://valuenet/ontop/addresses/address_id=7> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=8> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/addresses/address_id=9> a <http://valuenet/ontop/addresses> .
+
+<http://valuenet/ontop/courses/course_id=1> a <http://valuenet/ontop/courses> ;
+    ns2:course_description "p" ;
+    ns2:course_id 1 .
+
+<http://valuenet/ontop/courses/course_id=10> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=11> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=12> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=13> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=14> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=15> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=2> a <http://valuenet/ontop/courses> ;
+    ns2:course_description "q" ;
+    ns2:course_id 2 .
+
+<http://valuenet/ontop/courses/course_id=3> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=4> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=5> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=6> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=7> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=8> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/courses/course_id=9> a <http://valuenet/ontop/courses> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=1> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=10> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=11> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=12> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=13> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=14> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=15> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=2> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=3> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=4> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=5> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=6> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=7> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=8> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/degree_programs/degree_program_id=9> a <http://valuenet/ontop/degree_programs> .
+
+<http://valuenet/ontop/departments/department_id=1> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=10> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=11> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=12> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=13> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=14> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=15> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=2> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=3> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=4> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=5> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=6> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=7> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=8> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/departments/department_id=9> a <http://valuenet/ontop/departments> .
+
+<http://valuenet/ontop/sections/section_id=1> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=10> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=11> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=12> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=13> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=14> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=15> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=2> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=3> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=4> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=5> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=6> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=7> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=8> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/sections/section_id=9> a <http://valuenet/ontop/sections> .
+
+<http://valuenet/ontop/semesters/semester_id=1> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=10> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=11> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=12> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=13> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=14> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=15> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=2> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=3> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=4> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=5> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=6> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=7> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=8> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/semesters/semester_id=9> a <http://valuenet/ontop/semesters> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=1> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=10> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=11> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=12> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=13> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=14> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=15> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=2> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=3> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=4> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=5> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=6> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=7> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=8> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment/student_enrolment_id=9> a <http://valuenet/ontop/student_enrolment> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=0> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=1> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=2> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=28982908> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=438800> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=45105806> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=604750> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=681404> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=7> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=70882679> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=76> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=8> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=83814225> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=96> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/student_enrolment_courses/student_course_id=9860> a <http://valuenet/ontop/student_enrolment_courses> .
+
+<http://valuenet/ontop/students/student_id=1> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=10> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=11> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=12> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=13> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=14> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=15> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=2> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=3> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=4> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=5> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=6> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=7> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=8> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/students/student_id=9> a <http://valuenet/ontop/students> .
+
+<http://valuenet/ontop/transcripts/transcript_id=1> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=10> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=11> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=12> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=13> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=14> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=15> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=2> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=3> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=4> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=5> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=6> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=7> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=8> a <http://valuenet/ontop/transcripts> .
+
+<http://valuenet/ontop/transcripts/transcript_id=9> a <http://valuenet/ontop/transcripts> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+
+[] a <http://valuenet/ontop/transcript_contents> .
+

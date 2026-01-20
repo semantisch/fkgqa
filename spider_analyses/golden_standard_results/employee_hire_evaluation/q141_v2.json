@@ -1,0 +1,26 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 141,
+  "question_version": 2,
+  "question": "Which shop has the most employees? Give me the shop name.",
+  "query": "SELECT ?T1_name (count( *) as ?aggregation_all) WHERE { ?T1 a :shop . ?T3 a :hiring . ?T3 :hiring\\#ref-shop_id ?T1 .  ?T1 :shop\\#name ?T1_name . ?T1 :shop\\#shop_id ?T1_shop_id .        } GROUP BY ?T1_name  ORDER BY DESC (?aggregation_all) LIMIT 1",
+  "results": {
+    "vars": [
+      "T1_name",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "FC Haka"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

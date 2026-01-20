@@ -1,0 +1,235 @@
+{
+  "datasets": {
+    "concert_singer": {
+      "total_queries": 24,
+      "vertical_applicable": 23,
+      "semantic_applicable": 9,
+      "horizontal_applicable": 24,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 95.83,
+      "semantic_applicable_pct": 37.5,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "pets_1": {
+      "total_queries": 21,
+      "vertical_applicable": 21,
+      "semantic_applicable": 11,
+      "horizontal_applicable": 21,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 52.38,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "car_1": {
+      "total_queries": 47,
+      "vertical_applicable": 45,
+      "semantic_applicable": 29,
+      "horizontal_applicable": 47,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 95.74,
+      "semantic_applicable_pct": 61.7,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "flight_2": {
+      "total_queries": 37,
+      "vertical_applicable": 34,
+      "semantic_applicable": 20,
+      "horizontal_applicable": 37,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 91.89,
+      "semantic_applicable_pct": 54.05,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "employee_hire_evaluation": {
+      "total_queries": 19,
+      "vertical_applicable": 17,
+      "semantic_applicable": 4,
+      "horizontal_applicable": 19,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 89.47,
+      "semantic_applicable_pct": 21.05,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "cre_Doc_Template_Mgt": {
+      "total_queries": 43,
+      "vertical_applicable": 40,
+      "semantic_applicable": 16,
+      "horizontal_applicable": 43,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 93.02,
+      "semantic_applicable_pct": 37.21,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "course_teach": {
+      "total_queries": 15,
+      "vertical_applicable": 14,
+      "semantic_applicable": 5,
+      "horizontal_applicable": 15,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 93.33,
+      "semantic_applicable_pct": 33.33,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "museum_visit": {
+      "total_queries": 17,
+      "vertical_applicable": 17,
+      "semantic_applicable": 5,
+      "horizontal_applicable": 17,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 29.41,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "wta_1": {
+      "total_queries": 31,
+      "vertical_applicable": 29,
+      "semantic_applicable": 5,
+      "horizontal_applicable": 31,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 93.55,
+      "semantic_applicable_pct": 16.13,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "battle_death": {
+      "total_queries": 16,
+      "vertical_applicable": 16,
+      "semantic_applicable": 6,
+      "horizontal_applicable": 16,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 37.5,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "student_transcripts_tracking": {
+      "total_queries": 39,
+      "vertical_applicable": 37,
+      "semantic_applicable": 17,
+      "horizontal_applicable": 39,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 94.87,
+      "semantic_applicable_pct": 43.59,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "tvshow": {
+      "total_queries": 31,
+      "vertical_applicable": 31,
+      "semantic_applicable": 8,
+      "horizontal_applicable": 31,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 25.81,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "poker_player": {
+      "total_queries": 20,
+      "vertical_applicable": 19,
+      "semantic_applicable": 7,
+      "horizontal_applicable": 20,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 95.0,
+      "semantic_applicable_pct": 35.0,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "voter_1": {
+      "total_queries": 15,
+      "vertical_applicable": 14,
+      "semantic_applicable": 5,
+      "horizontal_applicable": 15,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 93.33,
+      "semantic_applicable_pct": 33.33,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "world_1": {
+      "total_queries": 60,
+      "vertical_applicable": 60,
+      "semantic_applicable": 22,
+      "horizontal_applicable": 60,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 36.67,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "orchestra": {
+      "total_queries": 20,
+      "vertical_applicable": 19,
+      "semantic_applicable": 6,
+      "horizontal_applicable": 20,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 95.0,
+      "semantic_applicable_pct": 30.0,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "network_1": {
+      "total_queries": 28,
+      "vertical_applicable": 27,
+      "semantic_applicable": 13,
+      "horizontal_applicable": 28,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 96.43,
+      "semantic_applicable_pct": 46.43,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "dog_kennels": {
+      "total_queries": 42,
+      "vertical_applicable": 42,
+      "semantic_applicable": 22,
+      "horizontal_applicable": 42,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 100.0,
+      "semantic_applicable_pct": 52.38,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "singer": {
+      "total_queries": 15,
+      "vertical_applicable": 14,
+      "semantic_applicable": 4,
+      "horizontal_applicable": 15,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 93.33,
+      "semantic_applicable_pct": 26.67,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    },
+    "real_estate_properties": {
+      "total_queries": 3,
+      "vertical_applicable": 2,
+      "semantic_applicable": 1,
+      "horizontal_applicable": 3,
+      "missing_applicability": 0,
+      "vertical_applicable_pct": 66.67,
+      "semantic_applicable_pct": 33.33,
+      "horizontal_applicable_pct": 100.0,
+      "missing_applicability_pct": 0.0
+    }
+  },
+  "overall": {
+    "total_queries": 543,
+    "vertical_applicable": 521,
+    "semantic_applicable": 215,
+    "horizontal_applicable": 543,
+    "missing_applicability": 0,
+    "vertical_applicable_pct": 95.95,
+    "semantic_applicable_pct": 39.59,
+    "horizontal_applicable_pct": 100.0,
+    "missing_applicability_pct": 0.0
+  }
+}

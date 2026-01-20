@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 512,
+  "question_version": 1,
+  "question": "How much does the most recent treatment cost?",
+  "query": "select ?t1_cost_of_treatment where { ?t1 a :treatments . ?t1 :treatments\\#cost_of_treatment ?t1_cost_of_treatment . ?t1 :treatments\\#date_of_treatment ?t1_date_of_treatment .        }   order by desc (?t1_date_of_treatment) limit 1",
+  "results": {
+    "vars": [
+      "t1_cost_of_treatment"
+    ],
+    "rows": [
+      {
+        "t1_cost_of_treatment": {
+          "type": "literal",
+          "value": "407.0000",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

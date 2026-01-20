@@ -1,0 +1,42 @@
+{
+  "kg": "network_1",
+  "query_id": 464,
+  "question_version": 2,
+  "question": "Which grades have 4 or more high schoolers?",
+  "query": "SELECT ?T1_grade WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#grade ?T1_grade .        } GROUP BY ?T1_grade   HAVING(count( *)  >= 4)",
+  "results": {
+    "vars": [
+      "T1_grade"
+    ],
+    "rows": [
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

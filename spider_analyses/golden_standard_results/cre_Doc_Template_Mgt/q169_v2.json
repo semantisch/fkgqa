@@ -1,0 +1,44 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 169,
+  "question_version": 2,
+  "question": "What are the names of documents that use templates with the code BK?",
+  "query": "select ?t1_document_name where { ?t1 a :documents . ?t2 a :templates . ?t1 :documents\\#ref-template_id ?t2 .  ?t1 :documents\\#document_name ?t1_document_name . ?t2 :templates\\#template_type_code ?t2_template_type_code . FILTER(?t2_template_type_code = 'BK') .        }",
+  "results": {
+    "vars": [
+      "t1_document_name"
+    ],
+    "rows": [
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Robbin CV"
+        }
+      },
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Data base"
+        }
+      },
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "How to read a book"
+        }
+      },
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "Palm reading"
+        }
+      },
+      {
+        "t1_document_name": {
+          "type": "literal",
+          "value": "About Korea"
+        }
+      }
+    ]
+  }
+}

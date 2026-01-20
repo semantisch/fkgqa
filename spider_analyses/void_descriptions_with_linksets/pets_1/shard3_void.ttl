@@ -1,0 +1,151 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:pets_1:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/student> ;
+            void:distinctObjects 144 ;
+            void:distinctSubjects 34 ;
+            void:properties 9 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 34 ;
+                    void:property rdf:type ;
+                    void:triples 34 ],
+                [ void:distinctObjects 18 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#advisor> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 31 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#lname> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#sex> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 24 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#fname> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 9 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#age> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 34 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#stuid> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 19 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#city_code> ;
+                    void:triples 34 ],
+                [ void:distinctObjects 6 ;
+                    void:distinctSubjects 34 ;
+                    void:property <http://valuenet/ontop/student#major> ;
+                    void:triples 34 ] ;
+            void:triples 306 ],
+        [ void:class <http://valuenet/ontop/pets> ;
+            void:distinctObjects 12 ;
+            void:distinctSubjects 3 ;
+            void:properties 5 ;
+            void:propertyPartition [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/pets#pet_age> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/pets#pettype> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/pets#petid> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/pets#weight> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 3 ;
+                    void:property rdf:type ;
+                    void:triples 3 ] ;
+            void:triples 15 ] ;
+    void:classes 2 ;
+    void:distinctObjects 156 ;
+    void:distinctSubjects 37 ;
+    void:entities 37 ;
+    void:exampleResource <http://valuenet/ontop/student/stuid=1029> ;
+    void:properties 13 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/pets#weight> ;
+            void:triples 3 ],
+        [ void:distinctObjects 31 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#lname> ;
+            void:triples 34 ],
+        [ void:distinctObjects 19 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#city_code> ;
+            void:triples 34 ],
+        [ void:distinctObjects 34 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#stuid> ;
+            void:triples 34 ],
+        [ void:distinctObjects 24 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#fname> ;
+            void:triples 34 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#major> ;
+            void:triples 34 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#sex> ;
+            void:triples 34 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/pets#petid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/pets#pettype> ;
+            void:triples 3 ],
+        [ void:distinctObjects 18 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#advisor> ;
+            void:triples 34 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/pets#pet_age> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 37 ;
+            void:property rdf:type ;
+            void:triples 37 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 34 ;
+            void:property <http://valuenet/ontop/student#age> ;
+            void:triples 34 ] ;
+    void:triples 321 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/pets#>,
+        <http://valuenet/ontop/student#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/pets#petid> ;
+    void:objectsTarget <urn:void:pets_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:pets_1:shard3.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/student#stuid> ;
+    void:objectsTarget <urn:void:pets_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:pets_1:shard3.ttl> ;
+    void:triples 2 .
+

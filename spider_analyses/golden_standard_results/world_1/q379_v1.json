@@ -1,0 +1,13 @@
+{
+  "kg": "world_1",
+  "query_id": 379,
+  "question_version": 1,
+  "question": "Which region is the city Kabul located in?",
+  "query": "select ?t1_region where { ?t1 a :country . ?t2 a :city . ?t2 :city\\#ref-countrycode ?t1 .  ?t1 :country\\#region ?t1_region . ?t2 :city\\#name ?t2_name . FILTER(?t2_name = 'Kabul') .        }",
+  "results": {
+    "vars": [
+      "t1_region"
+    ],
+    "rows": []
+  }
+}

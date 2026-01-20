@@ -1,0 +1,18 @@
+{
+  "kg": "museum_visit",
+  "ttl": "dev_set_clean/materialized_triples/museum_visit.ttl",
+  "triples": 112,
+  "distinct_subjects": 20,
+  "distinct_objects": 59,
+  "classes": 3,
+  "properties": 15,
+  "class_partitions": 3,
+  "property_partitions": 15,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/museum#",
+    "http://valuenet/ontop/visit#",
+    "http://valuenet/ontop/visitor#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

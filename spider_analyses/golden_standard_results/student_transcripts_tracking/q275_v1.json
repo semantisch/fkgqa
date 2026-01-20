@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 275,
+  "question_version": 1,
+  "question": "How many departments offer any degree?",
+  "query": "select distinct (count(distinct ?t1_department_id) as ?aggregation_t1_department_id_61 ) where { ?t1 a :degree_programs . ?t1 :degree_programs\\#department_id ?t1_department_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_department_id_61"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_department_id_61": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

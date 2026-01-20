@@ -1,0 +1,93 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:tvshow:shard3.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/cartoon> ;
+            void:distinctObjects 78 ;
+            void:distinctSubjects 12 ;
+            void:properties 9 ;
+            void:propertyPartition [ void:distinctObjects 9 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#channel> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#original_air_date> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#production_code> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#title> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 8 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#written_by> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#directed_by> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 12 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#id> ;
+                    void:triples 12 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 12 ;
+                    void:property rdf:type ;
+                    void:triples 12 ],
+                [ void:distinctObjects 9 ;
+                    void:distinctSubjects 12 ;
+                    void:property <http://valuenet/ontop/cartoon#ref-channel> ;
+                    void:triples 12 ] ;
+            void:triples 108 ] ;
+    void:classes 1 ;
+    void:distinctObjects 78 ;
+    void:distinctSubjects 12 ;
+    void:entities 12 ;
+    void:exampleResource <http://valuenet/ontop/cartoon/id=5> ;
+    void:properties 9 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 12 ;
+            void:property rdf:type ;
+            void:triples 12 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#channel> ;
+            void:triples 12 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#written_by> ;
+            void:triples 12 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#title> ;
+            void:triples 12 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#original_air_date> ;
+            void:triples 12 ],
+        [ void:distinctObjects 9 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#ref-channel> ;
+            void:triples 12 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#production_code> ;
+            void:triples 12 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#directed_by> ;
+            void:triples 12 ],
+        [ void:distinctObjects 12 ;
+            void:distinctSubjects 12 ;
+            void:property <http://valuenet/ontop/cartoon#id> ;
+            void:triples 12 ] ;
+    void:triples 108 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/cartoon#>,
+        rdf: .
+

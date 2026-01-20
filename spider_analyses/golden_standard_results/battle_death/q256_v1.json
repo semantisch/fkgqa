@@ -1,0 +1,95 @@
+{
+  "kg": "battle_death",
+  "query_id": 256,
+  "question_version": 1,
+  "question": "List the name, date and result of each battle.",
+  "query": "select ?t1_name ?t1_date where { ?t1 a :battle . ?t1 :battle\\#name ?t1_name . ?t1 :battle\\#date ?t1_date .        }",
+  "results": {
+    "vars": [
+      "t1_name",
+      "t1_date"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Adrianople"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "14 April 1205"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Serres"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "June 1205"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Rusion"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "31 January 1206"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Rodosto"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "February 1206"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Messinopolis"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "4 September 1207"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Boruy"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "June 1205"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Battle of Philippopolis"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "31 June 1208"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Siege of Constantinople"
+        },
+        "t1_date": {
+          "type": "literal",
+          "value": "1235"
+        }
+      }
+    ]
+  }
+}

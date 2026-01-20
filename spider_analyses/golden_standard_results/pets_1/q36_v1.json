@@ -1,0 +1,26 @@
+{
+  "kg": "pets_1",
+  "query_id": 36,
+  "question_version": 1,
+  "question": "Find the type and weight of the youngest pet.",
+  "query": "select ?t1_pettype ?t1_weight where { ?t1 a :pets . ?t1 :pets\\#pettype ?t1_pettype . ?t1 :pets\\#weight ?t1_weight . ?t1 :pets\\#pet_age ?t1_pet_age .        }   order by asc (?t1_pet_age) limit 1",
+  "results": {
+    "vars": [
+      "t1_pettype",
+      "t1_weight"
+    ],
+    "rows": [
+      {
+        "t1_pettype": {
+          "type": "literal",
+          "value": "dog"
+        },
+        "t1_weight": {
+          "type": "literal",
+          "value": "9.30000019",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

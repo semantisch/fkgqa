@@ -1,0 +1,32 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 483,
+  "question_version": 2,
+  "question": "Find the states where both owners and professionals live.",
+  "query": "select distinct ?t1_state where { ?t1 a :owners . ?t1 :owners\\#state ?t1_state . FILTER (?t1_state in (?t2_state)) .   ?t2 a :professionals . ?t2 :professionals\\#state ?t2_state .              }",
+  "results": {
+    "vars": [
+      "t1_state"
+    ],
+    "rows": [
+      {
+        "t1_state": {
+          "type": "literal",
+          "value": "Wisconsin"
+        }
+      },
+      {
+        "t1_state": {
+          "type": "literal",
+          "value": "Indiana"
+        }
+      },
+      {
+        "t1_state": {
+          "type": "literal",
+          "value": "Mississippi"
+        }
+      }
+    ]
+  }
+}

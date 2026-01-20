@@ -1,0 +1,20 @@
+{
+  "kg": "car_1",
+  "query_id": 69,
+  "question_version": 2,
+  "question": "What is the car model with the highest mpg ?",
+  "query": "select ?t1_model where { ?t1 a :car_names . ?t2 a :cars_data . ?t2 :cars_data\\#ref-id ?t1 .  ?t1 :car_names\\#model ?t1_model . ?t2 :cars_data\\#mpg ?t2_mpg .        }   order by desc (?t2_mpg) limit 1",
+  "results": {
+    "vars": [
+      "t1_model"
+    ],
+    "rows": [
+      {
+        "t1_model": {
+          "type": "literal",
+          "value": "mazda"
+        }
+      }
+    ]
+  }
+}

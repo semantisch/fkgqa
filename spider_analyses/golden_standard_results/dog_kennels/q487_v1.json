@@ -1,0 +1,194 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 487,
+  "question_version": 1,
+  "question": "Which first names are used for professionals or owners but are not used as dog names?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_first_name as ?col1) where { ?t1 a :professionals . ?t1 :professionals\\#first_name ?t1_first_name .   }} UNION {select (?t1_first_name as ?col1) where { ?t1 a :owners . ?t1 :owners\\#first_name ?t1_first_name .        }      } }",
+  "results": {
+    "vars": [
+      "col1"
+    ],
+    "rows": [
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Taryn"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Jayson"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Olaf"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Karley"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Domenica"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Brady"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Sigurd"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Lesly"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Vernice"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Ruben"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Velva"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Monte"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Winfield"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Ericka"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Danny"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Nora"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Melisa"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Jaclyn"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Tre"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Johann"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Kade"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Emelie"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Rolando"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Adelle"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Lorenz"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Gay"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Orlando"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Cindy"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Rachelle"
+        }
+      },
+      {
+        "col1": {
+          "type": "literal",
+          "value": "Heather"
+        }
+      }
+    ]
+  }
+}

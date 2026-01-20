@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 484,
+  "question_version": 1,
+  "question": "What is the average age of the dogs who have gone through any treatments?",
+  "query": "select (avg( ?t1_age) as ?aggregation_t1_age_5 ) where { ?t1 a :dogs . ?t2 a :treatments . ?t2 :treatments\\#ref-dog_id ?t1 .  ?t1 :dogs\\#age ?t1_age . ?t1 :dogs\\#dog_id ?t1_dog_id .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_age_5"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_age_5": {
+          "type": "literal",
+          "value": "5.466666666666666666666666667",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+        }
+      }
+    ]
+  }
+}

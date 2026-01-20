@@ -1,0 +1,51 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard4.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 133 ;
+    void:distinctSubjects 46 ;
+    void:entities 46 ;
+    void:exampleResource <http://valuenet/ontop/car_names/makeid=160> ;
+    void:properties 9 ;
+    void:propertyPartition [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/countries#ref-continent> ;
+            void:triples 3 ],
+        [ void:distinctObjects 41 ;
+            void:distinctSubjects 42 ;
+            void:property <http://valuenet/ontop/car_names#make> ;
+            void:triples 42 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/countries#continent> ;
+            void:triples 3 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/continents#contid> ;
+            void:triples 1 ],
+        [ void:distinctObjects 20 ;
+            void:distinctSubjects 42 ;
+            void:property <http://valuenet/ontop/car_names#ref-model> ;
+            void:triples 42 ],
+        [ void:distinctObjects 42 ;
+            void:distinctSubjects 42 ;
+            void:property <http://valuenet/ontop/car_names#makeid> ;
+            void:triples 42 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/countries#countryid> ;
+            void:triples 3 ],
+        [ void:distinctObjects 20 ;
+            void:distinctSubjects 42 ;
+            void:property <http://valuenet/ontop/car_names#model> ;
+            void:triples 42 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/countries#countryname> ;
+            void:triples 3 ] ;
+    void:triples 181 ;
+    void:vocabulary <http://valuenet/ontop/car_names#>,
+        <http://valuenet/ontop/continents#>,
+        <http://valuenet/ontop/countries#> .
+

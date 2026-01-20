@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 454,
+  "question_version": 2,
+  "question": "What are years of founding for orchestras that have had more than a single performance?",
+  "query": "SELECT ?T1_year_of_founded WHERE { ?T1 a :orchestra . ?T2 a :performance . ?T2 :performance\\#ref-orchestra_id ?T1 .  ?T1 :orchestra\\#year_of_founded ?T1_year_of_founded . ?T1 :orchestra\\#orchestra_id ?T1_orchestra_id .        } GROUP BY ?T1_year_of_founded   HAVING(count( *)  > 1)",
+  "results": {
+    "vars": [
+      "T1_year_of_founded"
+    ],
+    "rows": []
+  }
+}

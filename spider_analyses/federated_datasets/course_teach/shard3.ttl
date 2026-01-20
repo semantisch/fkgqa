@@ -1,0 +1,45 @@
+@prefix ns1: <http://valuenet/ontop/teacher#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/teacher/teacher_id=1> a <http://valuenet/ontop/teacher> ;
+    ns1:age 32 ;
+    ns1:hometown "Blackrod Urban District" ;
+    ns1:name "Joseph Huts" ;
+    ns1:teacher_id 1 .
+
+<http://valuenet/ontop/teacher/teacher_id=2> a <http://valuenet/ontop/teacher> ;
+    ns1:age 29 ;
+    ns1:hometown "Bolton County Borough" ;
+    ns1:name "Gustaaf Deloor" ;
+    ns1:teacher_id 2 .
+
+<http://valuenet/ontop/teacher/teacher_id=3> a <http://valuenet/ontop/teacher> ;
+    ns1:age 26 ;
+    ns1:hometown "Farnworth Municipal Borough" ;
+    ns1:name "Vicente Carretero" ;
+    ns1:teacher_id 3 .
+
+<http://valuenet/ontop/teacher/teacher_id=4> a <http://valuenet/ontop/teacher> ;
+    ns1:age 33 ;
+    ns1:hometown "Horwich Urban District" ;
+    ns1:name "John Deloor" ;
+    ns1:teacher_id 4 .
+
+<http://valuenet/ontop/teacher/teacher_id=5> a <http://valuenet/ontop/teacher> ;
+    ns1:age 45 ;
+    ns1:hometown "Kearsley Urban District" ;
+    ns1:name "Kearsley Brown" ;
+    ns1:teacher_id 5 .
+
+<http://valuenet/ontop/teacher/teacher_id=6> a <http://valuenet/ontop/teacher> ;
+    ns1:age 41 ;
+    ns1:hometown "Little Lever Urban District" ;
+    ns1:name "Anne Walker" ;
+    ns1:teacher_id 6 .
+
+<http://valuenet/ontop/teacher/teacher_id=7> a <http://valuenet/ontop/teacher> ;
+    ns1:age 39 ;
+    ns1:hometown "Turton Urban District" ;
+    ns1:name "Lucy Wong" ;
+    ns1:teacher_id 7 .
+

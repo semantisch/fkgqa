@@ -1,0 +1,114 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 133,
+  "question_version": 2,
+  "question": "How many shops are there in each location?",
+  "query": "select (count( *) as ?aggregation_all) ?t1_location where { ?t1 a :shop . ?t1 :shop\\#location ?t1_location .        } group by ?t1_location",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "t1_location"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Valkeakoski"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Helsinki"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Espoo"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Turku"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Jakobstad"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Kotka"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Kuopio"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Lahti"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "t1_location": {
+          "type": "literal",
+          "value": "Mariehamn"
+        }
+      }
+    ]
+  }
+}

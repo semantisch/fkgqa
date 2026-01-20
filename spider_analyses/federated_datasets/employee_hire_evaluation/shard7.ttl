@@ -1,0 +1,30 @@
+@prefix ns1: <http://valuenet/ontop/shop#> .
+@prefix ns2: <http://valuenet/ontop/employee#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/employee/employee_id=6> ns2:age 28 ;
+    ns2:city "Sale" ;
+    ns2:employee_id 6 ;
+    ns2:name "Andrew Sheridan" .
+
+<http://valuenet/ontop/shop/shop_id=4> ns1:district "Veritas Stadion" ;
+    ns1:location "Turku" ;
+    ns1:manager_name "Job Dragtsma" ;
+    ns1:name "FC Inter" ;
+    ns1:number_products 10000 ;
+    ns1:shop_id 4 .
+
+<http://valuenet/ontop/shop/shop_id=5> ns1:district "Jakobstads Centralplan" ;
+    ns1:location "Jakobstad" ;
+    ns1:manager_name "Mika Laurikainen" ;
+    ns1:name "FF Jaro" ;
+    ns1:number_products 5000 ;
+    ns1:shop_id 5 .
+
+<http://valuenet/ontop/shop/shop_id=9> ns1:district "Wiklöf Holding Arena" ;
+    ns1:location "Mariehamn" ;
+    ns1:manager_name "Pekka Lyyski" ;
+    ns1:name "IFK Mariehamn" ;
+    ns1:number_products 1600 ;
+    ns1:shop_id 9 .
+

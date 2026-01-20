@@ -1,0 +1,18 @@
+{
+  "kg": "network_1",
+  "ttl": "dev_set_clean/materialized_triples/network_1.ttl",
+  "triples": 214,
+  "distinct_subjects": 46,
+  "distinct_objects": 53,
+  "classes": 3,
+  "properties": 12,
+  "class_partitions": 3,
+  "property_partitions": 12,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/friend#",
+    "http://valuenet/ontop/highschooler#",
+    "http://valuenet/ontop/likes#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

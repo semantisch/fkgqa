@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 391,
+  "question_version": 2,
+  "question": "How many different forms of governments are there in Africa?",
+  "query": "select distinct (count(distinct ?t1_governmentform) as ?aggregation_t1_governmentform_124 ) where { ?t1 a :country . ?t1 :country\\#governmentform ?t1_governmentform . ?t1 :country\\#continent ?t1_continent . FILTER(?t1_continent = 'Africa') .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_governmentform_124"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_governmentform_124": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

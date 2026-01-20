@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 451,
+  "question_version": 1,
+  "question": "List the names of orchestras that have no performance.",
+  "query": "select ?t1_orchestra where { ?t1 a :orchestra . ?t1 :orchestra\\#orchestra ?t1_orchestra . ?t1 :orchestra\\#orchestra_id ?t1_orchestra_id .     Filter not exists {{select ?t22_orchestra_id where { ?t22 a :performance . ?t22 :performance\\#orchestra_id ?t22_orchestra_id .        }    } FILTER (?t1_orchestra_id in (?t22_orchestra_id))}  }",
+  "results": {
+    "vars": [
+      "t1_orchestra"
+    ],
+    "rows": []
+  }
+}

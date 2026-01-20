@@ -1,0 +1,191 @@
+{
+  "kg": "network_1",
+  "query_id": 456,
+  "question_version": 2,
+  "question": "What are the names and grades for each high schooler?",
+  "query": "SELECT ?T1_name ?T1_grade WHERE { ?T1 a :highschooler . ?T1 :highschooler\\#name ?T1_name . ?T1 :highschooler\\#grade ?T1_grade .        }",
+  "results": {
+    "vars": [
+      "T1_name",
+      "T1_grade"
+    ],
+    "rows": [
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Jordan"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gabriel"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Tiffany"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Cassandra"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Haley"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Andrew"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Kris"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Brittany"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Alexis"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Austin"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Gabriel"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Jessica"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "11",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Jordan"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "John"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Kyle"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "T1_name": {
+          "type": "literal",
+          "value": "Logan"
+        },
+        "T1_grade": {
+          "type": "literal",
+          "value": "12",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

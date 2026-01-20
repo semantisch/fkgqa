@@ -1,0 +1,58 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:singer:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 40 ;
+    void:distinctSubjects 10 ;
+    void:entities 10 ;
+    void:exampleResource <http://valuenet/ontop/song/song_id=6> ;
+    void:properties 11 ;
+    void:propertyPartition [ void:distinctObjects 6 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#singer_id> ;
+            void:triples 8 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#birth_year> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#net_worth_millions> ;
+            void:triples 2 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#title> ;
+            void:triples 8 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#song_id> ;
+            void:triples 8 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#name> ;
+            void:triples 2 ],
+        [ void:distinctObjects 8 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#sales> ;
+            void:triples 8 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#highest_position> ;
+            void:triples 8 ],
+        [ void:distinctObjects 6 ;
+            void:distinctSubjects 8 ;
+            void:property <http://valuenet/ontop/song#ref-singer_id> ;
+            void:triples 8 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#citizenship> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/singer#singer_id> ;
+            void:triples 2 ] ;
+    void:triples 58 ;
+    void:vocabulary <http://valuenet/ontop/singer#>,
+        <http://valuenet/ontop/song#> .
+

@@ -1,0 +1,4 @@
+Answer: 1
+select(r1)
+Optimization: 1
+OPTIMUM FOUND

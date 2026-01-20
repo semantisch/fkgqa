@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 298,
+  "question_version": 2,
+  "question": "What is the date of the earliest transcript issued ?",
+  "query": "SELECT (min( ?T1_transcript_date) as ?aggregation_T1_transcript_date_117 ) WHERE { ?T1 a :transcripts . ?T1 :transcripts\\#transcript_date ?T1_transcript_date .        }",
+  "results": {
+    "vars": [
+      "aggregation_T1_transcript_date_117"
+    ],
+    "rows": [
+      {
+        "aggregation_T1_transcript_date_117": {
+          "type": "literal",
+          "value": "1975-05-06T12:04:47",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        }
+      }
+    ]
+  }
+}

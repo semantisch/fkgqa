@@ -1,0 +1,30 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 294,
+  "question_version": 1,
+  "question": "Who is the first student to register? List the first name, middle name and last name.",
+  "query": "select ?t1_first_name ?t1_middle_name ?t1_last_name where { ?t1 a :students . ?t1 :students\\#first_name ?t1_first_name . ?t1 :students\\#middle_name ?t1_middle_name . ?t1 :students\\#last_name ?t1_last_name . ?t1 :students\\#date_first_registered ?t1_date_first_registered .        }   order by asc (?t1_date_first_registered) limit 1",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t1_middle_name",
+      "t1_last_name"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Timmothy"
+        },
+        "t1_middle_name": {
+          "type": "literal",
+          "value": "Anna"
+        },
+        "t1_last_name": {
+          "type": "literal",
+          "value": "Ward"
+        }
+      }
+    ]
+  }
+}

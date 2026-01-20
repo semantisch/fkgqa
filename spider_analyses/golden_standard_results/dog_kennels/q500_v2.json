@@ -1,0 +1,165 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 500,
+  "question_version": 2,
+  "question": "What are each owner's first name and their dogs's name?",
+  "query": "select ?t1_first_name ?t2_name where { ?t1 a :owners . ?t2 a :dogs . ?t2 :dogs\\#ref-owner_id ?t1 .  ?t1 :owners\\#first_name ?t1_first_name . ?t2 :dogs\\#name ?t2_name .        }",
+  "results": {
+    "vars": [
+      "t1_first_name",
+      "t2_name"
+    ],
+    "rows": [
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Nora"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Mavis"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Melisa"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Bessie"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jaclyn"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Kacey"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Jaclyn"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Narciso"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Johann"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Merritt"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Kade"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Troy"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Emelie"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Jeffrey"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rolando"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Jesus"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Lorenz"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Evangeline"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Gay"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Hipolito"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Orlando"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Holden"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Cindy"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Betty"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Houston"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "George"
+        }
+      },
+      {
+        "t1_first_name": {
+          "type": "literal",
+          "value": "Rachelle"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Lyric"
+        }
+      }
+    ]
+  }
+}

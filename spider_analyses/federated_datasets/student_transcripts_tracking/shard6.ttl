@@ -1,0 +1,42 @@
+@prefix ns1: <http://valuenet/ontop/departments#> .
+@prefix ns2: <http://valuenet/ontop/transcripts#> .
+@prefix ns3: <http://valuenet/ontop/courses#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/courses/course_id=13> ns3:course_description "v" ;
+    ns3:course_id 13 .
+
+<http://valuenet/ontop/departments/department_id=1> ns1:department_name "computer science" .
+
+<http://valuenet/ontop/departments/department_id=10> ns1:department_name "economics" .
+
+<http://valuenet/ontop/departments/department_id=11> ns1:department_name "biology" .
+
+<http://valuenet/ontop/departments/department_id=12> ns1:department_name "medical" .
+
+<http://valuenet/ontop/departments/department_id=13> ns1:department_name "dance" .
+
+<http://valuenet/ontop/departments/department_id=14> ns1:department_name "drama" .
+
+<http://valuenet/ontop/departments/department_id=15> ns1:department_name "geography" .
+
+<http://valuenet/ontop/departments/department_id=2> ns1:department_name "history" .
+
+<http://valuenet/ontop/departments/department_id=3> ns1:department_name "art" .
+
+<http://valuenet/ontop/departments/department_id=4> ns1:department_name "linguistic" .
+
+<http://valuenet/ontop/departments/department_id=5> ns1:department_name "management" .
+
+<http://valuenet/ontop/departments/department_id=6> ns1:department_name "engineer" .
+
+<http://valuenet/ontop/departments/department_id=7> ns1:department_name "math" .
+
+<http://valuenet/ontop/departments/department_id=8> ns1:department_name "statistics" .
+
+<http://valuenet/ontop/departments/department_id=9> ns1:department_name "law" .
+
+<http://valuenet/ontop/transcripts/transcript_id=2> ns2:transcript_id 2 .
+
+<http://valuenet/ontop/transcripts/transcript_id=6> ns2:transcript_id 6 .
+

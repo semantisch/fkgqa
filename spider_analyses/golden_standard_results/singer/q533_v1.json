@@ -1,0 +1,95 @@
+{
+  "kg": "singer",
+  "query_id": 533,
+  "question_version": 1,
+  "question": "Show titles of songs and names of singers.",
+  "query": "select ?t1_title ?t2_name where { ?t1 a :song . ?t2 a :singer . ?t1 :song\\#ref-singer_id ?t2 .  ?t1 :song\\#title ?t1_title . ?t2 :singer\\#name ?t2_name .        }",
+  "results": {
+    "vars": [
+      "t1_title",
+      "t2_name"
+    ],
+    "rows": [
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Do They Know It's Christmas"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "F**k It (I Don't Want You Back)"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Liliane Bettencourt"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Cha Cha Slide"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Call on Me"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Iris Fontbona"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Yeah"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Christy Walton"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "All This Time"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Gina Rinehart"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Left Outside Alone"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Jacqueline Mars"
+        }
+      },
+      {
+        "t1_title": {
+          "type": "literal",
+          "value": "Mysterious Girl"
+        },
+        "t2_name": {
+          "type": "literal",
+          "value": "Susanne Klatten"
+        }
+      }
+    ]
+  }
+}

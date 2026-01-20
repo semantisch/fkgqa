@@ -1,0 +1,24 @@
+{
+  "kg": "course_teach",
+  "input_ttl": "dev_set_clean/materialized_triples/course_teach.ttl",
+  "total_triples": 111,
+  "shards_total_triples": 111,
+  "shards": {
+    "1": {
+      "rule": "horiz:http://valuenet/ontop/teacher",
+      "triple_count": 0
+    },
+    "2": {
+      "rule": "sem:http://valuenet/ontop/course_arrange",
+      "triple_count": 36
+    },
+    "3": {
+      "rule": "sem:http://valuenet/ontop/teacher",
+      "triple_count": 35
+    }
+  },
+  "base_shard": {
+    "triple_count": 40,
+    "path": "shard_base.ttl"
+  }
+}

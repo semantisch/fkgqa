@@ -1,0 +1,21 @@
+{
+  "kg": "pets_1",
+  "query_id": 25,
+  "question_version": 2,
+  "question": "How many pets have a greater weight than 10?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :pets . ?t1 :pets\\#weight ?t1_weight . FILTER(?t1_weight > 10) .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

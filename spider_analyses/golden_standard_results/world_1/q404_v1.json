@@ -1,0 +1,14 @@
+{
+  "kg": "world_1",
+  "query_id": 404,
+  "question_version": 1,
+  "question": "Find the city with the largest population that uses English.",
+  "query": "select ?t1_name ?t1_population where { ?t1 a :city . ?t13 a :country . ?t1 :city\\#ref-countrycode ?t13 .  ?t1 :city\\#name ?t1_name . ?t1 :city\\#population ?t1_population . ?t1 :city\\#population ?t1_population . ?t2 :countrylanguage\\#language ?t2_language . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t13 .  ?t1 :city\\#name ?t1_name . ?t1 :city\\#population ?t1_population . ?t1 :city\\#population ?t1_population . ?t2 :countrylanguage\\#language ?t2_language . FILTER(?t2_language = 'English') .        }   order by desc (?t1_population) limit 1",
+  "results": {
+    "vars": [
+      "?t1_name",
+      "?t1_population"
+    ],
+    "rows": []
+  }
+}

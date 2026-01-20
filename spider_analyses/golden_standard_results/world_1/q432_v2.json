@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 432,
+  "question_version": 2,
+  "question": "What are the country codes of the different countries, and what are the languages spoken by the greatest percentage of people for each?",
+  "query": "SELECT ?T1_lang ?T1_code (max (?T1_percentage) as ?agg) WHERE {?T1 a :countrylanguage . ?T1 :countrylanguage\\#countrycode ?T1_code . ?T1 :countrylanguage\\#language ?T1_lang . ?T1 :countrylanguage\\#percentage ?T1_percentage .} GROUP BY ?T1_code ?T1_lang",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

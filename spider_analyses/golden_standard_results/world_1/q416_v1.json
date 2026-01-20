@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 416,
+  "question_version": 1,
+  "question": "What are the codes of the countries that do not speak English and whose government forms are not Republic?",
+  "query": "SELECT distinct?col1 WHERE { { select (?t1_code as ?col1) where { ?t1 a :country . ?t1 :country\\#code ?t1_code . ?t1 :country\\#governmentform ?t1_governmentform . FILTER(?t1_governmentform != 'Republic') .   }}  MINUS {select (?t2_countrycode as ?col1) where { ?t2 a :countrylanguage . ?t2 :countrylanguage\\#countrycode ?t2_countrycode . ?t2 :countrylanguage\\#language ?t2_language . FILTER(?t2_language = 'English') .        }     } }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

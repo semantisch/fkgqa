@@ -1,0 +1,180 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 497,
+  "question_version": 1,
+  "question": "List the date of each treatment, together with the first name of the professional who operated it.",
+  "query": "select ?t1_date_of_treatment ?t2_first_name where { ?t1 a :treatments . ?t2 a :professionals . ?t1 :treatments\\#ref-professional_id ?t2 .  ?t1 :treatments\\#date_of_treatment ?t1_date_of_treatment . ?t2 :professionals\\#first_name ?t2_first_name .        }",
+  "results": {
+    "vars": [
+      "t1_date_of_treatment",
+      "t2_first_name"
+    ],
+    "rows": [
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-19T04:39:54",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Monte"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-15T20:25:34",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Domenica"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-08T05:26:23",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Vernice"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-01T04:14:46",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Karley"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-23T13:52:10",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Sigurd"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-11T04:23:15",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Vernice"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-10T11:45:58",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Sigurd"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-24T22:25:58",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Ruben"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-14T19:10:40",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Domenica"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-02-28T17:09:43",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Velva"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-16T10:27:36",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Monte"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-02-26T09:08:53",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Karley"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-04T20:33:43",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Monte"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-15T19:10:02",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Ruben"
+        }
+      },
+      {
+        "t1_date_of_treatment": {
+          "type": "literal",
+          "value": "2018-03-13T12:22:58",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "t2_first_name": {
+          "type": "literal",
+          "value": "Danny"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kg": "world_1",
+  "ttl": "dev_set_clean/materialized_triples/world_1.ttl",
+  "triples": 38148,
+  "distinct_subjects": 5302,
+  "distinct_objects": 16519,
+  "classes": 3,
+  "properties": 27,
+  "class_partitions": 3,
+  "property_partitions": 27,
+  "vocabularies": [
+    "http://valuenet/ontop/",
+    "http://valuenet/ontop/city#",
+    "http://valuenet/ontop/country#",
+    "http://valuenet/ontop/countrylanguage#",
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 427,
+  "question_version": 1,
+  "question": "What are the names of the nations with the 3 lowest populations?",
+  "query": "select ?t1_name where { ?t1 a :country . ?t1 :country\\#name ?t1_name . ?t1 :country\\#population ?t1_population .        }   order by asc (?t1_population) limit 1",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

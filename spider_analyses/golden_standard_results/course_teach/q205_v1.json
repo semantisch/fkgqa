@@ -1,0 +1,26 @@
+{
+  "kg": "course_teach",
+  "query_id": 205,
+  "question_version": 1,
+  "question": "List the names of teachers who have not been arranged to teach courses.",
+  "query": "select ?t1_name where { ?t1 a :teacher . ?t1 :teacher\\#name ?t1_name . ?t1 :teacher\\#teacher_id ?t1_teacher_id .     Filter not exists {{select ?t22_teacher_id where { ?t22 a :course_arrange . ?t22 :course_arrange\\#teacher_id ?t22_teacher_id .        }    } FILTER (?t1_teacher_id in (?t22_teacher_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Joseph Huts"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "John Deloor"
+        }
+      }
+    ]
+  }
+}

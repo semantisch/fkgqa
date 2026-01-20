@@ -1,0 +1,101 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:employee_hire_evaluation:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 2 ;
+    void:entities 2 ;
+    void:exampleResource <http://valuenet/ontop/employee/employee_id=1> ;
+    void:properties 4 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#name> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#city> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#employee_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#age> ;
+            void:triples 2 ] ;
+    void:triples 8 ;
+    void:vocabulary <http://valuenet/ontop/employee#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#employee_id> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#city> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard4.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#city> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard1.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/employee#employee_id> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard6.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#city> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard6.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#age> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard5.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#age> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard4.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#employee_id> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard7.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/employee#employee_id> ;
+    void:objectsTarget <urn:void:employee_hire_evaluation:shard4.ttl> ;
+    void:subjectsTarget <urn:void:employee_hire_evaluation:shard3.ttl> ;
+    void:triples 1 .
+

@@ -1,0 +1,193 @@
+{
+  "datasets": {
+    "battle_death": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 8,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "car_1": {
+      "minimal_rule_set_size": 6,
+      "optimal_solutions_count": 192,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 3,
+        "vertical": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "concert_singer": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 8,
+      "composition_first_solution": {
+        "semantic": 1,
+        "horizontal": 2
+      },
+      "note": "forbidden common rules applied"
+    },
+    "course_teach": {
+      "minimal_rule_set_size": 1,
+      "optimal_solutions_count": 3,
+      "composition_first_solution": {
+        "vertical": 1
+      },
+      "note": "forbidden rules disabled due to UNSAT"
+    },
+    "cre_Doc_Template_Mgt": {
+      "minimal_rule_set_size": 4,
+      "optimal_solutions_count": 32,
+      "composition_first_solution": {
+        "semantic": 3,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "dog_kennels": {
+      "minimal_rule_set_size": 5,
+      "optimal_solutions_count": 48,
+      "composition_first_solution": {
+        "horizontal": 4,
+        "semantic": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "employee_hire_evaluation": {
+      "minimal_rule_set_size": 4,
+      "optimal_solutions_count": 24,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 2
+      },
+      "note": "forbidden common rules applied"
+    },
+    "flight_2": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 8,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "museum_visit": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 12,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "network_1": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 12,
+      "composition_first_solution": {
+        "semantic": 3
+      },
+      "note": "forbidden common rules applied"
+    },
+    "orchestra": {
+      "minimal_rule_set_size": 4,
+      "optimal_solutions_count": 48,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 1,
+        "vertical": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "pets_1": {
+      "minimal_rule_set_size": 2,
+      "optimal_solutions_count": 4,
+      "composition_first_solution": {
+        "semantic": 2
+      },
+      "note": "forbidden common rules applied"
+    },
+    "poker_player": {
+      "minimal_rule_set_size": 2,
+      "optimal_solutions_count": 4,
+      "composition_first_solution": {
+        "semantic": 1,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "real_estate_properties": {
+      "minimal_rule_set_size": 2,
+      "optimal_solutions_count": 10,
+      "composition_first_solution": {
+        "semantic": 1,
+        "vertical": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "singer": {
+      "minimal_rule_set_size": 1,
+      "optimal_solutions_count": 3,
+      "composition_first_solution": {
+        "vertical": 1
+      },
+      "note": "forbidden rules disabled due to UNSAT"
+    },
+    "student_transcripts_tracking": {
+      "minimal_rule_set_size": 9,
+      "optimal_solutions_count": 4608,
+      "composition_first_solution": {
+        "horizontal": 7,
+        "semantic": 1,
+        "vertical": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "tvshow": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 8,
+      "composition_first_solution": {
+        "semantic": 2,
+        "horizontal": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "voter_1": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 12,
+      "composition_first_solution": {
+        "semantic": 2,
+        "vertical": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "world_1": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 18,
+      "composition_first_solution": {
+        "horizontal": 2,
+        "semantic": 1
+      },
+      "note": "forbidden common rules applied"
+    },
+    "wta_1": {
+      "minimal_rule_set_size": 3,
+      "optimal_solutions_count": 16,
+      "composition_first_solution": {
+        "semantic": 3
+      },
+      "note": "forbidden common rules applied"
+    }
+  },
+  "global": {
+    "datasets": 20,
+    "total_minimal_rule_set_size": 67,
+    "avg_minimal_rule_set_size": 3.35,
+    "total_optimal_solutions": 5078,
+    "composition_sum_first_solution": {
+      "vertical": 7,
+      "semantic": 33,
+      "horizontal": 27
+    }
+  }
+}

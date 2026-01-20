@@ -1,0 +1,67 @@
+@prefix ns1: <http://valuenet/ontop/highschooler#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/highschooler/id=1025> ns1:grade 12 ;
+    ns1:id 1025 ;
+    ns1:name "John" .
+
+<http://valuenet/ontop/highschooler/id=1101> ns1:grade 10 ;
+    ns1:id 1101 ;
+    ns1:name "Haley" .
+
+<http://valuenet/ontop/highschooler/id=1247> ns1:grade 11 ;
+    ns1:id 1247 ;
+    ns1:name "Alexis" .
+
+<http://valuenet/ontop/highschooler/id=1304> ns1:grade 12 ;
+    ns1:id 1304 ;
+    ns1:name "Jordan" .
+
+<http://valuenet/ontop/highschooler/id=1316> ns1:grade 11 ;
+    ns1:id 1316 ;
+    ns1:name "Austin" .
+
+<http://valuenet/ontop/highschooler/id=1381> ns1:grade 9 ;
+    ns1:id 1381 ;
+    ns1:name "Tiffany" .
+
+<http://valuenet/ontop/highschooler/id=1468> ns1:grade 10 ;
+    ns1:id 1468 ;
+    ns1:name "Kris" .
+
+<http://valuenet/ontop/highschooler/id=1501> ns1:grade 11 ;
+    ns1:id 1501 ;
+    ns1:name "Jessica" .
+
+<http://valuenet/ontop/highschooler/id=1510> ns1:grade 9 ;
+    ns1:id 1510 ;
+    ns1:name "Jordan" .
+
+<http://valuenet/ontop/highschooler/id=1641> ns1:grade 10 ;
+    ns1:id 1641 ;
+    ns1:name "Brittany" .
+
+<http://valuenet/ontop/highschooler/id=1661> ns1:grade 12 ;
+    ns1:id 1661 ;
+    ns1:name "Logan" .
+
+<http://valuenet/ontop/highschooler/id=1689> ns1:grade 9 ;
+    ns1:id 1689 ;
+    ns1:name "Gabriel" .
+
+<http://valuenet/ontop/highschooler/id=1709> ns1:grade 9 ;
+    ns1:id 1709 ;
+    ns1:name "Cassandra" .
+
+<http://valuenet/ontop/highschooler/id=1782> ns1:grade 10 ;
+    ns1:id 1782 ;
+    ns1:name "Andrew" .
+
+<http://valuenet/ontop/highschooler/id=1911> ns1:grade 11 ;
+    ns1:id 1911 ;
+    ns1:name "Gabriel" .
+
+<http://valuenet/ontop/highschooler/id=1934> ns1:grade 12 ;
+    ns1:id 1934 ;
+    ns1:name "Kyle" .
+

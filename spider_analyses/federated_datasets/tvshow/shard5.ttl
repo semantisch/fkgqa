@@ -1,0 +1,47 @@
+@prefix ns1: <http://valuenet/ontop/tv_series#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/tv_series/id=1> ns1:episode "A Love of a Lifetime" .
+
+<http://valuenet/ontop/tv_series/id=10> ns1:episode "Blowback" .
+
+<http://valuenet/ontop/tv_series/id=11> ns1:episode "Home By Another Way" .
+
+<http://valuenet/ontop/tv_series/id=12> ns1:episode "The Hanged Man" .
+
+<http://valuenet/ontop/tv_series/id=2> ns1:episode "Friendly Skies" .
+
+<http://valuenet/ontop/tv_series/id=3> ns1:episode "Game Three" .
+
+<http://valuenet/ontop/tv_series/id=4> ns1:episode "The Year of the Rabbit" .
+
+<http://valuenet/ontop/tv_series/id=5> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "October 22, 2007" ;
+    ns1:channel "714" ;
+    ns1:episode "The Legend of Dylan McCleen" ;
+    ns1:id 5e+00 ;
+    ns1:rating "3.8" ;
+    ns1:rating_share "2.4/6" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=714> ;
+    ns1:share 6e+00 ;
+    ns1:viewers_m "6.06" ;
+    ns1:weekly_rank 7.2e+01 .
+
+<http://valuenet/ontop/tv_series/id=6> ns1:episode "Keepers" .
+
+<http://valuenet/ontop/tv_series/id=7> ns1:episode "Double Down" .
+
+<http://valuenet/ontop/tv_series/id=8> ns1:episode "Winterland" .
+
+<http://valuenet/ontop/tv_series/id=9> a <http://valuenet/ontop/tv_series> ;
+    ns1:air_date "November 19, 2007" ;
+    ns1:channel "717" ;
+    ns1:episode "Emily" ;
+    ns1:id 9e+00 ;
+    ns1:rating "3.7" ;
+    ns1:rating_share "2.2/6" ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=717> ;
+    ns1:share 6e+00 ;
+    ns1:viewers_m "5.61" ;
+    ns1:weekly_rank 6.6e+01 .
+

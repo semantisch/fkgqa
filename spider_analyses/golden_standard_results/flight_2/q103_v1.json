@@ -1,0 +1,26 @@
+{
+  "kg": "flight_2",
+  "query_id": 103,
+  "question_version": 1,
+  "question": "What are airport names at City 'Aberdeen'?",
+  "query": "select ?t1_airportname where { ?t1 a :airports . ?t1 :airports\\#airportname ?t1_airportname . ?t1 :airports\\#city ?t1_city . FILTER(?t1_city = 'Aberdeen') .        }",
+  "results": {
+    "vars": [
+      "t1_airportname"
+    ],
+    "rows": [
+      {
+        "t1_airportname": {
+          "type": "literal",
+          "value": "Phillips AAF"
+        }
+      },
+      {
+        "t1_airportname": {
+          "type": "literal",
+          "value": "Municipal"
+        }
+      }
+    ]
+  }
+}

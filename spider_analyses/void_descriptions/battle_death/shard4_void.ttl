@@ -1,0 +1,17 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:battle_death:shard4.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 6 ;
+    void:distinctSubjects 13 ;
+    void:entities 13 ;
+    void:exampleResource <http://valuenet/ontop/death/id=8> ;
+    void:properties 1 ;
+    void:propertyPartition [ void:distinctObjects 6 ;
+            void:distinctSubjects 13 ;
+            void:property <http://valuenet/ontop/death#ref-caused_by_ship_id> ;
+            void:triples 13 ] ;
+    void:triples 13 ;
+    void:vocabulary <http://valuenet/ontop/death#> .
+

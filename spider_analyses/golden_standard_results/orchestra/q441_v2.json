@@ -1,0 +1,21 @@
+{
+  "kg": "orchestra",
+  "query_id": 441,
+  "question_version": 2,
+  "question": "Count the number of different nationalities of conductors.",
+  "query": "select distinct (count(distinct ?t1_nationality) as ?aggregation_t1_nationality_4 ) where { ?t1 a :conductor . ?t1 :conductor\\#nationality ?t1_nationality .        }",
+  "results": {
+    "vars": [
+      "aggregation_t1_nationality_4"
+    ],
+    "rows": [
+      {
+        "aggregation_t1_nationality_4": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

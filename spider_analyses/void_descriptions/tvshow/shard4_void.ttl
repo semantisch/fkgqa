@@ -1,0 +1,183 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:tvshow:shard4.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/tv_channel> ;
+            void:distinctObjects 46 ;
+            void:distinctSubjects 15 ;
+            void:properties 10 ;
+            void:propertyPartition [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#id> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 15 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#series_name> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#pixel_aspect_ratio_par> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#country> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#pay_per_view_ppv> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#content> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#high_definition_tv> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#language> ;
+                    void:triples 15 ],
+                [ void:distinctObjects 4 ;
+                    void:distinctSubjects 15 ;
+                    void:property <http://valuenet/ontop/tv_channel#package_option> ;
+                    void:triples 15 ] ;
+            void:triples 150 ],
+        [ void:class <http://valuenet/ontop/tv_series> ;
+            void:distinctObjects 18 ;
+            void:distinctSubjects 2 ;
+            void:properties 10 ;
+            void:propertyPartition [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#weekly_rank> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#viewers_m> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#rating> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#ref-channel> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#air_date> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#share> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#rating_share> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 2 ;
+                    void:property rdf:type ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/tv_series#channel> ;
+                    void:triples 2 ] ;
+            void:triples 20 ] ;
+    void:classes 2 ;
+    void:distinctObjects 62 ;
+    void:distinctSubjects 17 ;
+    void:entities 17 ;
+    void:exampleResource <http://valuenet/ontop/tv_channel/id=714> ;
+    void:properties 19 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#pay_per_view_ppv> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 17 ;
+            void:property rdf:type ;
+            void:triples 17 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#language> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#rating_share> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#air_date> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#weekly_rank> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#high_definition_tv> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#channel> ;
+            void:triples 2 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#content> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#rating> ;
+            void:triples 2 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#share> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#viewers_m> ;
+            void:triples 2 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#country> ;
+            void:triples 15 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#pixel_aspect_ratio_par> ;
+            void:triples 15 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#id> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#ref-channel> ;
+            void:triples 2 ],
+        [ void:distinctObjects 4 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#package_option> ;
+            void:triples 15 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/tv_series#id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 15 ;
+            void:distinctSubjects 15 ;
+            void:property <http://valuenet/ontop/tv_channel#series_name> ;
+            void:triples 15 ] ;
+    void:triples 170 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/tv_channel#>,
+        <http://valuenet/ontop/tv_series#>,
+        rdf: .
+

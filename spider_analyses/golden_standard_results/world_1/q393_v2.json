@@ -1,0 +1,21 @@
+{
+  "kg": "world_1",
+  "query_id": 393,
+  "question_version": 2,
+  "question": "How many official languages are spoken in Afghanistan?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :country . ?t2 a :countrylanguage . ?t2 :countrylanguage\\#ref-countrycode ?t1 .  ?t1 :country\\#name ?t1_name . ?t2 :countrylanguage\\#isofficial ?t2_isofficial . FILTER(?t1_name = 'Afghanistan' && ?t2_isofficial = 'T') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "dog_kennels",
+  "query_id": 511,
+  "question_version": 1,
+  "question": "How many dogs have an age below the average?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :dogs . ?t1 :dogs\\#age ?t1_age . FILTER(?t1_age < ?aggregation_t22_age_5) .       {select (avg( ?t22_age) as ?aggregation_t22_age_5 ) where { ?t22 a :dogs . ?t22 :dogs\\#age ?t22_age .        }    } }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "9",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

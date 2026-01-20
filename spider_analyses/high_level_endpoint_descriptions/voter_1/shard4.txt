@@ -1,0 +1,1 @@
+A reference mapping of U.S. telephone area codes to their corresponding states.

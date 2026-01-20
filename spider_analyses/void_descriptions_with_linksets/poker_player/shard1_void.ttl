@@ -1,0 +1,109 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:poker_player:shard1.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/poker_player> ;
+            void:distinctObjects 7 ;
+            void:distinctSubjects 1 ;
+            void:properties 7 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#best_finish> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property rdf:type ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#money_rank> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#final_table_made> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#poker_player_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#people_id> ;
+                    void:triples 1 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 1 ;
+                    void:property <http://valuenet/ontop/poker_player#earnings> ;
+                    void:triples 1 ] ;
+            void:triples 7 ] ;
+    void:classes 1 ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 1 ;
+    void:entities 1 ;
+    void:exampleResource <http://valuenet/ontop/poker_player/poker_player_id=5> ;
+    void:properties 7 ;
+    void:propertyPartition [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property rdf:type ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#poker_player_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#best_finish> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#money_rank> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#earnings> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#people_id> ;
+            void:triples 1 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 1 ;
+            void:property <http://valuenet/ontop/poker_player#final_table_made> ;
+            void:triples 1 ] ;
+    void:triples 7 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/poker_player#>,
+        rdf: .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/poker_player#poker_player_id> ;
+    void:objectsTarget <urn:void:poker_player:shard3.ttl> ;
+    void:subjectsTarget <urn:void:poker_player:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:poker_player:shard3.ttl> ;
+    void:subjectsTarget <urn:void:poker_player:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <urn:void:poker_player:shard2.ttl> ;
+    void:subjectsTarget <urn:void:poker_player:shard1.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/poker_player#people_id> ;
+    void:objectsTarget <urn:void:poker_player:shard3.ttl> ;
+    void:subjectsTarget <urn:void:poker_player:shard1.ttl> ;
+    void:triples 1 .
+

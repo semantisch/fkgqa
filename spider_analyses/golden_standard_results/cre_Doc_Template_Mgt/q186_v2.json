@@ -1,0 +1,42 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 186,
+  "question_version": 2,
+  "question": "What are the ids of documents that have 2 or more paragraphs?",
+  "query": "select ?t1_document_id where { ?t1 a :paragraphs . ?t1 :paragraphs\\#document_id ?t1_document_id .        } group by ?t1_document_id   having(count( *)  >= 2)",
+  "results": {
+    "vars": [
+      "t1_document_id"
+    ],
+    "rows": [
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "2394",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "651512",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "80",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_document_id": {
+          "type": "literal",
+          "value": "16514113",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

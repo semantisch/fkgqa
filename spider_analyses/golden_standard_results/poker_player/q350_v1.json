@@ -1,0 +1,21 @@
+{
+  "kg": "poker_player",
+  "query_id": 350,
+  "question_version": 1,
+  "question": "What is the money rank of the tallest poker player?",
+  "query": "select ?t1_money_rank where { ?t1 a :poker_player . ?t2 a :people . ?t1 :poker_player\\#ref-people_id ?t2 .  ?t1 :poker_player\\#money_rank ?t1_money_rank . ?t2 :people\\#height ?t2_height .        }   order by desc (?t2_height) limit 1",
+  "results": {
+    "vars": [
+      "t1_money_rank"
+    ],
+    "rows": [
+      {
+        "t1_money_rank": {
+          "type": "literal",
+          "value": "68.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        }
+      }
+    ]
+  }
+}

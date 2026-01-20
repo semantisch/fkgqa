@@ -1,0 +1,21 @@
+{
+  "kg": "flight_2",
+  "query_id": 111,
+  "question_version": 2,
+  "question": "Count the number of United Airlines flights that arrive in Aberdeen.",
+  "query": "SELECT (count( *) as ?aggregation_all) WHERE { ?T1 a :airlines . ?T13 a :flights . ?T1 :airlines\\#ref-uid ?T13 .  ?T2 :airports\\#city ?T2_city . ?T1 :airlines\\#airline ?T1_airline . ?T2 a :airports . ?T13 :flights\\#ref-destairport ?T2 .  ?T2 :airports\\#city ?T2_city . ?T1 :airlines\\#airline ?T1_airline . FILTER(?T2_city = 'Aberdeen' && ?T1_airline = 'United Airlines') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

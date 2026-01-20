@@ -1,0 +1,123 @@
+@prefix ns1: <http://valuenet/ontop/cartoon#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/cartoon/id=1> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "700" ;
+    ns1:directed_by "Ben Jones" ;
+    ns1:id 1e+00 ;
+    ns1:original_air_date "November14,2008" ;
+    ns1:production_code 1.01e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=700> ;
+    ns1:title "The Rise of the Blue Beetle!" ;
+    ns1:written_by "Michael Jelenic" .
+
+<http://valuenet/ontop/cartoon/id=10> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "728" ;
+    ns1:directed_by "Ben Jones" ;
+    ns1:id 1e+01 ;
+    ns1:original_air_date "February6,2009" ;
+    ns1:production_code 1.1e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=728> ;
+    ns1:title "The Eyes of Despero!" ;
+    ns1:written_by "J. M. DeMatteis" .
+
+<http://valuenet/ontop/cartoon/id=11> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "700" ;
+    ns1:directed_by "Brandon Vietti" ;
+    ns1:id 1.1e+01 ;
+    ns1:original_air_date "February20,2009" ;
+    ns1:production_code 1.11e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=700> ;
+    ns1:title "Return of the Fearsome Fangs!" ;
+    ns1:written_by "Todd Casey" .
+
+<http://valuenet/ontop/cartoon/id=12> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "707" ;
+    ns1:directed_by "Michael Chang" ;
+    ns1:id 1.2e+01 ;
+    ns1:original_air_date "February27,2009" ;
+    ns1:production_code 1.12e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=707> ;
+    ns1:title "Deep Cover for Batman!" ;
+    ns1:written_by "Joseph Kuhr" .
+
+<http://valuenet/ontop/cartoon/id=2> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "701" ;
+    ns1:directed_by "Brandon Vietti" ;
+    ns1:id 2e+00 ;
+    ns1:original_air_date "November21,2008" ;
+    ns1:production_code 1.02e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=701> ;
+    ns1:title "Terror on Dinosaur Island!" ;
+    ns1:written_by "Steven Melching" .
+
+<http://valuenet/ontop/cartoon/id=3> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "703" ;
+    ns1:directed_by "Michael Chang" ;
+    ns1:id 3e+00 ;
+    ns1:original_air_date "December5,2008" ;
+    ns1:production_code 1.03e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=703> ;
+    ns1:title "Evil Under the Sea!" ;
+    ns1:written_by "Joseph Kuhr" .
+
+<http://valuenet/ontop/cartoon/id=4> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "704" ;
+    ns1:directed_by "Ben Jones" ;
+    ns1:id 4e+00 ;
+    ns1:original_air_date "January2,2009" ;
+    ns1:production_code 1.04e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=704> ;
+    ns1:title "Day of the Dark Knight!" ;
+    ns1:written_by "J. M. DeMatteis" .
+
+<http://valuenet/ontop/cartoon/id=5> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "705" ;
+    ns1:directed_by "Brandon Vietti" ;
+    ns1:id 5e+00 ;
+    ns1:original_air_date "December12,2008" ;
+    ns1:production_code 1.05e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=705> ;
+    ns1:title "Invasion of the Secret Santas!" ;
+    ns1:written_by "Adam Beechen" .
+
+<http://valuenet/ontop/cartoon/id=6> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "706" ;
+    ns1:directed_by "Michael Chang" ;
+    ns1:id 6e+00 ;
+    ns1:original_air_date "January9,2009" ;
+    ns1:production_code 1.06e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=706> ;
+    ns1:title "Enter the Outsiders!" ;
+    ns1:written_by "Todd Casey" .
+
+<http://valuenet/ontop/cartoon/id=7> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "707" ;
+    ns1:directed_by "Ben Jones" ;
+    ns1:id 7e+00 ;
+    ns1:original_air_date "January16,2009" ;
+    ns1:production_code 1.07e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=707> ;
+    ns1:title "Dawn of the Dead Man!" ;
+    ns1:written_by "Steven Melching" .
+
+<http://valuenet/ontop/cartoon/id=8> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "708" ;
+    ns1:directed_by "Brandon Vietti" ;
+    ns1:id 8e+00 ;
+    ns1:original_air_date "January23,2009" ;
+    ns1:production_code 1.08e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=708> ;
+    ns1:title "Fall of the Blue Beetle!" ;
+    ns1:written_by "James Krieg" .
+
+<http://valuenet/ontop/cartoon/id=9> a <http://valuenet/ontop/cartoon> ;
+    ns1:channel "707" ;
+    ns1:directed_by "Michael Chang" ;
+    ns1:id 9e+00 ;
+    ns1:original_air_date "January30,2009" ;
+    ns1:production_code 1.09e+02 ;
+    ns1:ref-channel <http://valuenet/ontop/tv_channel/id=707> ;
+    ns1:title "Journey to the Center of the Bat!" ;
+    ns1:written_by "Matt Wayne" .
+

@@ -1,0 +1,771 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:car_1:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 1524 ;
+    void:distinctSubjects 441 ;
+    void:entities 441 ;
+    void:exampleResource <http://valuenet/ontop/cars_data/id=311> ;
+    void:properties 17 ;
+    void:propertyPartition [ void:distinctObjects 94 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#horsepower> ;
+            void:triples 406 ],
+        [ void:distinctObjects 13 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#year> ;
+            void:triples 406 ],
+        [ void:distinctObjects 5 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#cylinders> ;
+            void:triples 406 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#model> ;
+            void:triples 33 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#continent> ;
+            void:triples 2 ],
+        [ void:distinctObjects 83 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#edispl> ;
+            void:triples 406 ],
+        [ void:distinctObjects 1 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#ref-continent> ;
+            void:triples 2 ],
+        [ void:distinctObjects 356 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#weight> ;
+            void:triples 406 ],
+        [ void:distinctObjects 406 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#ref-id> ;
+            void:triples 406 ],
+        [ void:distinctObjects 33 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#makeid> ;
+            void:triples 33 ],
+        [ void:distinctObjects 32 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#make> ;
+            void:triples 33 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#countryname> ;
+            void:triples 2 ],
+        [ void:distinctObjects 130 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#mpg> ;
+            void:triples 406 ],
+        [ void:distinctObjects 17 ;
+            void:distinctSubjects 33 ;
+            void:property <http://valuenet/ontop/car_names#ref-model> ;
+            void:triples 33 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/countries#countryid> ;
+            void:triples 2 ],
+        [ void:distinctObjects 96 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#accelerate> ;
+            void:triples 406 ],
+        [ void:distinctObjects 406 ;
+            void:distinctSubjects 406 ;
+            void:property <http://valuenet/ontop/cars_data#id> ;
+            void:triples 406 ] ;
+    void:triples 3794 ;
+    void:vocabulary <http://valuenet/ontop/car_names#>,
+        <http://valuenet/ontop/cars_data#>,
+        <http://valuenet/ontop/countries#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 22 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 22 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 196 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 196 .
+
+[] a void:Linkset ;
+    void:distinctObjects 11 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 33 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 33 .
+
+[] a void:Linkset ;
+    void:distinctObjects 64 ;
+    void:distinctSubjects 64 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 64 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 210 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 210 .
+
+[] a void:Linkset ;
+    void:distinctObjects 49 ;
+    void:distinctSubjects 49 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 49 .
+
+[] a void:Linkset ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 33 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 33 .
+
+[] a void:Linkset ;
+    void:distinctObjects 40 ;
+    void:distinctSubjects 40 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 40 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#makeid> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 210 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 210 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 23 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 23 .
+
+[] a void:Linkset ;
+    void:distinctObjects 40 ;
+    void:distinctSubjects 40 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 40 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 406 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 406 .
+
+[] a void:Linkset ;
+    void:distinctObjects 50 ;
+    void:distinctSubjects 50 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 50 .
+
+[] a void:Linkset ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 32 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 32 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 55 ;
+    void:distinctSubjects 55 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 55 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 13 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 13 .
+
+[] a void:Linkset ;
+    void:distinctObjects 12 ;
+    void:distinctSubjects 35 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 35 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 33 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 33 .
+
+[] a void:Linkset ;
+    void:distinctObjects 42 ;
+    void:distinctSubjects 42 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 42 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 12 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 49 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 49 .
+
+[] a void:Linkset ;
+    void:distinctObjects 12 ;
+    void:distinctSubjects 26 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 26 .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 29 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 29 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 38 ;
+    void:distinctSubjects 38 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 38 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 23 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 23 .
+
+[] a void:Linkset ;
+    void:distinctObjects 37 ;
+    void:distinctSubjects 37 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 37 .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 29 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 29 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 11 ;
+    void:distinctSubjects 25 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 25 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 322 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 322 .
+
+[] a void:Linkset ;
+    void:distinctObjects 39 ;
+    void:distinctSubjects 39 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 39 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 36 ;
+    void:distinctSubjects 36 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 36 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 42 ;
+    void:distinctSubjects 42 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 42 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 3 ;
+    void:distinctSubjects 3 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 3 .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 29 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 29 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 1 .
+
+[] a void:Linkset ;
+    void:distinctObjects 34 ;
+    void:distinctSubjects 34 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 34 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 210 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard10.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 210 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 5 ;
+    void:distinctSubjects 406 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#cylinders> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 406 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 23 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 23 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 7 ;
+    void:distinctSubjects 23 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 23 .
+
+[] a void:Linkset ;
+    void:distinctObjects 406 ;
+    void:distinctSubjects 406 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 406 .
+
+[] a void:Linkset ;
+    void:distinctObjects 44 ;
+    void:distinctSubjects 44 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 44 .
+
+[] a void:Linkset ;
+    void:distinctObjects 44 ;
+    void:distinctSubjects 44 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 44 .
+
+[] a void:Linkset ;
+    void:distinctObjects 15 ;
+    void:distinctSubjects 122 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 122 .
+
+[] a void:Linkset ;
+    void:distinctObjects 14 ;
+    void:distinctSubjects 30 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#ref-model> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 30 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#make> ;
+    void:objectsTarget <urn:void:car_1:shard1.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 17 ;
+    void:distinctSubjects 33 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 33 .
+
+[] a void:Linkset ;
+    void:distinctObjects 38 ;
+    void:distinctSubjects 38 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard9.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 38 .
+
+[] a void:Linkset ;
+    void:distinctObjects 4 ;
+    void:distinctSubjects 4 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#makeid> ;
+    void:objectsTarget <urn:void:car_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 4 .
+
+[] a void:Linkset ;
+    void:distinctObjects 9 ;
+    void:distinctSubjects 38 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#horsepower> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 38 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#continent> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#ref-continent> ;
+    void:objectsTarget <urn:void:car_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 2 ;
+    void:distinctSubjects 2 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 2 .
+
+[] a void:Linkset ;
+    void:distinctObjects 16 ;
+    void:distinctSubjects 32 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 32 .
+
+[] a void:Linkset ;
+    void:distinctObjects 47 ;
+    void:distinctSubjects 47 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#id> ;
+    void:objectsTarget <urn:void:car_1:shard4.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 47 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 23 ;
+    void:linkPredicate <http://valuenet/ontop/car_names#model> ;
+    void:objectsTarget <urn:void:car_1:shard2.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 23 .
+
+[] a void:Linkset ;
+    void:distinctObjects 39 ;
+    void:distinctSubjects 39 ;
+    void:linkPredicate <http://valuenet/ontop/cars_data#ref-id> ;
+    void:objectsTarget <urn:void:car_1:shard8.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 39 .
+
+[] a void:Linkset ;
+    void:distinctObjects 1 ;
+    void:distinctSubjects 1 ;
+    void:linkPredicate <http://valuenet/ontop/countries#countryid> ;
+    void:objectsTarget <urn:void:car_1:shard7.ttl> ;
+    void:subjectsTarget <urn:void:car_1:shard6.ttl> ;
+    void:triples 1 .
+

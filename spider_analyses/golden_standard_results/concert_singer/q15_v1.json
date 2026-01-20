@@ -1,0 +1,38 @@
+{
+  "kg": "concert_singer",
+  "query_id": 15,
+  "question_version": 1,
+  "question": "Show the stadium names without any concert.",
+  "query": "select ?t1_name where { ?t1 a :stadium . ?t1 :stadium\\#name ?t1_name . ?t1 :stadium\\#stadium_id ?t1_stadium_id .     Filter not exists {{select ?t22_stadium_id where { ?t22 a :concert . ?t22 :concert\\#stadium_id ?t22_stadium_id .        }    } FILTER (?t1_stadium_id in (?t22_stadium_id))}  }",
+  "results": {
+    "vars": [
+      "t1_name"
+    ],
+    "rows": [
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Bayview Stadium"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Hampden Park"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Forthbank Stadium"
+        }
+      },
+      {
+        "t1_name": {
+          "type": "literal",
+          "value": "Gayfield Park"
+        }
+      }
+    ]
+  }
+}

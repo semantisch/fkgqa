@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 423,
+  "question_version": 1,
+  "question": "Find the government form name and total population for each government form whose average life expectancy is longer than 72.",
+  "query": "SELECT (sum( ?T1_population) as ?aggregation_T1_population_186 ) ?T1_governmentform WHERE { ?T1 a :country . ?T1 :country\\#population ?T1_population . ?T1 :country\\#governmentform ?T1_governmentform . ?T1 :country\\#lifeexpectancy ?T1_lifeexpectancy .        } GROUP BY ?T1_governmentform   HAVING(avg( ?T1_lifeexpectancy)  > 72)",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

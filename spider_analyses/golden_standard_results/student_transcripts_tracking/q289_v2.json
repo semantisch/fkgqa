@@ -1,0 +1,74 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 289,
+  "question_version": 2,
+  "question": "What are the names of all courses that have some students enrolled?",
+  "query": "select distinct ?t1_course_name where { ?t1 a :courses . ?t2 a :student_enrolment_courses . ?t2 :student_enrolment_courses\\#ref-course_id ?t1 .  ?t1 :courses\\#course_name ?t1_course_name . ?t1 :courses\\#course_id ?t1_course_id .        }",
+  "results": {
+    "vars": [
+      "t1_course_name"
+    ],
+    "rows": [
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "math"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "os"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "en"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "la"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "nlp"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "ml"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "ai"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "db"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "rs"
+        }
+      },
+      {
+        "t1_course_name": {
+          "type": "literal",
+          "value": "pl"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kg": "employee_hire_evaluation",
+  "query_id": 134,
+  "question_version": 1,
+  "question": "Find the manager name and district of the shop whose number of products is the largest.",
+  "query": "select ?t1_manager_name ?t1_district where { ?t1 a :shop . ?t1 :shop\\#manager_name ?t1_manager_name . ?t1 :shop\\#district ?t1_district . ?t1 :shop\\#number_products ?t1_number_products .        }   order by desc (?t1_number_products) limit 1",
+  "results": {
+    "vars": [
+      "t1_manager_name",
+      "t1_district"
+    ],
+    "rows": [
+      {
+        "t1_manager_name": {
+          "type": "literal",
+          "value": "Ilkka M\u00e4kel\u00e4"
+        },
+        "t1_district": {
+          "type": "literal",
+          "value": "Lahden Stadion"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 277,
+  "question_version": 2,
+  "question": "How many degrees does the engineering department have?",
+  "query": "select (count( *) as ?aggregation_all) where { ?t1 a :degree_programs . ?t2 a :departments . ?t1 :degree_programs\\#ref-department_id ?t2 .  ?t2 :departments\\#department_name ?t2_department_name . FILTER(?t2_department_name = 'engineer') .        }",
+  "results": {
+    "vars": [
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

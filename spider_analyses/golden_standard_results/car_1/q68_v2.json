@@ -1,0 +1,25 @@
+{
+  "kg": "car_1",
+  "query_id": 68,
+  "question_version": 2,
+  "question": "What is the largest amount of horsepower for the models with 3 cylinders and what make is it?",
+  "query": "select ?t1_horsepower ?t2_make where { ?t1 a :cars_data . ?t2 a :car_names . ?t1 :cars_data\\#ref-id ?t2 .  ?t1 :cars_data\\#horsepower ?t1_horsepower . ?t2 :car_names\\#make ?t2_make . ?t1 :cars_data\\#horsepower ?t1_horsepower . ?t1 :cars_data\\#cylinders ?t1_cylinders . FILTER(?t1_cylinders = 3) .        }   order by desc (?t1_horsepower) limit 1",
+  "results": {
+    "vars": [
+      "t1_horsepower",
+      "t2_make"
+    ],
+    "rows": [
+      {
+        "t1_horsepower": {
+          "type": "literal",
+          "value": "97"
+        },
+        "t2_make": {
+          "type": "literal",
+          "value": "mazda rx2 coupe"
+        }
+      }
+    ]
+  }
+}

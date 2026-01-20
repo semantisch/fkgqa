@@ -1,0 +1,192 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:student_transcripts_tracking:shard1.ttl> a void:Dataset ;
+    void:classPartition [ void:class <http://valuenet/ontop/students> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/semesters> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/courses> ;
+            void:distinctObjects 5 ;
+            void:distinctSubjects 15 ;
+            void:properties 3 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/courses#course_id> ;
+                    void:triples 2 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 2 ;
+                    void:property <http://valuenet/ontop/courses#course_description> ;
+                    void:triples 2 ] ;
+            void:triples 19 ],
+        [ void:class <http://valuenet/ontop/student_enrolment> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/sections> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/transcript_contents> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/student_enrolment_courses> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/departments> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/transcripts> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ],
+        [ void:class <http://valuenet/ontop/addresses> ;
+            void:distinctObjects 21 ;
+            void:distinctSubjects 15 ;
+            void:properties 8 ;
+            void:propertyPartition [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#line_1> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#address_id> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#line_2> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#country> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#city> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 3 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#zip_postcode> ;
+                    void:triples 3 ],
+                [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ],
+                [ void:distinctObjects 2 ;
+                    void:distinctSubjects 3 ;
+                    void:property <http://valuenet/ontop/addresses#state_province_county> ;
+                    void:triples 3 ] ;
+            void:triples 36 ],
+        [ void:class <http://valuenet/ontop/degree_programs> ;
+            void:distinctObjects 1 ;
+            void:distinctSubjects 15 ;
+            void:properties 1 ;
+            void:propertyPartition [ void:distinctObjects 1 ;
+                    void:distinctSubjects 15 ;
+                    void:property rdf:type ;
+                    void:triples 15 ] ;
+            void:triples 15 ] ;
+    void:classes 11 ;
+    void:distinctObjects 35 ;
+    void:distinctSubjects 165 ;
+    void:entities 165 ;
+    void:exampleResource <http://valuenet/ontop/addresses/address_id=15> ;
+    void:properties 10 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/courses#course_description> ;
+            void:triples 2 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#city> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#state_province_county> ;
+            void:triples 3 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/courses#course_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#line_1> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#address_id> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#zip_postcode> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#country> ;
+            void:triples 3 ],
+        [ void:distinctObjects 3 ;
+            void:distinctSubjects 3 ;
+            void:property <http://valuenet/ontop/addresses#line_2> ;
+            void:triples 3 ],
+        [ void:distinctObjects 11 ;
+            void:distinctSubjects 165 ;
+            void:property rdf:type ;
+            void:triples 165 ] ;
+    void:triples 190 ;
+    void:vocabulary <http://valuenet/ontop/>,
+        <http://valuenet/ontop/addresses#>,
+        <http://valuenet/ontop/courses#>,
+        rdf: .
+

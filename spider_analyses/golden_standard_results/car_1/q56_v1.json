@@ -1,0 +1,26 @@
+{
+  "kg": "car_1",
+  "query_id": 56,
+  "question_version": 1,
+  "question": "Which of the countries has the most car makers? List the country name.",
+  "query": "select ?t1_countryname (count( *) as ?aggregation_all) where { ?t1 a :countries . ?t2 a :car_makers . ?t2 :car_makers\\#ref-country ?t1 .  ?t1 :countries\\#countryname ?t1_countryname . ?t1 :countries\\#countryid ?t1_countryid .        } group by ?t1_countryname  order by desc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_countryname",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_countryname": {
+          "type": "literal",
+          "value": "japan"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "6",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

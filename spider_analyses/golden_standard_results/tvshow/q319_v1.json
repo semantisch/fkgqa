@@ -1,0 +1,26 @@
+{
+  "kg": "tvshow",
+  "query_id": 319,
+  "question_version": 1,
+  "question": "List the language used least number of TV Channel. List language and number of TV Channel.",
+  "query": "select ?t1_language (count( *) as ?aggregation_all)  where { ?t1 a :tv_channel . ?t1 :tv_channel\\#language ?t1_language .        } group by ?t1_language  order by asc (?aggregation_all) limit 1",
+  "results": {
+    "vars": [
+      "t1_language",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_language": {
+          "type": "literal",
+          "value": "English"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "kg": "car_1",
+  "query_id": 57,
+  "question_version": 2,
+  "question": "What is the number of car models that are produced by each maker and what is the id and full name of each maker?",
+  "query": "SELECT (count( *) as ?aggregation_all) ?T2_fullname WHERE { ?T1 a :model_list . ?T2 a :car_makers . ?T1 :model_list\\#ref-maker ?T2 .  ?T2 :car_makers\\#fullname ?T2_fullname .        } GROUP BY ?T2_fullname",
+  "results": {
+    "vars": [
+      "aggregation_all",
+      "T2_fullname"
+    ],
+    "rows": [
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "American Motor Company"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Volkswagen"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "BMW"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "5",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "General Motors"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "3",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Ford Motor Company"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Chrysler"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Citroen"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Nissan Motors"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Fiat"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Datsun"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Honda"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Mazda"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Daimler Benz"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Opel"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Peugeaut"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Renault"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Saab"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Subaru"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "2",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Toyota"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Triumph"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Volvo"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Kia Motors"
+        }
+      },
+      {
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "T2_fullname": {
+          "type": "literal",
+          "value": "Hyundai"
+        }
+      }
+    ]
+  }
+}

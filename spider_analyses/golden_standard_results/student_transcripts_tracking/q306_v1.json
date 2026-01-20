@@ -1,0 +1,104 @@
+{
+  "kg": "student_transcripts_tracking",
+  "query_id": 306,
+  "question_version": 1,
+  "question": "List all the student details in reversed lexicographical order.",
+  "query": "select ?t1_other_student_details where { ?t1 a :students . ?t1 :students\\#other_student_details ?t1_other_student_details . ?t1 :students\\#other_student_details ?t1_other_student_details .        }  order by desc (?t1_other_student_details)",
+  "results": {
+    "vars": [
+      "t1_other_student_details"
+    ],
+    "rows": [
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "voluptatem"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "rerum"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "quia"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "qui"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "omnis"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "omnis"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "non"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "nesciunt"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "laborum"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "facilis"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "et"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "dolorum"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "autem"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "atque"
+        }
+      },
+      {
+        "t1_other_student_details": {
+          "type": "literal",
+          "value": "assumenda"
+        }
+      }
+    ]
+  }
+}

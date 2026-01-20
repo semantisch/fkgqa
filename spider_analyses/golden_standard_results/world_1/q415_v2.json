@@ -1,0 +1,8 @@
+{
+  "kg": "world_1",
+  "query_id": 415,
+  "question_version": 2,
+  "question": "Give the country codes for countries in which people speak langauges that are not English.",
+  "query": "select distinct ?t1_countrycode where { ?t1 a :countrylanguage . ?t1 :countrylanguage\\#countrycode ?t1_countrycode . ?t1 :countrylanguage\\#language ?t1_language . FILTER(?t1_language != 'English') .        }",
+  "error": "Expected SelectQuery, found 'PREFIX'  (at char 34), (line:2, col:1)"
+}

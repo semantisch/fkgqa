@@ -1,0 +1,29 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:employee_hire_evaluation:shard3.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 2 ;
+    void:entities 2 ;
+    void:exampleResource <http://valuenet/ontop/employee/employee_id=1> ;
+    void:properties 4 ;
+    void:propertyPartition [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#name> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#city> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#employee_id> ;
+            void:triples 2 ],
+        [ void:distinctObjects 2 ;
+            void:distinctSubjects 2 ;
+            void:property <http://valuenet/ontop/employee#age> ;
+            void:triples 2 ] ;
+    void:triples 8 ;
+    void:vocabulary <http://valuenet/ontop/employee#> .
+

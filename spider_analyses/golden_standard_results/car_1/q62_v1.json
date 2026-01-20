@@ -1,0 +1,21 @@
+{
+  "kg": "car_1",
+  "query_id": 62,
+  "question_version": 1,
+  "question": "What is the smallest weight of the car produced with 8 cylinders on 1974 ?",
+  "query": "select ?t1_weight where { ?t1 a :cars_data . ?t1 :cars_data\\#weight ?t1_weight . ?t1 :cars_data\\#weight ?t1_weight . ?t1 :cars_data\\#cylinders ?t1_cylinders . ?t1 :cars_data\\#year ?t1_year . FILTER(?t1_cylinders = 4 && ?t1_year = 1974) .        }   order by asc (?t1_weight) limit 1",
+  "results": {
+    "vars": [
+      "t1_weight"
+    ],
+    "rows": [
+      {
+        "t1_weight": {
+          "type": "literal",
+          "value": "1649",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

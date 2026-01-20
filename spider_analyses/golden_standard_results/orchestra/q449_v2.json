@@ -1,0 +1,13 @@
+{
+  "kg": "orchestra",
+  "query_id": 449,
+  "question_version": 2,
+  "question": "What are the major record formats of orchestras, sorted by their frequency?",
+  "query": "select ?t1_major_record_format where { ?t1 a :orchestra . \n    ?t13 a :performance . \n    ?t13 :performance\\#ref-orchestra_id ?t1 . \n    ?t1 :orchestra\\#major_record_format ?t1_major_record_format .       \n} group by ?t1_major_record_format \norder by asc (count( *))",
+  "results": {
+    "vars": [
+      "t1_major_record_format"
+    ],
+    "rows": []
+  }
+}

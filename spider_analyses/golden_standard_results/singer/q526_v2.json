@@ -1,0 +1,103 @@
+{
+  "kg": "singer",
+  "query_id": 526,
+  "question_version": 2,
+  "question": "What are the birth years and citizenships of the singers?",
+  "query": "select ?t1_birth_year ?t1_citizenship where { ?t1 a :singer . ?t1 :singer\\#birth_year ?t1_birth_year . ?t1 :singer\\#citizenship ?t1_citizenship .        }",
+  "results": {
+    "vars": [
+      "t1_birth_year",
+      "t1_citizenship"
+    ],
+    "rows": [
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1944.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "France"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1948.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1949.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1942.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Chile"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1940.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1953.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Australia"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1962.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "Germany"
+        }
+      },
+      {
+        "t1_birth_year": {
+          "type": "literal",
+          "value": "1961.0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#double"
+        },
+        "t1_citizenship": {
+          "type": "literal",
+          "value": "United States"
+        }
+      }
+    ]
+  }
+}

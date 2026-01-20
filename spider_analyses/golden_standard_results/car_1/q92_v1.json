@@ -1,0 +1,13 @@
+{
+  "kg": "car_1",
+  "query_id": 92,
+  "question_version": 1,
+  "question": "What are the ids and names of all countries that either have more than 3 car makers or produce fiat model ?",
+  "query": "select ?t1_country where { ?t1 a :airlines . ?t1 :airlines\\#country ?t1_country . ?t1 :airlines\\#airline ?t1_airline . FILTER(?t1_airline = 'JetBlue Airways') .        }",
+  "results": {
+    "vars": [
+      "t1_country"
+    ],
+    "rows": []
+  }
+}

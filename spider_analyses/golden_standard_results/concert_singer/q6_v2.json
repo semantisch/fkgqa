@@ -1,0 +1,48 @@
+{
+  "kg": "concert_singer",
+  "query_id": 6,
+  "question_version": 2,
+  "question": "How many singers are from each country?",
+  "query": "select ?t1_country (count( *) as ?aggregation_all) where { ?t1 a :singer . ?t1 :singer\\#country ?t1_country .        } group by ?t1_country",
+  "results": {
+    "vars": [
+      "t1_country",
+      "aggregation_all"
+    ],
+    "rows": [
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "Netherlands"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "United States"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "t1_country": {
+          "type": "literal",
+          "value": "France"
+        },
+        "aggregation_all": {
+          "type": "literal",
+          "value": "4",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

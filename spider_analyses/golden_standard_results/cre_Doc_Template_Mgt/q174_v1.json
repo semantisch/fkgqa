@@ -1,0 +1,13 @@
+{
+  "kg": "cre_Doc_Template_Mgt",
+  "query_id": 174,
+  "question_version": 1,
+  "question": "What is the template type descriptions for template type code 'AD'.",
+  "query": "select ?t1_template_type_description where { ?t1 a :reference_template_types . ?t1 :reference_template_types\\#template_type_description ?t1_template_type_description . ?t1 :reference_template_types\\#template_type_code ?t1_template_type_code . FILTER(?t1_template_type_code = 'AD') .        }",
+  "results": {
+    "vars": [
+      "t1_template_type_description"
+    ],
+    "rows": []
+  }
+}

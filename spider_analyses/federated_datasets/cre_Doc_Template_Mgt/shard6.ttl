@@ -1,0 +1,35 @@
+@prefix ns1: <http://valuenet/ontop/templates#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://valuenet/ontop/templates/template_id=10> ns1:date_effective_from "2003-06-05T04:03:45"^^xsd:dateTime ;
+    ns1:date_effective_to "2007-06-06T06:18:53"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PPT> ;
+    ns1:template_details "" ;
+    ns1:template_id 10 ;
+    ns1:template_type_code "PPT" ;
+    ns1:version_number 1 .
+
+<http://valuenet/ontop/templates/template_id=16> ns1:date_effective_from "2012-04-05T07:11:42"^^xsd:dateTime ;
+    ns1:date_effective_to "1980-05-07T12:15:47"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=CV> ;
+    ns1:template_details "" ;
+    ns1:template_id 16 ;
+    ns1:template_type_code "CV" ;
+    ns1:version_number 5 .
+
+<http://valuenet/ontop/templates/template_id=24> ns1:date_effective_from "2008-08-01T13:57:26"^^xsd:dateTime ;
+    ns1:date_effective_to "1973-01-12T14:13:34"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=PP> ;
+    ns1:template_details "" ;
+    ns1:template_id 24 ;
+    ns1:template_type_code "PP" ;
+    ns1:version_number 8 .
+
+<http://valuenet/ontop/templates/template_id=9> ns1:date_effective_from "1997-04-17T08:29:44"^^xsd:dateTime ;
+    ns1:date_effective_to "1994-12-07T13:26:23"^^xsd:dateTime ;
+    ns1:ref-template_type_code <http://valuenet/ontop/ref_template_types/template_type_code=BK> ;
+    ns1:template_details "" ;
+    ns1:template_id 9 ;
+    ns1:template_type_code "BK" ;
+    ns1:version_number 2 .
+

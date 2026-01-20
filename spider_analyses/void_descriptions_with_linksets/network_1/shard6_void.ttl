@@ -1,0 +1,41 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:void:network_1:shard6.ttl> a void:Dataset ;
+    void:classes 0 ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 10 ;
+    void:entities 10 ;
+    void:exampleResource <http://valuenet/ontop/likes/student_id=1934;liked_id=1501> ;
+    void:properties 1 ;
+    void:propertyPartition [ void:distinctObjects 10 ;
+            void:distinctSubjects 10 ;
+            void:property <http://valuenet/ontop/likes#student_id> ;
+            void:triples 10 ] ;
+    void:triples 10 ;
+    void:vocabulary <http://valuenet/ontop/likes#> .
+
+[] a void:Linkset ;
+    void:distinctObjects 8 ;
+    void:distinctSubjects 8 ;
+    void:linkPredicate <http://valuenet/ontop/likes#student_id> ;
+    void:objectsTarget <urn:void:network_1:shard3.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard6.ttl> ;
+    void:triples 8 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/likes#student_id> ;
+    void:objectsTarget <urn:void:network_1:shard_base.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard6.ttl> ;
+    void:triples 10 .
+
+[] a void:Linkset ;
+    void:distinctObjects 10 ;
+    void:distinctSubjects 10 ;
+    void:linkPredicate <http://valuenet/ontop/likes#student_id> ;
+    void:objectsTarget <urn:void:network_1:shard5.ttl> ;
+    void:subjectsTarget <urn:void:network_1:shard6.ttl> ;
+    void:triples 10 .
+
